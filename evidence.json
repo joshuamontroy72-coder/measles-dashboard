@@ -4,14 +4,17 @@
     "summary": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43063394/",
     "doi": "",
-    "source": "PubMed",
+    "source": "Europe PMC",
     "source_type": "journal_article",
     "published_date": "2026-12-01",
     "journal": "Rhode Island medical journal (2013)",
-    "authors": "Fink DA, Feller ER",
+    "authors": "Fink DA, Feller ER.",
     "affiliations": "7-year BA/MD program, The George Washington University, Washington, DC. | Clinical Professor of Medical Sciences, Brown University, Providence, RI.",
     "extra": {
-      "pmid": "43063394"
+      "pmid": "43063394",
+      "cited_by": 0,
+      "open_access": false,
+      "preprint_server": ""
     },
     "id": "url:8c089a01c50c56fb",
     "first_seen": "2026-11-21",
@@ -35,14 +38,17 @@
     "summary": "Increasing numbers of measles outbreaks in the United States have renewed the need for rapid recognition and management in emergency departments. Although adult presentations vary, emergency clinicians must recognize the classic prodrome and identify patients at risk for severe disease. Prompt airborne precautions, appropriate diagnostic testing, and timely postexposure prophylaxis are essential to limit healthcare-associated and community transmission. This review summarizes the clinical features, diagnosis, complications, and evidence-based management of measles in adults in the emergency department.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43071579/",
     "doi": "",
-    "source": "PubMed",
+    "source": "Europe PMC",
     "source_type": "journal_article",
     "published_date": "2026-12-01",
     "journal": "Emergency medicine practice",
-    "authors": "Lowie B, Gatz JD",
+    "authors": "Lowie B, Gatz JD.",
     "affiliations": "Assistant Professor, Emergency Medicine, University of Maryland School of Medicine, Baltimore, MD. | Associate Professor of Emergency Medicine, University of Maryland School of Medicine; Medical Director, University of Maryland Medical Center, Baltimore, MD.",
     "extra": {
-      "pmid": "43071579"
+      "pmid": "43071579",
+      "cited_by": 0,
+      "open_access": false,
+      "preprint_server": ""
     },
     "id": "url:c942460e561bf8ea",
     "first_seen": "2026-11-23",
@@ -58,6 +64,291 @@
     "canadian": false,
     "channel": "journals",
     "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "Post-pandemic measles immunity gaps in internationally adopted children: evidence from a 16-year serological cohort",
+    "summary": "The coronavirus disease 2019 (COVID-19) pandemic disrupted routine childhood immunisation worldwide, potentially widening immunity gaps against vaccine-preventable diseases (VPDs). We investigated temporal changes in serological protection among internationally adopted children (IAC), a population frequently presenting with incomplete or uncertain vaccination histories. We conducted a retrospective single-centre study of IAC evaluated at Meyer Children's University Hospital, Florence, Italy, from January 2009 to February 2025. Vaccination documentation and antibody concentrations against diphtheria, tetanus, hepatitis B virus (HBV), measles, rubella, mumps, and varicella were analysed. Antigen-specific multivariable logistic regression models evaluated predictors of serological non-protection, adjusting for age, sex, continent of origin, and documented vaccination. Among 2,590 children, serological non-protection was highest for varicella (45.4%), hepatitis B virus (HBV; 39.6%), and measles (32.3%). Vaccination documentation did not reliably predict immunity: 24.3% of children with documented measles vaccination were non-protected, whereas 57.0% without documented vaccination were seroprotected. Measles seroprotection increased from 49.5% in 2009-2012 to 77.1% in 2017-2020, then declined to 69.4% in 2021-2025. Multivariable analyses identified evaluation period, continent of origin, age, and documented vaccination status as factors independently associated with serological non-protection, with antigen-specific patterns. Compared with 2017-2020, evaluation in 2021-2025 was independently associated with higher odds of measles non-protection (aOR 1.57, 95% CI 1.09-2.24). Post-pandemic associations differed across antigens: odds of non-protection were also higher for mumps (aOR 4.31, 95% CI 1.80-10.34) and varicella (aOR 1.52, 95% CI 1.08-2.14), lower for tetanus (aOR 0.57, 95% CI 0.37-0.89) and rubella (aOR 0.54, 95% CI 0.34-0.85), and not significantly different for HBV. IAC showed substantial and heterogeneous immunity gaps. The post-pandemic period was independently associated with increased measles non-protection, reversing previous improvement, while temporal changes differed across antigens. These findings support targeted serological assessment alongside vaccination documentation to identify susceptible children and guide individualized catch-up immunisation.",
+    "url": "https://doi.org/10.1016/j.tmaid.2026.103041",
+    "doi": "10.1016/j.tmaid.2026.103041",
+    "source": "PubMed",
+    "source_type": "journal_article",
+    "published_date": "2026-11-30",
+    "journal": "Travel medicine and infectious disease",
+    "authors": "Monti N, Kulak M, Rakevich Y, Piacentini F, Lisi C, Galli L et al.",
+    "affiliations": "Postgraduate School of Pediatrics, Department of Health Sciences, University of Florence, Florence, Italy. | Medical Doctor, University of Florence, Florence, Italy. | Medical student, University of Florence, Florence, Italy. | Department of Statistics, University of Florence, Florence, Italy. | Infectious Diseases Unit, Meyer Children's Hospital IRCCS, 50139, Florence, Italy; Department of Health Sciences, University of Florence, Italy. | Infectious Diseases Unit, Meyer Children's Hospital IRCCS, 50139, Florence, Italy; Department of Health Sciences, University of Florence, Italy. Electronic address: elena.chiappini@unifi.it.",
+    "extra": {
+      "pmid": "43109968"
+    },
+    "id": "doi:10.1016/j.tmaid.2026.103041",
+    "first_seen": "2026-12-01",
+    "date": "2026-11-30",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "human",
+    "canadian": false,
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "Asymptomatic Congenital Measles in a Preterm Newborn: Public Health and Clinical Implications",
+    "summary": "Congenital measles is rare in the United States; however, ongoing domestic transmission poses a risk for measles among unvaccinated populations, including women of reproductive age and those who are pregnant. We report critical findings of asymptomatic congenital measles in a preterm newborn. Clinical and public health management after in-utero measles exposure, laboratory testing, congenital measles diagnosis, treatment, and infection prevention are described. An unvaccinated mother presented in preterm labor one week after onset of measles symptoms. This preterm newborn with in-utero measles exposure required advanced neonatal care and strict airborne precautions. The baby did not develop measles symptoms and congenital measles was confirmed only through laboratory testing. Public health officials and clinical providers addressed challenges associated with erroneous measles chemoprophylaxis, prolonged test positivity and infectivity, vitamin A treatment, and infection prevention strategies in a hospital setting. Maternal measles infection likely caused preterm delivery. A preterm infant infected with measles in-utero may not develop classic symptoms; serial surveillance testing established congenital measles infection. Prompt chemoprophylaxis with proper immunoglobulin dosing remains an appropriate prevention measure for measles-exposed newborns. Healthcare facilities with neonatal intensive care units should maintain up-to-date protocols for airborne precautions and appropriate isolation spaces should a neonate require prolonged isolation due to measles exposure or infection.",
+    "url": "https://doi.org/10.1097/inf.0000000000005479",
+    "doi": "10.1097/inf.0000000000005479",
+    "source": "Europe PMC",
+    "source_type": "journal_article",
+    "published_date": "2026-11-30",
+    "journal": "The Pediatric infectious disease journal",
+    "authors": "Albanese B, Vieira F, Bailey V, Pierce L, Fenin A, Jones ER, Haas S, Zaldivar A, Blanding J, Ahmed F, Metz A, Zachary H.",
+    "affiliations": "From the Communicable Disease Program, El Paso County Public Health, Colorado Springs, Colorado. | CommonSpirit - St. Francis Hospital, Department of Neonatal Medicine, Colorado Springs, Colorado. | CommonSpirit - St. Francis Hospital, Department of Neonatal Medicine, Colorado Springs, Colorado. | CommonSpirit - St. Francis Hospital, Department of Neonatal Medicine, Colorado Springs, Colorado. | CommonSpirit - St. Francis Hospital, Department of Neonatal Medicine, Colorado Springs, Colorado. | CommonSpirit - St. Francis Hospital, Department of Neonatal Medicine, Colorado Springs, Colorado. | Bureau of Epidemiology and Public Health Informatics, Kansas Department of Health and Environment, Topeka, Kansas. | Bureau of Epidemiology and Public Health Informatics, Kansas Department of Health and Environment, Topeka, Kansas.",
+    "extra": {
+      "pmid": "43108419",
+      "cited_by": 0,
+      "open_access": false,
+      "preprint_server": ""
+    },
+    "id": "doi:10.1097/inf.0000000000005479",
+    "first_seen": "2026-12-01",
+    "date": "2026-11-30",
+    "policy_area": [
+      "pregnancy_infection"
+    ],
+    "policy_area_labels": [
+      "Measles/rubella infection in pregnancy"
+    ],
+    "pregnancy_related": true,
+    "species": "human",
+    "canadian": false,
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "Adjuvant Chemotherapy in Gastric Cancer with DPYD*2A Variant and NFKB1-Associated CVID: A Case Report",
+    "summary": "Fluoropyrimidines are the most commonly used drugs to treat gastric cancer as adjuvants after D2 gastrectomies. The success of their administration depends on the level of dihydropyrimidine dehydrogenase (DPD) activity in each individual; however, when DPD deficiency coincides with pre-existing inflammatory bowel disease and primary immunodeficiency, the safe therapeutic window may be considerably narrower than genotype alone predicts. We present a 46-year-old male who had a pathological stage II B gastric adenocarcinoma (pT2N2M0, MMR proficient, HER2 1+, PD-L1 CPS = 5). Additionally, he had a background of common variable immunodeficiency (CVID) with a heterozygous NFKB1 variant, dihydropyrimidine dehydrogenase deficiency due to heterozygous DPYD*2A, and long-standing immune-mediated colitis treated with infliximab. He started on adjuvant treatment with full dose oxaliplatin and reduced dose of capecitabine (25% of standard dose). Following completion of his first cycle of chemotherapy the patient experienced clinically significant diarrhea and hypokalemia (K + 2.3 mmol/L). As a result of these side effects he was unable to complete it and capecitabine was discontinued; a dose-adjusted mFOLFOX6 plan was considered but ultimately set aside in favour of single-agent oxaliplatin because the same 5-fluorouracil-related risks remained. Single-agent oxaliplatin was itself discontinued after three cycles owing to persistent severe diarrhoea attributed to an inflammatory bowel disease flare, with no infectious cause identified. This case illustrates that standard DPYD intermediate-metaboliser dose reduction may be insufficient in the presence of concurrent inflammatory gut disease and CVID, and provides a worked example of off-guideline, molecularly informed adjuvant decision-making.",
+    "url": "https://doi.org/10.1093/oncolo/oyag456",
+    "doi": "10.1093/oncolo/oyag456",
+    "source": "Europe PMC",
+    "source_type": "journal_article",
+    "published_date": "2026-11-30",
+    "journal": "The oncologist",
+    "authors": "Puliyamkunnath Jose J, Mohammed Al Lawati A, Ali T, Al-Moundhri M, Al-Khabori M.",
+    "affiliations": "Department of Medical Oncology, Gastrointestinal Oncology Program, Sultan Qaboos Comprehensive Cancer Care and Research Centre (SQCCCRC), Muscat, Oman. | Department of Medical Oncology, Gastrointestinal Oncology Program, Sultan Qaboos Comprehensive Cancer Care and Research Centre (SQCCCRC), Muscat, Oman. | Department of Medical Oncology, Gastrointestinal Oncology Program, Sultan Qaboos Comprehensive Cancer Care and Research Centre (SQCCCRC), Muscat, Oman. | Department of Medical Oncology, Gastrointestinal Oncology Program, Sultan Qaboos Comprehensive Cancer Care and Research Centre (SQCCCRC), Muscat, Oman. | Hematology center, Sultan Qaboos University Hospital.",
+    "extra": {
+      "pmid": "43108493",
+      "cited_by": 0,
+      "open_access": false,
+      "preprint_server": ""
+    },
+    "id": "doi:10.1093/oncolo/oyag456",
+    "first_seen": "2026-12-01",
+    "date": "2026-11-30",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "human",
+    "canadian": false,
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "Pennsylvania reports 1,707 measles cases as outbreak spreads",
+    "summary": "Pennsylvania reports 1,707 measles cases as outbreak spreads Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT2tKNmxxaXRybk1rMEVfTGVEMk5qWEd1VGtjUUtlbUFjaEpDandfWS1hby1hS0haQ3lucnhMdHA5OU9nY0V1R0k2MENZajBGS2hNZ0dZVTBYTlVJXzFITWhUand4NTVMdWlBZF9KQ24yRm1zMUZ5RlJpbEFjU2FLWFRtM1BPRjM5MUhXYlFNUzQ1anlrV0Jwc3lHNDlMR29SSzk2bGpOcG1sYzJpRXc?oc=5",
+    "doi": "",
+    "source": "News",
+    "source_type": "news",
+    "published_date": "2026-11-30",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "feed": "measles outbreak search"
+    },
+    "id": "url:c857dbc7d4a4c659",
+    "first_seen": "2026-12-01",
+    "date": "2026-11-30",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "human",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "US Measles Cases Pass 6,000 in 2026, Which States Are Reporting the Most Infections?",
+    "summary": "US Measles Cases Pass 6,000 in 2026, Which States Are Reporting the Most Infections? NCHStats",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zOWRjOFRUNU5xZkR1VUVTUXg1MnZhV25WN0JUelNDbDdHcmt5cTEyVG5GbEJkb2h4ZjNjaWJRRGZxU2xrcWZvUDJJamptSEE?oc=5",
+    "doi": "",
+    "source": "News",
+    "source_type": "news",
+    "published_date": "2026-11-30",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "feed": "measles outbreak search"
+    },
+    "id": "url:e4f1de7fa93043ab",
+    "first_seen": "2026-12-01",
+    "date": "2026-11-30",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "U.S. has endemic measles: 6 employer takeaways",
+    "summary": "U.S. has endemic measles: 6 employer takeaways HR Executive",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGU1NBOXNaQl9xR2pnZXR4V3g0WmExOGFFYUItT2xrM1k2MHl4TTdydUF2SVMwZGNBbjhsX3loa19vU0RMY3dfRU1mVmdaUHFsTmFITVBTRzRjMFhQVEsza1hiVjJuSXF6QUR6SnF1eFVCczVpRzVj?oc=5",
+    "doi": "",
+    "source": "HR Executive",
+    "source_type": "news",
+    "published_date": "2026-11-30",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "MMR vaccine pregnancy safety"
+    },
+    "id": "url:cc3e4e59d288ca7f",
+    "first_seen": "2026-12-01",
+    "date": "2026-11-30",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "Measles is now endemic in the US. So far, the Pacific Northwest has dodged a major outbreak - Oregon Public Broadcasting",
+    "summary": "Measles is now endemic in the US. So far, the Pacific Northwest has dodged a major outbreak Oregon Public Broadcasting - OPB",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOem9kTU5iOEMzb2xjdE92TkszeFp1eVEzMEtxMThGNzM2VnNoRVl0THd0SzVsakRHX0VpME1UVnJudFRhZl9aT3hFa0dvUnNSZzZJMDJYTVpvcUhQSzBrSDEwZEhJOTdyVzFua0duZTIyQ3IyZGs5NHJfX0ZKeS1OZEQ3OGhpbmZs?oc=5",
+    "doi": "",
+    "source": "OPB",
+    "source_type": "news",
+    "published_date": "2026-11-30",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "measles outbreak 2026"
+    },
+    "id": "url:f6ecaf6d304425d2",
+    "first_seen": "2026-12-01",
+    "date": "2026-11-30",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "human",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "Five questions about America losing its measles elimination status answered by a TXST virologist",
+    "summary": "Five questions about America losing its measles elimination status answered by a TXST virologist Texas State University",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR2lWOEdhc3VDVGJUamtYODVaT044NUpnRUo1VWxIeWhtSkw2WnM3eUpoZ2J3X1RxZldpREY4cG1JODJ0RkJDRnBGZ1NxQnFKOUlkc3RaRjNBYjlSdmhNMDhpajk4dGZ0ZlItUDJUNjJjQWRvT3RFLUQ0TjBiLUhyRkZDVzZwNXBJX2VOU1VkQzNCMEplOUN1RVZiZEFuREtVNEw5QUp5aVJfSWdSNmp5eDR0V2Y?oc=5",
+    "doi": "",
+    "source": "Texas State University",
+    "source_type": "news",
+    "published_date": "2026-11-30",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "measles resurgence vaccination"
+    },
+    "id": "url:c818da48a2884371",
+    "first_seen": "2026-12-01",
+    "date": "2026-11-30",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "I'm a new dad. I can't believe I have to worry about measles in 2026",
+    "summary": "I'm a new dad. I can't believe I have to worry about measles in 2026 USA Today",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjZVMzJvQ3J2SHJnZzMxeFRmZkxOV0h0YVlmakNUUnRqTnhmYVo2WFdQWmZRc1dWVXdDWVgycXRIdEduamE4UWp1aEFEazFqdkxGeG5UYVhZS216NUpnbzRnQV9lcUV0UEZJQXNXWHUxaFhSM01kN0JTU0QydmJDWE5yWXctdktxRDBiaUw2QlJYNU8tZmdiUkRNbnhXZXVXeWtwcDBYVjhqZ3JIUThR?oc=5",
+    "doi": "",
+    "source": "USA Today",
+    "source_type": "news",
+    "published_date": "2026-11-30",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "measles elimination failure"
+    },
+    "id": "url:2f67c9af5cfbc6bd",
+    "first_seen": "2026-12-01",
+    "date": "2026-11-30",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
     "reviewed": false,
     "pharma": false
   },
@@ -124,18 +415,80 @@
     "pharma": false
   },
   {
+    "title": "When hospitals do not know who is immune to measles",
+    "summary": "",
+    "url": "https://doi.org/10.1016/j.vaccine.2026.129397",
+    "doi": "10.1016/j.vaccine.2026.129397",
+    "source": "PubMed",
+    "source_type": "journal_article",
+    "published_date": "2026-11-28",
+    "journal": "Vaccine",
+    "authors": "Mellon G, Molina JM, Chevret S",
+    "affiliations": "Infection Prevention and Control Department, Saint-Louis University Hospital, Paris, France. Electronic address: guillaume.mellon@aphp.fr. | Tropical and Infectious Diseases Department, Saint-Louis University Hospital, Paris, France. | Biostatistics Department, Saint-Louis University Hospital, Paris, France.",
+    "extra": {
+      "pmid": "43110950"
+    },
+    "id": "doi:10.1016/j.vaccine.2026.129397",
+    "first_seen": "2026-12-01",
+    "date": "2026-11-28",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
+    "canadian": false,
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "Context-specific measles serial intervals in a postelimination United States outbreak",
+    "summary": "More than a quarter century after measles elimination was declared in the United States, recent measles activity has become increasingly outbreak-dominated. Contemporary empirical measles serial interval data remain scarce. We conducted a retrospective epidemiological analysis of linked measles transmission pairs from the 2022-2023 central Ohio outbreak. Rash-to-rash intervals were measured among pairs with a single attributed infector. Serial interval estimates were compared between clustered and community-wide phases, defined a priori using prespecified phase criteria. Here we show that, among 29 high-confidence transmission pairs, the mean serial interval is 9.4 days (95% confidence interval 7.8-10.9) during clustered transmission and 13.0 days (11.0-15.0) during community-wide transmission, with a mean difference of 3.6 days (95% CI 1.2-6.0; p = 0.004, two-sided Welch's two-sample t test). Measles transmission timing differs across phases within a large postelimination outbreak. Serial interval estimates inform transmission reconstruction, quarantine planning, and interpretation of outbreak progression; temporally resolved serial interval data are therefore important for rapid-response planning.",
+    "url": "https://doi.org/10.1038/s44528-026-00034-1",
+    "doi": "10.1038/s44528-026-00034-1",
+    "source": "PubMed",
+    "source_type": "journal_article",
+    "published_date": "2026-11-28",
+    "journal": "Communications health",
+    "authors": "Martoma RA, Martoma JC, Majumder MS",
+    "affiliations": "Department of Pediatrics, Harvard Medical School, 300 Longwood Avenue, Boston, MA 02115 US. | Computational Health Informatics Program, Boston Children's Hospital, Boston, MA US. | Berkeley College of Computing, Data Science, and Society, University of California, Berkeley, CA US.",
+    "extra": {
+      "pmid": "43108925"
+    },
+    "id": "doi:10.1038/s44528-026-00034-1",
+    "first_seen": "2026-12-01",
+    "date": "2026-11-28",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "human",
+    "canadian": false,
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "title": "Measles Update: November 27, 2026",
     "summary": "Measles Update: November 27, 2026 Contagion Live",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UWWJGS2YyZ2hidU9pYmJpU0dXcTB4S2hYVlVtR2NsY0tuY2NfRC1EanV6SWM1Q2F2cFVGYzdEMHlqZlM4bXVVdGMzdHNHWWFyUExWRkZXUGxuMWYycUhlb0Q4c3dPdVZhQlMzZmZSOG1LWE50?oc=5",
     "doi": "",
-    "source": "News",
+    "source": "Contagion Live",
     "source_type": "news",
     "published_date": "2026-11-28",
     "journal": "",
     "authors": "",
     "affiliations": "",
     "extra": {
-      "feed": "measles outbreak search"
+      "search_term": "measles outbreak 2026"
     },
     "id": "url:8ba052d03d655add",
     "first_seen": "2026-11-28",
@@ -294,6 +647,37 @@
     },
     "id": "url:22399cc9eaeba037",
     "first_seen": "2026-11-28",
+    "date": "2026-11-28",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "WHO Confirms U.S. No Longer Meets Measles Elimination Standard; IDPH Responds",
+    "summary": "WHO Confirms U.S. No Longer Meets Measles Elimination Standard; IDPH Responds Radio Monmouth, IL",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQXAtRW14LUNfVmJRcVhVWnlkbU5zdk5FQXFVQk5IMHFRYVEwaHU3VTRmWVlWdl8wX2NuRnNBRkNDY3RMUUljTWN0VFM3NkprclVKaFlUWnY1cXlKWXFMaXlvNHJQQm1XTkpFMWNLc0h4a3hzWjhRNGhUWWVvZzhVaU5tSk12YmUtTHYxdmRCdmhVS3J3Q0NfSGVBVTBBS3hvZW5vRHRzdw?oc=5",
+    "doi": "",
+    "source": "Radio Monmouth, IL",
+    "source_type": "news",
+    "published_date": "2026-11-28",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "measles elimination failure"
+    },
+    "id": "url:d6fc390d59fc6587",
+    "first_seen": "2026-12-01",
     "date": "2026-11-28",
     "policy_area": [
       "general_measles"
@@ -478,14 +862,14 @@
     "summary": "Nonmedical Vaccine Exemptions Linked to County Measles Outbreaks Contagion Live",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY2s3eUI2em9wOEZlWmdRN1FsOTBSb3JHOThNQklDSW9HbEpvVXR3SFU1dzhiVEdXTHpDOU4zX19JaGV1dEZ0SVRDMXJ6QXdjNzk0OWh2ZFFPenBNUUlMOFNXSTFaLXN1U3VxS3lnWmVxUF9zc3NFQVFhMmpCZzZ1WTZVcWtJMGVndl9EbUhXbkZCQmJRdF9wankxSUtrdTRJ?oc=5",
     "doi": "",
-    "source": "News",
+    "source": "Contagion Live",
     "source_type": "news",
     "published_date": "2026-11-27",
     "journal": "",
     "authors": "",
     "affiliations": "",
     "extra": {
-      "feed": "measles outbreak search"
+      "search_term": "measles in pregnancy outcome"
     },
     "id": "url:5378bd8f49e07e8b",
     "first_seen": "2026-11-27",
@@ -509,14 +893,14 @@
     "summary": "New Ohio measles cases this week nearly match total from 2025 The Columbus Dispatch",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVW1NaHozLThscFFFeUxUaXNpZnFQXzVObGY3bC1ZNFZ3ZDEyaW5ZRDR5VFRQX3JjQ3VTM0hXRmxwTFd2cWJPcTJjd0w5a00xbWZwaGRzT2N2c2M2STRULVRUNTg5c3NPbzZxaUZKWHlsYnc0RzhZWUp6a2swbEFhT1BaLWsxemFiS1E4a05fcC1lbjVvQXgtOHk3LVJRT3k0aTlWZEU2bGtOWkU?oc=5",
     "doi": "",
-    "source": "News",
+    "source": "The Columbus Dispatch",
     "source_type": "news",
     "published_date": "2026-11-27",
     "journal": "",
     "authors": "",
     "affiliations": "",
     "extra": {
-      "feed": "measles outbreak search"
+      "search_term": "measles outbreak 2026"
     },
     "id": "url:4a082850cd8c2517",
     "first_seen": "2026-11-27",
@@ -723,10 +1107,10 @@
   },
   {
     "title": "Global measles deaths fall to historic low in 2025, WHO says",
-    "summary": "Global measles deaths fall to historic low in 2025, WHO says KELO-AM",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMEtqTWpVcFIzTmhPcXcyd18zemFENnI0aW9xcmRIZlNHeHZCSG9qMnIzSFZTR1JCeVlkT2NMSjVHVGl4ZGlGT0NVOVdpbmpfdDZhX19qalRUMzI2X3pDeERBUW1xejNpZ3o3bjNYSF9xZWlyaVBSeUdCQlJia3ZxdEcycmVRaWdfVU8xMXVZQnVvdw?oc=5",
+    "summary": "Global measles deaths fall to historic low in 2025, WHO says The Mighty 790 KFGO",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVGZPSDMtMnJGZmlib1JwRGdtSGE2LWEyWGxKbFFJUEo3NHJIU1NMMi1adFpYczVYMEs2ZEZSYTVJQS1HTU1aRDZINXM2WGU3R3RMemtzS3RpOWNEXzBzY0pDV240UGZ3ZS1YYU1idE8xZ1N6cnhlOEp1RXVJRllkQnNBZGZlM0JXV3A2eDNFQ3A1Zw?oc=5",
     "doi": "",
-    "source": "KELO-AM",
+    "source": "The Mighty 790 KFGO",
     "source_type": "news",
     "published_date": "2026-11-27",
     "journal": "",
@@ -735,8 +1119,8 @@
     "extra": {
       "search_term": "measles elimination failure"
     },
-    "id": "url:daad8c1065b15218",
-    "first_seen": "2026-11-27",
+    "id": "url:d2d436ab4e277cd8",
+    "first_seen": "2026-12-01",
     "date": "2026-11-27",
     "policy_area": [
       "general_measles"
@@ -750,7 +1134,11 @@
     "channel": "news",
     "source_type_label": "News article",
     "reviewed": false,
-    "pharma": false
+    "pharma": false,
+    "duplicate_count": 1,
+    "also_reported_by": [
+      "KELO-AM"
+    ]
   },
   {
     "title": "US loses measles-free status after 26 years; India reports over 28,000 cases in 2026",
@@ -881,14 +1269,14 @@
     "summary": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status UN News",
     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fWEx3V2phWTd5QjQyVEt5QnducDlFOVY1Q0gxV1RlRVdvWlkyMHhKYmhfcVk3ajZ3VXNZRFo2dlNRUWJUTDk2ZWJta01BTU5fbzRDeERPMA?oc=5",
     "doi": "",
-    "source": "News",
+    "source": "UN News",
     "source_type": "news",
     "published_date": "2026-11-27",
     "journal": "",
     "authors": "",
     "affiliations": "",
     "extra": {
-      "feed": "measles outbreak search"
+      "search_term": "measles outbreak 2026"
     },
     "id": "url:04046e5e8de96de9",
     "first_seen": "2026-11-29",
@@ -901,6 +1289,37 @@
     ],
     "pregnancy_related": false,
     "species": "na",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "Wastewater sequencing enables scalable measles surveillance",
+    "summary": "Wastewater sequencing enables scalable measles surveillance Nature",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83b2RlRWo2aUxuMnRXTTR2cXF6cGw2bXZYTnMtUUhrSkNzNy0xVlgzaTZaZlBZb243T0VoUHNYaVpEYzFaTThyVzlMekJ0cTFyZ3V4eHY4eklqVWlEc2NB?oc=5",
+    "doi": "",
+    "source": "Nature",
+    "source_type": "news",
+    "published_date": "2026-11-27",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "measles outbreak 2026"
+    },
+    "id": "url:cc615fde3ce57fbc",
+    "first_seen": "2026-12-01",
+    "date": "2026-11-27",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "human",
     "canadian": false,
     "channel": "news",
     "source_type_label": "News article",
@@ -1174,37 +1593,6 @@
     },
     "id": "url:c8b06e0ff8b43f44",
     "first_seen": "2026-11-05",
-    "date": "2026-11-26",
-    "policy_area": [
-      "general_measles"
-    ],
-    "policy_area_labels": [
-      "General measles"
-    ],
-    "pregnancy_related": false,
-    "species": "human",
-    "canadian": false,
-    "channel": "news",
-    "source_type_label": "News article",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
-    "title": "What pregnant women should know about measles as cases grow in the US - ABC News",
-    "summary": "What pregnant women should know about measles as cases grow in the US ABC News - Breaking News, Latest News and Videos",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS0NEQlZVejBJWGN2UUwyc09hYmNqX3NEemhXamFaRDNCUWsxMElOS19nMEd4RWJ2ZnVpaG14SVBINHVoUUFFcVpXeEYxZkx2NkI3eWd6X18tRFNENng5ZXBld3I4SmZZbzVDS0RiTUJEMU1pdHhidmU2ek8zVF9sdEJ4STQ5YmIza0hidkJNVmFiWktoMWJCV3d5ZmxLeDg?oc=5",
-    "doi": "",
-    "source": "Breaking News, Latest News and Videos",
-    "source_type": "news",
-    "published_date": "2026-11-26",
-    "journal": "",
-    "authors": "",
-    "affiliations": "",
-    "extra": {
-      "search_term": "measles vaccine pregnancy"
-    },
-    "id": "url:2e8a8e2979128942",
-    "first_seen": "2026-11-10",
     "date": "2026-11-26",
     "policy_area": [
       "general_measles"
@@ -1740,14 +2128,14 @@
     "summary": "How Many Measles Cases Are in the U.S.? A 35-Year High Costs the Nation Its Elimination Status U.S. News & World Report",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaGdtejlVNzBVQ3VILW9pM2hjWWdOVWR4SlYwU1VGOHYxMVNzNEZieHhXUV9fZ1JEMS1LWEtYV0Z4RmFORF9yQUtEd1FIOUhqQTZ3Y2tTdVotZDBWRi1wUkNTYXFLOGJEZHFrY2VIeTJVWkIwZWNGUl9GQWxmdzhHLVlmQk1SQ181MHRsaXNCVS1wZw?oc=5",
     "doi": "",
-    "source": "News",
+    "source": "U.S. News & World Report",
     "source_type": "news",
     "published_date": "2026-11-25",
     "journal": "",
     "authors": "",
     "affiliations": "",
     "extra": {
-      "feed": "measles outbreak search"
+      "search_term": "measles outbreak 2026"
     },
     "id": "url:2fe75be6309be0b2",
     "first_seen": "2026-11-05",
@@ -2077,6 +2465,68 @@
     "pharma": false
   },
   {
+    "title": "Map: Track the spread of measles in the U.S.",
+    "summary": "Map: Track the spread of measles in the U.S. NBC News",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbE5SY1JYYnNMX1pQUlQ3aWxCUWdqZFlNbTR4dUtWaDBxQXFTOEZvemktbms3RzJqeFdSMWpFNVhIazcxR1FSVm1jaEgtRnd1NnVzRElYR2RuYlp3U0x3aTROYnNMc1BHeEhhVnhSZUtBQkdKZUlPUmlVWWhCOEIxNTRpbXFwaDU0dkllZw?oc=5",
+    "doi": "",
+    "source": "NBC News",
+    "source_type": "news",
+    "published_date": "2026-11-25",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "measles resurgence vaccination"
+    },
+    "id": "url:193212d320c4f039",
+    "first_seen": "2026-11-05",
+    "date": "2026-11-25",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "STEELE CO. PUBLIC HEALTH: Rising measles cases highlight importance of vaccination",
+    "summary": "STEELE CO. PUBLIC HEALTH: Rising measles cases highlight importance of vaccination Southernminn.com",
+    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQdmtlUFl6Y183RURZRVVaZXVjcVl3MlRJYkFXaVNINXMxZDY3bWNmV3VtUE5ONUxXM1NJZmY1Ml9VZldXS3l6aUs5bjRKYkFBaVY3cDZrQ05aUWh4ZlVsVjJoeUQxbEVoay1UQjRMTDZ1N045dGhsekNRTWhFRUtGVm9tdzM1Q0FPTjkweGZ6WERrRmFTUFJsWGF3Z2RZb3BLbEZGY1dXYk13QTZFZ1pqRy1pd0JNUHc1MkV6bGtGUmlCcFdBVkRHdnZjelJ0UnR5cTEzdlhHb1dEUEU5blJMdjB4RUVVWHJDM3E3dWJlUjlBNng2YWp3RkE2Q1JSZE9aVThFVWNnbDBvTmVzSEJiSFRWdnlKcTdjdUU0a0ltcHI?oc=5",
+    "doi": "",
+    "source": "Southernminn.com",
+    "source_type": "news",
+    "published_date": "2026-11-25",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "MMR vaccine pregnancy safety"
+    },
+    "id": "url:29c24fb0abe7d82a",
+    "first_seen": "2026-12-01",
+    "date": "2026-11-25",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "title": "Prevalence of diarrhea and its determinants among children under five years of age in rural Kebeles of East Gurage Zone, central Ethiopia: A cross-sectional study",
     "summary": "Diarrheal disease remains a major cause of death among children under five, particularly in resource-limited settings. Despite the availability of effective water, sanitation, and hygiene (WASH) interventions, the burden of diarrhea remains high in Ethiopia. This study aims to assess the prevalence of diarrhea and its associated factors among under-five children in East Gurage Zone, central Ethiopia. This baseline survey was part of a four-arm cluster randomized trial (cRCT). Using the Hayes and Bennett formula, we set the sample size at 840 participants (210 per arm) with 95% confidence and 80% power. Data were cleaned in Epi Data 3.1 and analyzed in SPSS 25. Reliability testing showed weak internal consistency, with Cronbach's alpha of 0.36 for knowledge, 0.46 for practice, and 0.40 for wealth, reflecting few items and distinct domains. Childhood diarrhea associated factors were examined using bivariate and multivariate Generalized Estimating Equations (GEE) models, accounting for clustering, with significance set at p < 0.05 and 95% CI. Diarrhea prevalence was high in the study area (25.7%) (95% CI: 22.8-28.7). Maternal age 24-34 (AOR = 0.38, 95% CI: 0.27-0.53), hand washing at critical times (AOR = 0.20, 95% CI: 0.07-0.58), both soap and water use (AOR = 0.09, 95% CI: 0.03-0.33), using tightly covered (AOR = 0.17, 95% CI: 0.03-0.91) and clean water containers (AOR = 0.47, 95% CI: 0.26-0.84), measles vaccination (AOR = 0.07, 95% CI: 0.04-0.13), fetching water <30 minutes round-trip (AOR = 0.26, 95% CI: 0.12-0.57), and latrine availability (AOR = 0.28, 95% CI: 0.19-0.43) were significantly associated with lower odds of under-five diarrhea. Diarrhea affected one in four children (25.7%; 95% CI: 22.8-28.7), indicating a substantial burden in the study area, particularly in rural communities. Strengthening WASH interventions and fostering coordinated efforts among government, local authorities, and development partners is essential to reduce this burden. ClinicalTrials.gov NCT07158632.",
     "url": "https://doi.org/10.1371/journal.pone.0363559",
@@ -2136,7 +2586,11 @@
     "channel": "news",
     "source_type_label": "News article",
     "reviewed": false,
-    "pharma": false
+    "pharma": false,
+    "duplicate_count": 1,
+    "also_reported_by": [
+      "Civic Media"
+    ]
   },
   {
     "title": "Pennsylvania reports ninth measles death in ongoing state outbreak",
@@ -4006,7 +4460,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles vaccine pregnancy"
+      "search_term": "congenital measles"
     },
     "id": "url:e55f077630ed0117",
     "first_seen": "2026-11-26",
@@ -4023,7 +4477,11 @@
     "channel": "news",
     "source_type_label": "News article",
     "reviewed": false,
-    "pharma": false
+    "pharma": false,
+    "duplicate_count": 1,
+    "also_reported_by": [
+      "HuffPost"
+    ]
   },
   {
     "title": "Childhood Palmoplantar Pustulosis Temporally Associated with MMR Vaccination: A Rare Case and Hypothesis of Post-COVID-19 Immune Dysregulation",
@@ -4223,7 +4681,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles vaccine pregnancy"
+      "search_term": "measles in pregnancy outcome"
     },
     "id": "url:481f122f3f082153",
     "first_seen": "2026-11-21",
@@ -4639,7 +5097,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles vaccine pregnancy"
+      "search_term": "measles in pregnancy outcome"
     },
     "id": "url:b47ec793a636cacd",
     "first_seen": "2026-11-20",
@@ -4975,14 +5433,14 @@
     "summary": "As measles outbreaks grow in the U.S., maps and charts show a record number of cases in 2026 CBS News",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wUl9SNkNDNWZBT1Y5NVh0OGtLaTZuNHFyWkRxYXNFdks5SmtzOXp2Z1RFdnd2dW1EYWxhVmhYRWFyNzZVSmNMTlpPY0NFRzNBcTNYbC05YmdFQW5NUTBMZWVZSnNQNWZwNGc?oc=5",
     "doi": "",
-    "source": "News",
+    "source": "CBS News",
     "source_type": "news",
     "published_date": "2026-11-20",
     "journal": "",
     "authors": "",
     "affiliations": "",
     "extra": {
-      "feed": "measles outbreak search"
+      "search_term": "measles outbreak 2026"
     },
     "id": "url:8261d7cf790b7c61",
     "first_seen": "2026-11-05",
@@ -6106,37 +6564,6 @@
     "pharma": false
   },
   {
-    "title": "Opinion | Why it matters that the U.S. lost its measles-elimination status",
-    "summary": "Opinion | Why it matters that the U.S. lost its measles-elimination status The Washington Post",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUDh0LUhFZFVPaGdWaTRoNGlHdk1JQXk5aXYyYlkxdTQzYVBTb3RnemJqU0tKT2ktT1ZsR1U1STIyVy1EazVUNkdLZ3Jvc2ZyVE15dVY3UDE0WThzeTJYaFpmSjVGa255Vm5DZGVSZUR4Yl8yZk9QeU1fTVlyYThHRXpoYzdzT0VYNG5aaGNRNExLZWpNUnFwQmtHWHhnYUk?oc=5",
-    "doi": "",
-    "source": "The Washington Post",
-    "source_type": "news",
-    "published_date": "2026-11-19",
-    "journal": "",
-    "authors": "",
-    "affiliations": "",
-    "extra": {
-      "search_term": "measles in pregnancy outcome"
-    },
-    "id": "url:c1c79fff0b79063d",
-    "first_seen": "2026-11-23",
-    "date": "2026-11-19",
-    "policy_area": [
-      "general_measles"
-    ],
-    "policy_area_labels": [
-      "General measles"
-    ],
-    "pregnancy_related": false,
-    "species": "na",
-    "canadian": false,
-    "channel": "news",
-    "source_type_label": "News article",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
     "title": "How to Protect Your Family and Community From Measles",
     "summary": "How to Protect Your Family and Community From Measles Seattle Children's",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOVRPN1gtOHVmUXA4TXpmZmhBM3FVdWVSZ1d4TWE4UkR4QmUyRWVxd0RNU0MwUVl1ZEFjaTNEMENuWi0yMlpkMUVPSktIbHFXWVFSQTh0aWJxVTVIclVvd2RlckJMNTlqdHhWM2ZLd2hrVFhUOFp4X2xSNFBIWTk5eDVwbUs5WjRId1JDN1RoalV2MktXSzM4?oc=5",
@@ -6265,6 +6692,37 @@
     ]
   },
   {
+    "title": "Babies In The US Are Being Born With Measles, Sparking Concern From Top Doctors – How Did We Get Here?",
+    "summary": "Babies In The US Are Being Born With Measles, Sparking Concern From Top Doctors – How Did We Get Here? IFLScience",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObFVwNW9LZ3ZtaThuNXdhU1ZvSVVReHgwRk5iYzUzR2RxWnd6TjBsU2c2bnFzazBlOE5BaFlMdlpRemNEVm1Xd0tVODkxU3BWQUM0WnFzMXQzNUhFcFF3blhNazRReVVNVFJxSGR4V0x0a0pTNUROZ0Z0VjhRM0gwcHBaME1MYnpZMXZHUHREZnA0ZzM4VU5fLWFUSmYxM1VPckdUU2dnalpYOGE5ejEtOHd4M0dtRUxEWVo4Q1o2V3l2VTFEaHZPLS1ubw?oc=5",
+    "doi": "",
+    "source": "IFLScience",
+    "source_type": "news",
+    "published_date": "2026-11-19",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "congenital measles"
+    },
+    "id": "url:6683df745c7c1f06",
+    "first_seen": "2026-11-19",
+    "date": "2026-11-19",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "title": "US loses measles elimination status as \"once beaten\" disease sweeps nation",
     "summary": "",
     "url": "https://doi.org/10.1136/bmj-2026-101505",
@@ -6333,46 +6791,6 @@
     "pharma": false
   },
   {
-    "title": "US loses measles elimination status after nearly three decades; Mexico, Bolivia also lose designation",
-    "summary": "US loses measles elimination status after nearly three decades; Mexico, Bolivia also lose designation Reuters",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQazJFWTJkVUZ1ZEd6eDR1VEtvREpLSzFOSFRyX2RaWUlaeEt3OGw0THRHVXk1T3doaDJRb1JIS2ZnQVNUbnZGeURDR3VwWmhZeURmUWF0cndTZ2g3X3VabFBNNFZDSkloVjRWUDdwdlFqWEtRUFUtc1BvZ3RkYTdBVndxM3NWZHRhME1zaEhfZElXQWRiUFByU1hlOVF4eGZtQVhwbkpvTWQtTUxneklSdjZIZHVXS21nR2dzbHduazFlaEVKbGlpbDZDMEVLMEU?oc=5",
-    "doi": "",
-    "source": "Reuters",
-    "source_type": "news",
-    "published_date": "2026-11-18",
-    "journal": "",
-    "authors": "",
-    "affiliations": "",
-    "extra": {
-      "search_term": "measles elimination failure"
-    },
-    "id": "url:784b50cc19eb192d",
-    "first_seen": "2026-11-24",
-    "date": "2026-11-18",
-    "policy_area": [
-      "general_measles"
-    ],
-    "policy_area_labels": [
-      "General measles"
-    ],
-    "pregnancy_related": false,
-    "species": "na",
-    "canadian": false,
-    "channel": "news",
-    "source_type_label": "News article",
-    "reviewed": false,
-    "pharma": false,
-    "duplicate_count": 24,
-    "also_reported_by": [
-      "Breaking News, Latest News and Videos",
-      "News",
-      "BigGo Finance",
-      "The Guardian",
-      "Common Dreams",
-      "Yahoo"
-    ]
-  },
-  {
     "title": "In charts | Tracking the resurgence of measles in the United States",
     "summary": "In charts | Tracking the resurgence of measles in the United States EL PAÍS English",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPODVtSl9rR3BiaUJVUjBRRWVsWHpxUGFBNE85SjZRRENkTV9kUHE5bkd6M3QxOHZIQ2ZfRWNnWVJBX0tHNEZiQlFwUHhieXFsSEtHaFJxaUtNNzhEdGUxQlNmRUgxeGhmWWgtTWpjYS0tZ1QzQWctZXFRemRoekUyYnNtTGh5OXNFbXlDVzdWZ1loalZHRktlS09qWmNvVjkzZGtLRUFRaVpwdnlDVzhnWkFn?oc=5",
@@ -6406,6 +6824,77 @@
     "also_reported_by": [
       "News"
     ]
+  },
+  {
+    "title": "US loses measles elimination status after nearly three decades; Mexico, Bolivia also lose designation",
+    "summary": "US loses measles elimination status after nearly three decades; Mexico, Bolivia also lose designation Reuters",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQazJFWTJkVUZ1ZEd6eDR1VEtvREpLSzFOSFRyX2RaWUlaeEt3OGw0THRHVXk1T3doaDJRb1JIS2ZnQVNUbnZGeURDR3VwWmhZeURmUWF0cndTZ2g3X3VabFBNNFZDSkloVjRWUDdwdlFqWEtRUFUtc1BvZ3RkYTdBVndxM3NWZHRhME1zaEhfZElXQWRiUFByU1hlOVF4eGZtQVhwbkpvTWQtTUxneklSdjZIZHVXS21nR2dzbHduazFlaEVKbGlpbDZDMEVLMEU?oc=5",
+    "doi": "",
+    "source": "Reuters",
+    "source_type": "news",
+    "published_date": "2026-11-18",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "measles elimination failure"
+    },
+    "id": "url:784b50cc19eb192d",
+    "first_seen": "2026-11-24",
+    "date": "2026-11-18",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false,
+    "duplicate_count": 21,
+    "also_reported_by": [
+      "News",
+      "BigGo Finance",
+      "Common Dreams",
+      "Yahoo",
+      "American Medical Association | AMA",
+      "FOX 5 New York"
+    ]
+  },
+  {
+    "title": "Opinion | Why it matters that the U.S. lost its measles-elimination status",
+    "summary": "Opinion | Why it matters that the U.S. lost its measles-elimination status The Washington Post",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUDh0LUhFZFVPaGdWaTRoNGlHdk1JQXk5aXYyYlkxdTQzYVBTb3RnemJqU0tKT2ktT1ZsR1U1STIyVy1EazVUNkdLZ3Jvc2ZyVE15dVY3UDE0WThzeTJYaFpmSjVGa255Vm5DZGVSZUR4Yl8yZk9QeU1fTVlyYThHRXpoYzdzT0VYNG5aaGNRNExLZWpNUnFwQmtHWHhnYUk?oc=5",
+    "doi": "",
+    "source": "The Washington Post",
+    "source_type": "news",
+    "published_date": "2026-11-18",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "measles in pregnancy outcome"
+    },
+    "id": "url:c1c79fff0b79063d",
+    "first_seen": "2026-11-23",
+    "date": "2026-11-18",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
   },
   {
     "title": "‘Never Let a Tragedy Go to Waste’: Critics Accuse Colorado Rep. Brittany Pettersen of Exploiting Measles Cases in Pregnant Women to Attack Trump and RFK Jr.",
@@ -6452,7 +6941,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles vaccine pregnancy"
+      "search_term": "measles in pregnancy outcome"
     },
     "id": "url:9f3dc321c0447eb0",
     "first_seen": "2026-11-19",
@@ -6704,7 +7193,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles vaccine pregnancy"
+      "search_term": "measles outbreak pregnancy"
     },
     "id": "url:4be82c61160bd311",
     "first_seen": "2026-11-18",
@@ -7487,7 +7976,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles in pregnancy outcome"
+      "search_term": "measles post-exposure prophylaxis pregnancy"
     },
     "id": "url:acc90b70ef94d6ae",
     "first_seen": "2026-11-18",
@@ -7831,11 +8320,43 @@
     "source_type_label": "News article",
     "reviewed": false,
     "pharma": false,
-    "duplicate_count": 2,
+    "duplicate_count": 3,
     "also_reported_by": [
       "NPR",
-      "Harvard Health"
+      "Harvard Health",
+      "Telehealth.org"
     ]
+  },
+  {
+    "title": "What pregnant women should know about measles as cases grow in the US - ABC News",
+    "summary": "What pregnant women should know about measles as cases grow in the US ABC News - Breaking News, Latest News and Videos",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS0NEQlZVejBJWGN2UUwyc09hYmNqX3NEemhXamFaRDNCUWsxMElOS19nMEd4RWJ2ZnVpaG14SVBINHVoUUFFcVpXeEYxZkx2NkI3eWd6X18tRFNENng5ZXBld3I4SmZZbzVDS0RiTUJEMU1pdHhidmU2ek8zVF9sdEJ4STQ5YmIza0hidkJNVmFiWktoMWJCV3d5ZmxLeDg?oc=5",
+    "doi": "",
+    "source": "Breaking News, Latest News and Videos",
+    "source_type": "news",
+    "published_date": "2026-11-17",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "measles vaccine pregnancy"
+    },
+    "id": "url:2e8a8e2979128942",
+    "first_seen": "2026-11-10",
+    "date": "2026-11-17",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "human",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
   },
   {
     "title": "Four ways the U.S. measles status could affect you",
@@ -7880,7 +8401,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles vaccine pregnancy"
+      "search_term": "congenital measles"
     },
     "id": "url:8eecd6a250f25a27",
     "first_seen": "2026-11-18",
@@ -7963,7 +8484,11 @@
     "channel": "news",
     "source_type_label": "News article",
     "reviewed": false,
-    "pharma": false
+    "pharma": false,
+    "duplicate_count": 1,
+    "also_reported_by": [
+      "CityNews Toronto"
+    ]
   },
   {
     "title": "Measles in Pregnancy and Newborns: Lessons From Canada's Outbreak",
@@ -8212,9 +8737,8 @@
     "source_type_label": "News article",
     "reviewed": false,
     "pharma": false,
-    "duplicate_count": 2,
+    "duplicate_count": 1,
     "also_reported_by": [
-      "cbs8.com",
       "cbs19.tv"
     ]
   },
@@ -8356,7 +8880,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles outbreak pregnancy"
+      "search_term": "congenital measles"
     },
     "id": "url:a91aaf78f6e0564c",
     "first_seen": "2026-11-17",
@@ -8794,7 +9318,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles in pregnancy outcome"
+      "search_term": "measles vaccine pregnancy"
     },
     "id": "url:014c47f6a66b9aef",
     "first_seen": "2026-11-17",
@@ -9383,7 +9907,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles outbreak pregnancy"
+      "search_term": "measles vaccine pregnancy"
     },
     "id": "url:b19c75fcf9189e4c",
     "first_seen": "2026-11-05",
@@ -9414,7 +9938,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles outbreak 2026"
+      "search_term": "measles outbreak Canada"
     },
     "id": "url:defea0ed1fd42210",
     "first_seen": "2026-11-19",
@@ -9759,7 +10283,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles outbreak 2026"
+      "search_term": "measles resurgence vaccination"
     },
     "id": "url:8712144915109588",
     "first_seen": "2026-11-17",
@@ -10082,6 +10606,42 @@
     "pharma": false
   },
   {
+    "title": "Doctors are raising concerns about US babies born with measles",
+    "summary": "Doctors are raising concerns about US babies born with measles AP News",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSFM1anhXXzhKZlJuOU9wdWtZcGt5ZVVNclJ4am01NXJrTGJPeTRkZGlZZ252Zk9RWjVmTlRlQzZBVTJ5cmhKUG00TF9lWXp3N0xiNzVNUWZIRFVGRUtmNzNXZ0lfYVo5ZDM3OS00d1BuR3I4a1I5YlJEeGZVSTA0YUVSWXZ4WFFES0hQeFNYTGpmUGZuQk1rRXZjLWVhZmhCNzdDVDNn?oc=5",
+    "doi": "",
+    "source": "AP News",
+    "source_type": "news",
+    "published_date": "2026-11-16",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "congenital measles"
+    },
+    "id": "url:27823d08a89b2ee9",
+    "first_seen": "2026-11-22",
+    "date": "2026-11-16",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false,
+    "duplicate_count": 2,
+    "also_reported_by": [
+      "Breaking News, Latest News and Videos",
+      "PBS"
+    ]
+  },
+  {
     "title": "Doctor says U.S. losing measles elimination status is a \"huge public health failure\"",
     "summary": "Doctor says U.S. losing measles elimination status is a \"huge public health failure\" CBS News",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVlJNVHJ2RWZJWGljNW94MkVGX3Zza3RZcTFTVnp2b0NRLVlkbW5zOU1lX2g1WUplVGJrbnJNMzBheGZmcmp0NnQ5U09sSUlBb1ZIT3V4cjNhYUtJUHdvSnZkSTdJRUZzTjlmR3RWT0hpcUFJRnZ4Vm8tY3k5RUJYVm1aQ0tKbHlLVUk5UmJWRHAxODlHQUF3ZV85d2NOekhJZWx5VVdUd1U5UQ?oc=5",
@@ -10110,11 +10670,7 @@
     "channel": "news",
     "source_type_label": "News article",
     "reviewed": false,
-    "pharma": false,
-    "duplicate_count": 1,
-    "also_reported_by": [
-      "Yahoo"
-    ]
+    "pharma": false
   },
   {
     "title": "At least 167 pregnant Americans have been infected with measles since 2025",
@@ -10148,41 +10704,6 @@
     "pharma": false,
     "duplicate_count": 1,
     "also_reported_by": []
-  },
-  {
-    "title": "Doctors are raising concerns about US babies born with measles",
-    "summary": "Doctors are raising concerns about US babies born with measles AP News",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSFM1anhXXzhKZlJuOU9wdWtZcGt5ZVVNclJ4am01NXJrTGJPeTRkZGlZZ252Zk9RWjVmTlRlQzZBVTJ5cmhKUG00TF9lWXp3N0xiNzVNUWZIRFVGRUtmNzNXZ0lfYVo5ZDM3OS00d1BuR3I4a1I5YlJEeGZVSTA0YUVSWXZ4WFFES0hQeFNYTGpmUGZuQk1rRXZjLWVhZmhCNzdDVDNn?oc=5",
-    "doi": "",
-    "source": "AP News",
-    "source_type": "news",
-    "published_date": "2026-11-16",
-    "journal": "",
-    "authors": "",
-    "affiliations": "",
-    "extra": {
-      "search_term": "congenital measles"
-    },
-    "id": "url:27823d08a89b2ee9",
-    "first_seen": "2026-11-22",
-    "date": "2026-11-16",
-    "policy_area": [
-      "general_measles"
-    ],
-    "policy_area_labels": [
-      "General measles"
-    ],
-    "pregnancy_related": false,
-    "species": "na",
-    "canadian": false,
-    "channel": "news",
-    "source_type_label": "News article",
-    "reviewed": false,
-    "pharma": false,
-    "duplicate_count": 1,
-    "also_reported_by": [
-      "Breaking News, Latest News and Videos"
-    ]
   },
   {
     "title": "The New Measles",
@@ -10320,7 +10841,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles vaccine pregnancy"
+      "search_term": "MMR vaccine pregnancy safety"
     },
     "id": "url:00c99df89351be50",
     "first_seen": "2026-11-16",
@@ -10572,7 +11093,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles vaccine pregnancy"
+      "search_term": "congenital measles"
     },
     "id": "url:8163052d1f31ddc8",
     "first_seen": "2026-11-16",
@@ -10696,7 +11217,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles vaccine pregnancy"
+      "search_term": "congenital measles"
     },
     "id": "url:67014f3d3736f422",
     "first_seen": "2026-11-17",
@@ -10744,11 +11265,7 @@
     "channel": "news",
     "source_type_label": "News article",
     "reviewed": false,
-    "pharma": false,
-    "duplicate_count": 1,
-    "also_reported_by": [
-      "WBZ NewsRadio 1030"
-    ]
+    "pharma": false
   },
   {
     "title": "CDC Reports 13 Congenital Measles Cases",
@@ -10978,14 +11495,14 @@
     "summary": "US Stands to Lose Measles Elimination Status as Multiple States Face The Worst Outbreaks in Nearly Three Decades Health Policy Watch",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YVlNhTThWMUZqUnc0RDV6a2V4eEFOcWJ1bXhBSXRyQkxsRDd0a0FMYnBTSG5HSFM0UnpucUxnelNaS2dRbTRIenNnamZxbUpkNERhY2ZsT1hKNUFpWWdSVDAwMWkyTlY3UnIyRUpyYnRxZXNhRjBTUkVB?oc=5",
     "doi": "",
-    "source": "Health Policy Watch",
+    "source": "News",
     "source_type": "news",
     "published_date": "2026-11-14",
     "journal": "",
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles outbreak 2026"
+      "feed": "measles outbreak search"
     },
     "id": "url:f13145654a57716f",
     "first_seen": "2026-11-15",
@@ -11580,17 +12097,20 @@
   },
   {
     "title": "Barriers and strategies to improve vaccination access, acceptance, and uptake: A systematic review and global analysis of WHO/UNICEF vaccination coverage data",
-    "summary": "To synthesize evidence on barriers and strategies related to vaccination access, acceptance, and uptake, and to describe global and regional patterns in vaccination coverage from 2000 to 2024. Mixed-methods evidence synthesis with descriptive longitudinal analysis. We systematically searched the literature using a Population-Concept-Context framework and synthesized included studies thematically. We also descriptively analyzed the 2025 release of WHO/UNICEF Estimates of National Immunization Coverage (WUENIC) data for 2000-2024, comparing coverage patterns across vaccine antigens and WHO regions. Analysis of WUENIC data revealed substantial regional and antigen-specific disparities in vaccination coverage. Long-established vaccines, including BCG, DTP, polio, and measles, maintained the highest global coverage. The WHO European and Western Pacific regions demonstrated the strongest performance, whereas the WHO African region consistently recorded the lowest coverage, particularly for newer and second-dose vaccines.The review identified multifaceted barriers, including low risk perception, vaccine hesitancy, social and cultural influences, physical access constraints, weak health systems, and policy and financing limitations. Climate-related events and system shocks further disrupted immunization services. Effective strategies included decentralized and integrated service delivery, strengthened supply chains, behavioral and communication interventions, community engagement, trust-building, supportive policies, sustainable financing, robust health information systems, and equity-focused approaches. System resilience and crisis preparedness emerged as critical for sustaining immunization services. Improving vaccination access, acceptance, and uptake requires integrated, equity-oriented, and resilient strategies that address both demand- and supply-side barriers while strengthening trust, health systems, and preparedness for emerging global challenges.",
+    "summary": "<h4>Objectives</h4>To synthesize evidence on barriers and strategies related to vaccination access, acceptance, and uptake, and to describe global and regional patterns in vaccination coverage from 2000 to 2024.<h4>Study design</h4>Mixed-methods evidence synthesis with descriptive longitudinal analysis.<h4>Methods</h4>We systematically searched the literature using a Population-Concept-Context framework and synthesized included studies thematically. We also descriptively analyzed the 2025 release of WHO/UNICEF Estimates of National Immunization Coverage (WUENIC) data for 2000-2024, comparing coverage patterns across vaccine antigens and WHO regions.<h4>Results</h4>Analysis of WUENIC data revealed substantial regional and antigen-specific disparities in vaccination coverage. Long-established vaccines, including BCG, DTP, polio, and measles, maintained the highest global coverage. The WHO European and Western Pacific regions demonstrated the strongest performance, whereas the WHO African region consistently recorded the lowest coverage, particularly for newer and second-dose vaccines.The review identified multifaceted barriers, including low risk perception, vaccine hesitancy, social and cultural influences, physical access constraints, weak health systems, and policy and financing limitations. Climate-related events and system shocks further disrupted immunization services. Effective strategies included decentralized and integrated service delivery, strengthened supply chains, behavioral and communication interventions, community engagement, trust-building, supportive policies, sustainable financing, robust health information systems, and equity-focused approaches. System resilience and crisis preparedness emerged as critical for sustaining immunization services.<h4>Conclusion</h4>Improving vaccination access, acceptance, and uptake requires integrated, equity-oriented, and resilient strategies that address both demand- and supply-side barriers while strengthening trust, health systems, and preparedness for emerging global challenges.",
     "url": "https://doi.org/10.1016/j.puhip.2026.100882",
     "doi": "10.1016/j.puhip.2026.100882",
-    "source": "PubMed",
+    "source": "Europe PMC",
     "source_type": "journal_article",
     "published_date": "2026-11-13",
     "journal": "Public health in practice (Oxford, England)",
-    "authors": "Gizaw Z",
+    "authors": "Gizaw Z.",
     "affiliations": "Department of Environmental and Occupational Health and Safety, Institute of Public Health, College of Medicine and Health Sciences, University of Gondar, Gondar, Ethiopia. | Addis Continental Institute of Public Health, Addis Ababa, Ethiopia. | Department of Geography and Planning, University of Saskatchewan, 117 Science Place, Saskatoon, Saskatchewan, S7N 5C8, Canada.",
     "extra": {
-      "pmid": "43106910"
+      "pmid": "43106910",
+      "cited_by": 0,
+      "open_access": false,
+      "preprint_server": ""
     },
     "id": "doi:10.1016/j.puhip.2026.100882",
     "first_seen": "2026-11-29",
@@ -11606,37 +12126,6 @@
     "canadian": true,
     "channel": "journals",
     "source_type_label": "Journal article",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
-    "title": "Babies In The US Are Being Born With Measles, Sparking Concern From Top Doctors – How Did We Get Here?",
-    "summary": "Babies In The US Are Being Born With Measles, Sparking Concern From Top Doctors – How Did We Get Here? IFLScience",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObFVwNW9LZ3ZtaThuNXdhU1ZvSVVReHgwRk5iYzUzR2RxWnd6TjBsU2c2bnFzazBlOE5BaFlMdlpRemNEVm1Xd0tVODkxU3BWQUM0WnFzMXQzNUhFcFF3blhNazRReVVNVFJxSGR4V0x0a0pTNUROZ0Z0VjhRM0gwcHBaME1MYnpZMXZHUHREZnA0ZzM4VU5fLWFUSmYxM1VPckdUU2dnalpYOGE5ejEtOHd4M0dtRUxEWVo4Q1o2V3l2VTFEaHZPLS1ubw?oc=5",
-    "doi": "",
-    "source": "IFLScience",
-    "source_type": "news",
-    "published_date": "2026-11-13",
-    "journal": "",
-    "authors": "",
-    "affiliations": "",
-    "extra": {
-      "search_term": "congenital measles"
-    },
-    "id": "url:6683df745c7c1f06",
-    "first_seen": "2026-11-19",
-    "date": "2026-11-13",
-    "policy_area": [
-      "general_measles"
-    ],
-    "policy_area_labels": [
-      "General measles"
-    ],
-    "pregnancy_related": false,
-    "species": "na",
-    "canadian": false,
-    "channel": "news",
-    "source_type_label": "News article",
     "reviewed": false,
     "pharma": false
   },
@@ -12694,7 +13183,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "MMR vaccine pregnancy safety"
+      "search_term": "measles outbreak pregnancy"
     },
     "id": "url:1908a4f5ced8a5a5",
     "first_seen": "2026-11-12",
@@ -12818,7 +13307,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles outbreak Canada"
+      "search_term": "measles outbreak 2026"
     },
     "id": "url:a9081f1cce7167cd",
     "first_seen": "2026-11-05",
@@ -13132,9 +13621,7 @@
     "reviewed": false,
     "pharma": false,
     "duplicate_count": 1,
-    "also_reported_by": [
-      "News"
-    ]
+    "also_reported_by": []
   },
   {
     "title": "US faces loss of measles-free status as experts meet for review",
@@ -14066,7 +14553,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles vaccine pregnancy"
+      "search_term": "MMR second dose age schedule"
     },
     "id": "url:b32c25b4f045f5bf",
     "first_seen": "2026-11-10",
@@ -14159,7 +14646,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "MMR second dose age schedule"
+      "search_term": "MMR 18 months schedule recommendation"
     },
     "id": "url:c59ecf3a290e76bd",
     "first_seen": "2026-11-10",
@@ -14289,7 +14776,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles outbreak 2026"
+      "search_term": "measles in pregnancy outcome"
     },
     "id": "url:dadba6c61c3ca73c",
     "first_seen": "2026-11-11",
@@ -14820,6 +15307,42 @@
     "pharma": false
   },
   {
+    "title": "New Mother’s Death Adds to Measles Toll as Pregnancy Warnings Grow",
+    "summary": "New Mother’s Death Adds to Measles Toll as Pregnancy Warnings Grow Infectious Disease Advisor",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGMwVjBMcWUtZGU2aWNLa1dQa0NCa2VVWjY2Q21ScU9XWlNIV29GNUh3d1NjeHhXR3hhR2lmcjBxbTFUODhzVEpyNS1vNDBMOUJzOEhIZEFNaU9CWkVSS0J3RjJDTlNOWFQxVV9UdHRfd2hTb1FCMG5haGcyVG1PMTBaaEYyN2EtcFJQS2syRkFWSjdtLVk5UjNhenBkVVFuYXZmQXZ4dXdBS0FldzZUYWRB?oc=5",
+    "doi": "",
+    "source": "Infectious Disease Advisor",
+    "source_type": "news",
+    "published_date": "2026-11-09",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "measles outbreak pregnancy"
+    },
+    "id": "url:e7a394b1db202c0d",
+    "first_seen": "2026-11-09",
+    "date": "2026-11-09",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false,
+    "duplicate_count": 2,
+    "also_reported_by": [
+      "U.S. News & World Report",
+      "Neurology Advisor"
+    ]
+  },
+  {
     "title": "Congenital Measles Wasn’t a Problem When Everyone Got Measles as a Kid — Vaccines Changed That",
     "summary": "Congenital Measles Wasn’t a Problem When Everyone Got Measles as a Kid — Vaccines Changed That Science, Public Health Policy and the Law",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX3BDcFkxV1VmOVlON2pFeXdoQzZ6U2k1cnIxM3puaG1SZzRYOGlVLVhDbGNPakJUQW5HSWNNWFI2d3JxNTBaR1RpN0h5MUtsbDJUSEgwSkEwcFR3SW1IRVJYZ0QwNi15R2NlWU1GcjZnZ3J1Wk5OU1JlMlRhQWJUdHJfZVlvODZQLWJMUkE2ZGpvTU15YWJnRS1JZmFsMlhXOFJ5TWk4cE40eFQxOV9UTi1lbEJHb2FDd1pzTG5DdnpFQTV6MEhyOHln?oc=5",
@@ -14852,41 +15375,6 @@
     "duplicate_count": 1,
     "also_reported_by": [
       "Final Call News"
-    ]
-  },
-  {
-    "title": "New Mother’s Death Adds to Measles Toll as Pregnancy Warnings Grow",
-    "summary": "New Mother’s Death Adds to Measles Toll as Pregnancy Warnings Grow Infectious Disease Advisor",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGMwVjBMcWUtZGU2aWNLa1dQa0NCa2VVWjY2Q21ScU9XWlNIV29GNUh3d1NjeHhXR3hhR2lmcjBxbTFUODhzVEpyNS1vNDBMOUJzOEhIZEFNaU9CWkVSS0J3RjJDTlNOWFQxVV9UdHRfd2hTb1FCMG5haGcyVG1PMTBaaEYyN2EtcFJQS2syRkFWSjdtLVk5UjNhenBkVVFuYXZmQXZ4dXdBS0FldzZUYWRB?oc=5",
-    "doi": "",
-    "source": "Infectious Disease Advisor",
-    "source_type": "news",
-    "published_date": "2026-11-09",
-    "journal": "",
-    "authors": "",
-    "affiliations": "",
-    "extra": {
-      "search_term": "measles outbreak pregnancy"
-    },
-    "id": "url:e7a394b1db202c0d",
-    "first_seen": "2026-11-09",
-    "date": "2026-11-09",
-    "policy_area": [
-      "general_measles"
-    ],
-    "policy_area_labels": [
-      "General measles"
-    ],
-    "pregnancy_related": false,
-    "species": "na",
-    "canadian": false,
-    "channel": "news",
-    "source_type_label": "News article",
-    "reviewed": false,
-    "pharma": false,
-    "duplicate_count": 1,
-    "also_reported_by": [
-      "U.S. News & World Report"
     ]
   },
   {
@@ -16768,37 +17256,6 @@
     },
     "id": "url:f3c517e1dffb3b82",
     "first_seen": "2026-11-07",
-    "date": "2026-11-06",
-    "policy_area": [
-      "general_measles"
-    ],
-    "policy_area_labels": [
-      "General measles"
-    ],
-    "pregnancy_related": false,
-    "species": "na",
-    "canadian": false,
-    "channel": "news",
-    "source_type_label": "News article",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
-    "title": "Map: Track the spread of measles in the U.S.",
-    "summary": "Map: Track the spread of measles in the U.S. NBC News",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbE5SY1JYYnNMX1pQUlQ3aWxCUWdqZFlNbTR4dUtWaDBxQXFTOEZvemktbms3RzJqeFdSMWpFNVhIazcxR1FSVm1jaEgtRnd1NnVzRElYR2RuYlp3U0x3aTROYnNMc1BHeEhhVnhSZUtBQkdKZUlPUmlVWWhCOEIxNTRpbXFwaDU0dkllZw?oc=5",
-    "doi": "",
-    "source": "NBC News",
-    "source_type": "news",
-    "published_date": "2026-11-06",
-    "journal": "",
-    "authors": "",
-    "affiliations": "",
-    "extra": {
-      "search_term": "measles resurgence vaccination"
-    },
-    "id": "url:193212d320c4f039",
-    "first_seen": "2026-11-05",
     "date": "2026-11-06",
     "policy_area": [
       "general_measles"
@@ -20473,7 +20930,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles in pregnancy outcome"
+      "search_term": "measles vaccine pregnancy"
     },
     "id": "url:a2ab687205294274",
     "first_seen": "2026-11-05",
@@ -20758,7 +21215,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles outbreak 2026"
+      "search_term": "measles outbreak Canada"
     },
     "id": "url:871ee82a32533d4e",
     "first_seen": "2026-11-05",
@@ -21863,7 +22320,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles vaccine pregnancy"
+      "search_term": "IVIg measles pregnancy"
     },
     "id": "url:a0373af3dae3075c",
     "first_seen": "2026-11-05",
@@ -21887,14 +22344,14 @@
     "summary": "Additional 178 cases of measles reported by US health authorities amid outbreak The Guardian",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BX2FfNHd6TlpjcmFhZXVRR00tcEhVTTgxZEtEVFRLWHItS0VCVVI4NjN3Sk5zd3ZLUlpqRWxsakZkd2RCTElxOGZKLWg5aTB3emw3X1ozV1JrTWdjN29nZkR3cnEyQ25oUkFhaGh3NjJacGxOUThuQWphcnltZkE?oc=5",
     "doi": "",
-    "source": "The Guardian",
+    "source": "News",
     "source_type": "news",
     "published_date": "2026-10-24",
     "journal": "",
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles outbreak 2026"
+      "feed": "measles outbreak search"
     },
     "id": "url:54e3a28d278b7706",
     "first_seen": "2026-11-05",
@@ -22221,14 +22678,14 @@
     "summary": "US measles cases hit 4,588, more than twice last year’s total CIDRAP",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUVhRMWxfUzNER0llakRzWVp5SE1YcnVwbUFpUUJtX3F1MWI3OHpNZGhndUdxLXBpWnRPTHp2dzRuMnVib0N2Q3Y1dHoya2xMclp3Vk9rdldaWUJiX1hfMzBTTkxOWGFjUllvc1MwMEx0MEZEVDc0OEZxU0NwV0pYOE1XcTZCeElNQndFcjF3U3I5NWM?oc=5",
     "doi": "",
-    "source": "CIDRAP",
+    "source": "News",
     "source_type": "news",
     "published_date": "2026-10-23",
     "journal": "",
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles outbreak 2026"
+      "feed": "measles outbreak search"
     },
     "id": "url:2e5f3275caa423e9",
     "first_seen": "2026-11-07",
@@ -22352,7 +22809,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles in pregnancy outcome"
+      "search_term": "measles outbreak pregnancy"
     },
     "id": "url:4703e119239250e0",
     "first_seen": "2026-11-05",
@@ -23188,7 +23645,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles vaccine pregnancy"
+      "search_term": "IVIg measles pregnancy"
     },
     "id": "url:f0442c73bd5fd7d8",
     "first_seen": "2026-11-05",
@@ -24239,7 +24696,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles outbreak 2026"
+      "search_term": "measles outbreak Canada"
     },
     "id": "url:c88014044368210f",
     "first_seen": "2026-11-05",
@@ -25099,7 +25556,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "MMR second dose age schedule"
+      "search_term": "measles outbreak 2026"
     },
     "id": "url:498d6fb65576cede",
     "first_seen": "2026-11-05",
@@ -26339,6 +26796,37 @@
     ],
     "pregnancy_related": false,
     "species": "human",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "CDC recommends earlier measles vaccine doses as Pennsylvania cases near 1,000",
+    "summary": "CDC recommends earlier measles vaccine doses as Pennsylvania cases near 1,000 FOX43",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOOXJNYVFTRFplbjl6U1RQNDVhdng1TDRSSm1hWTlmanoyZ1hVRjdCVTJka1hhaEZ2bHQtLVZOOEdkaERoekphSEllbUw0dEpNSFhDMG9nUDh1a00wcjIyb2FOMnRBSjU5cG1TbmxudFRxVnZsUXBDSjhkX0RuNzVBeGVRM3lQNjhrSFljX2NWbmgwTW9sWk1CbUNYRkRoVlVVT01wRUp2RXowMTAxMjA1Qm16dE56MFR5dzlBRXY3dzdoYVk0TVRRaDltSVRjMDFRblZlYnNSXzFTLUdyQUVOYzRIeU1ucS1GQmxReWl6NUg?oc=5",
+    "doi": "",
+    "source": "FOX43",
+    "source_type": "news",
+    "published_date": "2026-10-05",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "MMR second dose age schedule"
+    },
+    "id": "url:ad0e8ec4a2077c34",
+    "first_seen": "2026-12-01",
+    "date": "2026-10-05",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
     "canadian": false,
     "channel": "news",
     "source_type_label": "News article",
@@ -29315,7 +29803,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "congenital measles"
+      "search_term": "measles in pregnancy outcome"
     },
     "id": "url:0016f75a3e182f9e",
     "first_seen": "2026-11-09",
@@ -29969,7 +30457,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "congenital measles"
+      "search_term": "measles outbreak 2026"
     },
     "id": "url:56eb1e760c92c9b9",
     "first_seen": "2026-11-05",
@@ -30687,7 +31175,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "MMR 18 months schedule recommendation"
+      "search_term": "MMR second dose age schedule"
     },
     "id": "url:ec7402b385a8ec1c",
     "first_seen": "2026-11-23",
@@ -32011,7 +32499,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles in pregnancy outcome"
+      "search_term": "measles vaccine pregnancy"
     },
     "id": "url:d6b3f2c0867f1ec7",
     "first_seen": "2026-11-05",
@@ -32402,6 +32890,40 @@
     },
     "id": "doi:10.1016/j.ijid.2026.109110",
     "first_seen": "2026-11-05",
+    "date": "2026-09-07",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "human",
+    "canadian": false,
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "Five-year descriptive epidemiology of measles in Punjab, Pakistan, 2022-2026: trends, age distribution, and geographic burden; a retrospective surveillance study",
+    "summary": "Measles resurgences following the COVID-19 pandemic have placed millions of unvaccinated children at risk across South Asia. Punjab, Pakistan's most populous province with approximately 125 million residents, experienced a sustained measles epidemic from 2022 to 2024. This study describes the five-year epidemiology of measles in Punjab using individual-level surveillance data from the provincial Expanded Program on Immunization (EPI) surveillance system. We conducted a retrospective descriptive analysis of 72,565 suspected measles case records from the Punjab EPI VPD surveillance line-list, epidemiological week 1 of 2022 through epidemiological week 23 of 2026. Variables analyzed included case counts, incidence rates per 100,000 population, age at illness onset, sex, vaccination status, case outcomes, and district-level geographic distribution. District-level population denominators adjusted for annual growth were applied to calculate incidence rates. Statistical analysis used the Cochran-Armitage trend test, Wilson 95% confidence intervals, and Spearman rank correlation. Reported measles cases escalated from 6,613 in 2022 to a peak of 23,623 in 2024 (incidence 18.92 per 100,000 population), before declining to 19,913 in 2025 and 9,898 through week 23 of 2026. Overall, 184 deaths were recorded (case fatality ratio [CFR] 0.25%). Male cases predominated (57-58% annually; M:F ratio 1.40:1). The proportion of infants under 12 months rose from 37.3% (95% CI 36.2-38.5%) in 2022 to 47.9% (95% CI 46.9-48.9%) in 2026 (Cochran-Armitage z = 12.77, p < 0.0001), with median age at infection declining from 18 months (IQR 8-42) to 12 months (IQR 7-36). Zero-dose cases peaked at 49.6% (95% CI 49.0-50.2%) in 2024 (z = 3.37, p = 0.0008). Chiniot (62.95 per 100,000) and Jhang (59.98 per 100,000) bore the highest district incidence in 2024. Reported first-dose measles-containing vaccine (MCV1) coverage was paradoxically positively correlated with district measles incidence (Spearman rho = + 0.370, p = 0.027), consistent with surveillance activity bias. Punjab experienced a measles epidemic peaking in 2024, with 72,565 reported suspected cases and 184 deaths across 2022 to 2026, driven by accumulation of unvaccinated children within districts reporting nominally high MCV1 coverage. The progressive shift in disease burden toward infants under 12 months demands renewed focus on vaccination system quality, zero-dose outreach, and surveillance sensitivity. These findings are relevant to other high-burden EMRO settings facing similar immunization system challenges.",
+    "url": "https://doi.org/10.1186/s12879-026-14359-3",
+    "doi": "10.1186/s12879-026-14359-3",
+    "source": "Europe PMC",
+    "source_type": "journal_article",
+    "published_date": "2026-09-07",
+    "journal": "BMC infectious diseases",
+    "authors": "Saleem MM, Ahmed J, Khursid F, Bhatti M, Mian M.",
+    "affiliations": "VPD Surveillance, World Health Organization, Lahore, Punjab, Pakistan. msaleem@who.int. | World Health Organization Sub-Office, Lahore, Punjab, Pakistan. | Rajanpur, Government of Punjab, Punjab, Pakistan. | Health and Population Department, Government of Punjab, Lahore, Punjab, Pakistan. | World Health Organization, Lahore, Punjab, Pakistan.",
+    "extra": {
+      "pmid": "43107926",
+      "cited_by": 0,
+      "open_access": false,
+      "preprint_server": ""
+    },
+    "id": "doi:10.1186/s12879-026-14359-3",
+    "first_seen": "2026-12-01",
     "date": "2026-09-07",
     "policy_area": [
       "general_measles"
@@ -34236,7 +34758,7 @@
     "affiliations": "Rio de Janeiro.",
     "extra": {
       "pmid": "42665312",
-      "cited_by": 0,
+      "cited_by": 1,
       "open_access": false,
       "preprint_server": ""
     },
@@ -34269,7 +34791,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles vaccine pregnancy"
+      "search_term": "measles outbreak pregnancy"
     },
     "id": "url:f65107e54bc79ad6",
     "first_seen": "2026-11-05",
@@ -37394,7 +37916,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "MMR 18 months schedule recommendation"
+      "search_term": "MMR second dose age schedule"
     },
     "id": "url:60f93c058b052983",
     "first_seen": "2026-11-05",
@@ -38205,7 +38727,7 @@
     "affiliations": "Department of Veterinary & Biomedical Sciences, College of Veterinary Medicine, University of Minnesota, Twin Cities, MN, USA.",
     "extra": {
       "pmid": "42576343",
-      "cited_by": 0,
+      "cited_by": 2,
       "open_access": true,
       "preprint_server": ""
     },
@@ -38505,7 +39027,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "ACIP measles vaccine guidance"
+      "search_term": "measles vaccine schedule change"
     },
     "id": "url:c045f80b4a055951",
     "first_seen": "2026-11-05",
@@ -38808,8 +39330,9 @@
     "source_type_label": "News article",
     "reviewed": false,
     "pharma": false,
-    "duplicate_count": 1,
+    "duplicate_count": 2,
     "also_reported_by": [
+      "CityNews Toronto",
       "650 CKOM"
     ]
   },
@@ -40175,37 +40698,6 @@
     "canadian": false,
     "channel": "journals",
     "source_type_label": "Journal article",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
-    "title": "Measles has a record-breaking resurgence across the US largely due to misinformation",
-    "summary": "Measles has a record-breaking resurgence across the US largely due to misinformation The Independent",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZE9rZXZCTW1IakxtODJDdEdZQUlyLTdrbVBQS1hSTHFrMVp3TGR2VmVCVTJuSTVPeHFZdGI5WTJqVlFfazRJcTlXak5UdXBHdzRrZ1JVQVVDTHB5eWlwbGdrTVVJZ1FIMHFzN0ppWTZEUVRDVkt5RVpoZzdvQmZjLTAxdTl6WlVKOEVGZUc0bzVYeGg4OExUZkkyOA?oc=5",
-    "doi": "",
-    "source": "The Independent",
-    "source_type": "news",
-    "published_date": "2026-08-01",
-    "journal": "",
-    "authors": "",
-    "affiliations": "",
-    "extra": {
-      "search_term": "measles resurgence vaccination"
-    },
-    "id": "url:f8cc00befc1736b7",
-    "first_seen": "2026-11-05",
-    "date": "2026-08-01",
-    "policy_area": [
-      "general_measles"
-    ],
-    "policy_area_labels": [
-      "General measles"
-    ],
-    "pregnancy_related": false,
-    "species": "na",
-    "canadian": false,
-    "channel": "news",
-    "source_type_label": "News article",
     "reviewed": false,
     "pharma": false
   },
@@ -51093,7 +51585,7 @@
     "affiliations": "Department of Health Statistics, School of Public Health, China Medical University, Shenyang, China. | School of Public Health, Shanghai Jiao Tong University School of Medicine, Shanghai, China. | Institute of Clinical Medicine, Ruijin Hospital LuWan Branch, Shanghai Jiao Tong University School of Medicine, Shanghai, China. | School of Public Health, Shanghai Jiao Tong University School of Medicine, Shanghai, China. | Institute of Clinical Medicine, Ruijin Hospital LuWan Branch, Shanghai Jiao Tong University School of Medicine, Shanghai, China. | Department of Health Statistics, School of Public Health, China Medical University, Shenyang, China. | Key Laboratory of Environmental Stress and Chronic Disease Control and Prevention, Ministry of Education, China Medical University, Shenyang, China. | Institute of Clinical Medicine, Ruijin Hospital LuWan Branch, Shanghai Jiao Tong University School of Medicine, Shanghai, China.",
     "extra": {
       "pmid": "42138255",
-      "cited_by": 0,
+      "cited_by": 2,
       "open_access": true,
       "preprint_server": ""
     },
@@ -53504,7 +53996,7 @@
     "affiliations": "Faculty of Medicine, \"Grigore T. Popa\" University of Medicine and Pharmacy, 700115 Iasi, Romania. | \"St. Parascheva\" Clinical Hospital of Infectious Diseases, 700116 Iasi, Romania. | Faculty of Medicine, \"Grigore T. Popa\" University of Medicine and Pharmacy, 700115 Iasi, Romania. | \"St. Parascheva\" Clinical Hospital of Infectious Diseases, 700116 Iasi, Romania. | Faculty of Medicine, \"Grigore T. Popa\" University of Medicine and Pharmacy, 700115 Iasi, Romania. | \"St. Parascheva\" Clinical Hospital of Infectious Diseases, 700116 Iasi, Romania. | \"St. Parascheva\" Clinical Hospital of Infectious Diseases, 700116 Iasi, Romania. | Faculty of Medicine, \"Grigore T. Popa\" University of Medicine and Pharmacy, 700115 Iasi, Romania.",
     "extra": {
       "pmid": "42195089",
-      "cited_by": 1,
+      "cited_by": 3,
       "open_access": true,
       "preprint_server": ""
     },
