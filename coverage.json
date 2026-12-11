@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-10T01:50:10.336600+00:00",
-  "total": 2380,
+  "updated_at": "2026-12-11T04:32:34.434925+00:00",
+  "total": 2402,
   "latest_signal": {
     "id": "doi:10.4103/aam.aam_939_26",
     "title": "Epidemiological Characteristics and Clinical Outcomes of Vaccine-associated Urticaria: A Retrospective Cross-sectional Analysis of the Vaccine Adverse Event Reporting System Database (1990-2025)",
     "url": "https://doi.org/10.4103/aam.aam_939_26",
-    "source": "Europe PMC",
+    "source": "PubMed",
     "channel": "surveillance",
     "date": "2026-11-03",
-    "age_days": 37
+    "age_days": 38
   },
   "latest_official_date": "2026-11-03",
   "latest_signal_max_age_days": 45,
@@ -17,13 +17,13 @@
       "id": "journals",
       "label": "Journals (Europe PMC / PubMed)",
       "icon": "📄",
-      "count": 1112
+      "count": 1118
     },
     {
       "id": "preprints",
       "label": "Preprints (bioRxiv / medRxiv)",
       "icon": "📋",
-      "count": 183
+      "count": 179
     },
     {
       "id": "trials",
@@ -53,7 +53,7 @@
       "id": "news",
       "label": "News",
       "icon": "📰",
-      "count": 890
+      "count": 910
     },
     {
       "id": "press",
@@ -71,17 +71,17 @@
     {
       "id": "pregnancy_infection",
       "label": "Measles/rubella infection in pregnancy",
-      "count": 98
+      "count": 99
     },
     {
       "id": "schedule_timing",
       "label": "Second-dose timing",
-      "count": 34
+      "count": 35
     },
     {
       "id": "general_measles",
       "label": "General measles",
-      "count": 2234
+      "count": 2254
     }
   ],
   "fetcher_log": [
@@ -90,56 +90,56 @@
       "fetched": 3,
       "kept": 3,
       "error": null,
-      "fetched_at": "2026-12-10T01:36:19.050682+00:00"
+      "fetched_at": "2026-12-11T04:31:10.452150+00:00"
     },
     {
       "source": "PubMed (new measles papers)",
-      "fetched": 362,
-      "kept": 353,
+      "fetched": 358,
+      "kept": 351,
       "error": null,
-      "fetched_at": "2026-12-10T01:36:23.904242+00:00"
+      "fetched_at": "2026-12-11T04:31:14.836241+00:00"
     },
     {
       "source": "Europe PMC (journals + preprints)",
-      "fetched": 2832,
-      "kept": 907,
+      "fetched": 0,
+      "kept": 0,
       "error": null,
-      "fetched_at": "2026-12-10T01:45:51.123503+00:00"
+      "fetched_at": "2026-12-11T04:32:10.809666+00:00"
     },
     {
       "source": "ClinicalTrials.gov",
       "fetched": 175,
       "kept": 175,
       "error": null,
-      "fetched_at": "2026-12-10T01:45:52.638096+00:00"
+      "fetched_at": "2026-12-11T04:32:12.306207+00:00"
     },
     {
       "source": "WHO IRIS (guidance / SAGE reports)",
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetched_at": "2026-12-10T01:49:53.567832+00:00"
+      "fetched_at": "2026-12-11T04:32:19.999606+00:00"
     },
     {
       "source": "Measles outbreak news (WHO DON / targeted)",
       "fetched": 43,
       "kept": 41,
       "error": null,
-      "fetched_at": "2026-12-10T01:49:55.216946+00:00"
+      "fetched_at": "2026-12-11T04:32:21.671688+00:00"
     },
     {
       "source": "Direct feeds (CIDRAP/ProMED/MMWR/ECDC/…)",
       "fetched": 121,
       "kept": 0,
       "error": null,
-      "fetched_at": "2026-12-10T01:49:58.404448+00:00"
+      "fetched_at": "2026-12-11T04:32:25.461919+00:00"
     },
     {
       "source": "Google News (CBC/STAT/Reuters/PHAC/…)",
-      "fetched": 425,
-      "kept": 328,
+      "fetched": 413,
+      "kept": 318,
       "error": null,
-      "fetched_at": "2026-12-10T01:50:05.491971+00:00"
+      "fetched_at": "2026-12-11T04:32:32.531313+00:00"
     }
   ]
 }
