@@ -124,18 +124,114 @@
     "pharma": false
   },
   {
+    "title": "Health officials report 74 new measles cases in Pennsylvania - ABC News",
+    "summary": "Health officials report 74 new measles cases in Pennsylvania ABC News - Breaking News, Latest News and Videos",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMndFcnFqeFdqTUE0Y0ZmNFdhQ1ViX2dXWWJtbjQyelNpYUZ3TjlLMnRjamxHSmFvRTZzc3VHTFltckRKVkdFQzJLenB5UDhFUVd6dmhnLTZlbE92UzkzcVMwMWRXbkF6WDJlcEFDa3ZSZFkwLXRPYVVrVjlQUk1XakpXSl9Wd0tsa3ZHOUJzQUJHUWFkUjJ1cXZKelVxNGxKMlFDUmlR0gGrAUFVX3lxTE53WjhWUE9JcEJQYjFsVDU5amhWbWs5cldIbllpbTVrd0NvamFpVy1WTUFhMVdfSkFxdzhKeWhHY0ZlWUdYQ0JPV2E3am5QR0ZORjRISUI4S2ZVVy1IMTNyRUk4OC1taTlwbGk4N0VfempYekNwWmNnSUpBcmNUNnlZaEFiSVBhTWZkY1ZwOG5tN1ZmRml5cWhOLUEwVURETzZuQVN2bGp4VS1rSQ?oc=5",
+    "doi": "",
+    "source": "News",
+    "source_type": "news",
+    "published_date": "2026-12-19",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "feed": "measles outbreak search"
+    },
+    "id": "url:749f164d28b696f6",
+    "first_seen": "2026-11-25",
+    "date": "2026-12-19",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "Measles Resurgence Exposes Gaps in Public Health Data Systems",
+    "summary": "Measles Resurgence Exposes Gaps in Public Health Data Systems Contagion Live",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbVBfcU56RHh5ay1hQXVpSnotXzFSdGVGQjlnOGFvQ2tRb3RVV2hFeWlyNkhqSW1qUjlIS1FUcEVLUFJ3M1FlaDRyRkRkSlZrdk9vY3Jza1hDV0x3c0xvTU0wXzdlRHpsSHZZWUVMTGpvWHYtbmNJa2E1aWpySlR6M21qdmxwS0dVUnRlNWl2bm1ZZGdrUHpiWV9BQ0g?oc=5",
+    "doi": "",
+    "source": "Contagion Live",
+    "source_type": "news",
+    "published_date": "2026-12-19",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "measles resurgence vaccination"
+    },
+    "id": "url:02284c1ab049dc25",
+    "first_seen": "2026-12-19",
+    "date": "2026-12-19",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "Research Methodologies for Global Health Equity: Mixed Methods Approaches",
+    "summary": "In this issue of <i>Creative Nursing</i>, we introduce a new series, Research Methodologies for Global Health Equity. The intention of this series is to help nurse researchers design and conduct inquiries that generate actionable evidence for reducing health inequities within and across countries. This first editorial focuses on mixed methods research (MMR). Understanding and addressing complex and multilevel individual, sociocultural, structural, behavioral, and biological determinants is integral to health equity research. MMR integrates qualitative and quantitative approaches; hence it can be an excellent methodology for such multilevel examination. This editorial offers five practical and specific considerations for using MMR in global health equity research that go beyond the fundamental procedural guidance found in the generic MMR literature: (a) addressing power dynamics and incorporating positionality, (b) prioritizing inclusive engagement and partnership with interest-holders, (c) incorporating an intersectional lens, (d) implementing data disaggregation, and (e) generating both specific and global metainferences. Each consideration is illustrated with a published MMR study. The next editorials will focus on participatory approaches, trauma-informed approaches, and art-based inquiries.",
+    "url": "https://doi.org/10.1177/10784535261518529",
+    "doi": "10.1177/10784535261518529",
+    "source": "Europe PMC",
+    "source_type": "journal_article",
+    "published_date": "2026-12-18",
+    "journal": "Creative nursing",
+    "authors": "Masih Y, Sundus A, Younas A, Fàbregues S.",
+    "affiliations": "Memorial University of Newfoundland, St. John's, Newfoundland and Labrador, Canada. | Memorial University of Newfoundland, St. John's, Newfoundland and Labrador, Canada. | Memorial University of Newfoundland, St. John's, Newfoundland and Labrador, Canada. | Department of Nursing, Biruni University, Istanbul, Turkey. | Department of Nursing Science, University of Eastern Finland, Kuopio, Finland. | Department of Psychology and Education, Universitat Oberta de Catalunya, Barcelona, Spain.",
+    "extra": {
+      "pmid": "43208916",
+      "cited_by": 0,
+      "open_access": false,
+      "preprint_server": ""
+    },
+    "id": "doi:10.1177/10784535261518529",
+    "first_seen": "2026-12-19",
+    "date": "2026-12-18",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
+    "canadian": true,
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "title": "Measles Update: December 18, 2026",
     "summary": "Measles Update: December 18, 2026 Contagion Live",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWaENWV0VvQ3BDSEt6anYyLW5IOG9vbGI5VjBlWE9tN2lMSVZFSkVUejc3QWxvYXpPLXFWVTlPTVl3ZU9wREpiVFNBSlFnbjZXNnlEWjVYdS1uMnMwS05wOTBLOGs2LTlrY2oxT3VySnQ3UmNK?oc=5",
     "doi": "",
-    "source": "News",
+    "source": "Contagion Live",
     "source_type": "news",
     "published_date": "2026-12-18",
     "journal": "",
     "authors": "",
     "affiliations": "",
     "extra": {
-      "feed": "measles outbreak search"
+      "search_term": "MMR 18 months schedule recommendation"
     },
     "id": "url:94cc3b859d0b46b8",
     "first_seen": "2026-12-18",
@@ -154,9 +250,7 @@
     "reviewed": false,
     "pharma": false,
     "duplicate_count": 1,
-    "also_reported_by": [
-      "Contagion Live"
-    ]
+    "also_reported_by": []
   },
   {
     "title": "Ohio reports first measles death, cases up 1,100% in 2026",
@@ -218,9 +312,7 @@
     "channel": "news",
     "source_type_label": "News article",
     "reviewed": false,
-    "pharma": false,
-    "duplicate_count": 1,
-    "also_reported_by": []
+    "pharma": false
   },
   {
     "title": "2 more Hoosiers die from measles, state health officials report",
@@ -473,6 +565,161 @@
     "pharma": false
   },
   {
+    "title": "As measles outbreaks grow in the U.S., maps and charts show a record number of cases in 2026",
+    "summary": "As measles outbreaks grow in the U.S., maps and charts show a record number of cases in 2026 CBS News",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wUl9SNkNDNWZBT1Y5NVh0OGtLaTZuNHFyWkRxYXNFdks5SmtzOXp2Z1RFdnd2dW1EYWxhVmhYRWFyNzZVSmNMTlpPY0NFRzNBcTNYbC05YmdFQW5NUTBMZWVZSnNQNWZwNGc?oc=5",
+    "doi": "",
+    "source": "News",
+    "source_type": "news",
+    "published_date": "2026-12-18",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "feed": "measles outbreak search"
+    },
+    "id": "url:8261d7cf790b7c61",
+    "first_seen": "2026-11-05",
+    "date": "2026-12-18",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "human",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "What pregnant women should know about measles as cases grow in the US - ABC News",
+    "summary": "What pregnant women should know about measles as cases grow in the US ABC News - Breaking News, Latest News and Videos",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS0NEQlZVejBJWGN2UUwyc09hYmNqX3NEemhXamFaRDNCUWsxMElOS19nMEd4RWJ2ZnVpaG14SVBINHVoUUFFcVpXeEYxZkx2NkI3eWd6X18tRFNENng5ZXBld3I4SmZZbzVDS0RiTUJEMU1pdHhidmU2ek8zVF9sdEJ4STQ5YmIza0hidkJNVmFiWktoMWJCV3d5ZmxLeDg?oc=5",
+    "doi": "",
+    "source": "Breaking News, Latest News and Videos",
+    "source_type": "news",
+    "published_date": "2026-12-18",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "MMR vaccine pregnancy safety"
+    },
+    "id": "url:2e8a8e2979128942",
+    "first_seen": "2026-11-10",
+    "date": "2026-12-18",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "human",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "As US measles cases pass 9,000, Indiana reports 2 more deaths",
+    "summary": "As US measles cases pass 9,000, Indiana reports 2 more deaths CIDRAP",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNjJ1aGdDOWR2ZEhjanNraHFjeTR0S05NVGtNcGFhcDV3NVRDTUNHeWlSQjA1SXVoWUZNWDdFQTRRWktxaGEwUDlMWU1aQ0I5N0I2b0JrY1ZDNE5vbTdNbWVIaThBVWxTRTFubFBZbm1pdkt0cldGZk9OMXR6SzNFZ3J2eEdNUTUtVkxfb1lyeEt0Qm9xNXc?oc=5",
+    "doi": "",
+    "source": "CIDRAP",
+    "source_type": "news",
+    "published_date": "2026-12-18",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "congenital measles"
+    },
+    "id": "url:40660df05e990118",
+    "first_seen": "2026-12-19",
+    "date": "2026-12-18",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "Pennsylvania measles cases rise to 1,978 as outbreak surges",
+    "summary": "Pennsylvania measles cases rise to 1,978 as outbreak surges Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOak1KZDRzTTNOYkVXanFzSUxmSkYzLUNlUGpzdm1jRS1KWDlfb1QtSVc5Nmd2YUFFY2VXRHk0VVBYZUNWYlpZMEp2S2NmeXRYZDMxNlV4UlVSVzEtUUlGSThmZEUzcUZ5WERKWUNvTVlYNEVLbDJQaGZuVlRCUUpCSllUeGUwbWdUb3I3TEVCRzVIR210dHBtc1Y3STEwMjhfeERTRU9SdW0?oc=5",
+    "doi": "",
+    "source": "News",
+    "source_type": "news",
+    "published_date": "2026-12-18",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "feed": "measles outbreak search"
+    },
+    "id": "url:eef7415eb955ae6f",
+    "first_seen": "2026-12-19",
+    "date": "2026-12-18",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "human",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "After US officially loses measles elimination status, RFK Jr. says will 'work to regain' it - ABC News",
+    "summary": "After US officially loses measles elimination status, RFK Jr. says will 'work to regain' it ABC News - Breaking News, Latest News and Videos",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRWp3d1BDLW1tYkhyOVRxeDVkYXBKTkg4R0ZMaFdzR0VOTjRMNDZ1eTNwMnRCbHdRdGlsblNVSlp2SXRJTENlWUl1Y1dUOWFMV2ltVVFUWno2Qnc4ZlE5dVJUXzFQRGl6cWFVVTRyOWFYT2Jxb1hzYXZtcG5EU1F1QXh2TTEzMUxQZW1MRF9semh6U3YtbGhPZnRob0J4Z9IBowFBVV95cUxPaTZZX0FOWXJuOHp1V2NYQmxrWHRtNGJyYjlUTnlxT0xkbnhreW9EaUR2QTJmbnI4RkNaZTlVNUJEOGllenE3TUdFS0FSWXBPWHJoYjI3cFRTSlRRNHNnUTI5T3g0ZkYtal9aS2l1cFRlN2JKa01OUEdiZjB5NkpkLU9oTUswbGFuSUt3RnNMeGNPRWliZ0VFVV9JeHB5YWdmSzJJ?oc=5",
+    "doi": "",
+    "source": "Breaking News, Latest News and Videos",
+    "source_type": "news",
+    "published_date": "2026-12-18",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "MMR 18 months schedule recommendation"
+    },
+    "id": "url:28eaaa53d1be1fe9",
+    "first_seen": "2026-12-19",
+    "date": "2026-12-18",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "title": "Concordance between measles and rubella neutralization tests and a multiplex bead assay for high-throughput serological testing",
     "summary": "High-quality laboratory testing is crucial to evaluate population immunity against measles virus (MeV) and rubella virus (RuV) and to monitor immune responses after vaccination. The MeV plaque reduction neutralization test (MeV-PRNT) is considered the gold standard for evaluating seroprotection against MeV. The rubella virus neutralization test (RuV-NT) is also a recognized technique for measuring protective antibody levels against RuV. Using participant samples from the first clinical trial of the MeV and RuV (MR) vaccine delivered via microneedle patch (MR-MNP), the MeV-PRNT and RuV-NT were systematically evaluated to ensure accurate and reliable test results and to establish assay performance characteristics for evaluating the serologic response to vaccination. In addition, we evaluated a high-throughput, Luminex-based, MR-specific multiplex bead assay (MR-MBA) as a primary testing method for measuring protective MR antibody levels, particularly in the context of large-scale vaccine trials. Very good agreement was observed between MR-MBA and neutralization titers for both MeV (<i>κ</i> = 0.848) and RuV (<i>κ</i> = 1) when comparing the results from samples in all age groups. However, MeV-MBA titers were significantly higher than neutralizing titers in naïve infants 42 days after receiving MR vaccination. Collectively, these data show that MeV-PRNT, RuV-NT, and MBA have excellent performance characteristics and support the use of MR-MBA as a high-throughput surrogate for neutralization testing.<h4>Importance</h4>Declining MMR vaccine coverage globally has led to record increases in measles cases, including in the United States, threatening elimination status. As such, sensitive and reproducible laboratory testing will be critical in the coming years to assess population seroprevalence and test improved vaccine formulations and delivery methods. Traditional neutralization assays for measles and rubella may not be sufficiently high throughput to meet global needs. This study demonstrates how a measles and rubella multiplex bead-based assay can serve as a high-quality surrogate for virus neutralization testing in different populations.",
     "url": "https://doi.org/10.1128/jcm.00570-26",
@@ -542,17 +789,20 @@
   },
   {
     "title": "The Measles Outbreak in Bangladesh and the Urgent Need for Strengthened Global Immunization Efforts",
-    "summary": "Measles remains one of the most contagious vaccine-preventable diseases and continues to pose a significant public health challenge despite the availability of a safe and effective vaccine. Bangladesh, after achieving considerable progress in measles control through its Expanded Programme on Immunization, experienced a resurgence of cases in 2026, highlighting persistent immunity gaps and vulnerabilities in disease prevention. This review examines the epidemiological characteristics, contributing factors and public health implications of the 2026 measles outbreak in Bangladesh and identifies strategies to strengthen measles elimination efforts. A narrative review was conducted using literature identified through PubMed, Scopus and Google Scholar, supplemented by grey literature from the World Health Organization (WHO), Gavi, the Vaccine Alliance and the Bangladesh Ministry of Health and Family Welfare. A total of 49 records were identified, with 27 sources included after screening. Data were analysed using textual synthesis. Major drivers of the outbreak included subnational disparities in vaccination coverage, post-pandemic disruptions to routine immunization services, vaccine hesitancy, weak surveillance systems and barriers to healthcare access. Children under 5 years of age experienced the highest burden of disease, including severe complications and mortality. The outbreak demonstrated that high national vaccination coverage can conceal localized immunity gaps capable of sustaining measles transmission. The 2026 measles outbreak underscores the importance of strengthening routine immunization, reaching zero-dose children, enhancing surveillance and laboratory capacity, ensuring reliable vaccine supply chains and maintaining public confidence in vaccination programmes. Sustaining at least 95% two-dose measles vaccination coverage remains essential for preventing future outbreaks and advancing measles elimination goals in Bangladesh.",
+    "summary": "<h4>Introduction</h4>Measles remains one of the most contagious vaccine-preventable diseases and continues to pose a significant public health challenge despite the availability of a safe and effective vaccine. Bangladesh, after achieving considerable progress in measles control through its Expanded Programme on Immunization, experienced a resurgence of cases in 2026, highlighting persistent immunity gaps and vulnerabilities in disease prevention.<h4>Objective</h4>This review examines the epidemiological characteristics, contributing factors and public health implications of the 2026 measles outbreak in Bangladesh and identifies strategies to strengthen measles elimination efforts.<h4>Methods</h4>A narrative review was conducted using literature identified through PubMed, Scopus and Google Scholar, supplemented by grey literature from the World Health Organization (WHO), Gavi, the Vaccine Alliance and the Bangladesh Ministry of Health and Family Welfare. A total of 49 records were identified, with 27 sources included after screening. Data were analysed using textual synthesis.<h4>Results</h4>Major drivers of the outbreak included subnational disparities in vaccination coverage, post-pandemic disruptions to routine immunization services, vaccine hesitancy, weak surveillance systems and barriers to healthcare access. Children under 5 years of age experienced the highest burden of disease, including severe complications and mortality. The outbreak demonstrated that high national vaccination coverage can conceal localized immunity gaps capable of sustaining measles transmission.<h4>Conclusion</h4>The 2026 measles outbreak underscores the importance of strengthening routine immunization, reaching zero-dose children, enhancing surveillance and laboratory capacity, ensuring reliable vaccine supply chains and maintaining public confidence in vaccination programmes. Sustaining at least 95% two-dose measles vaccination coverage remains essential for preventing future outbreaks and advancing measles elimination goals in Bangladesh.",
     "url": "https://doi.org/10.1002/puh2.70489",
     "doi": "10.1002/puh2.70489",
-    "source": "PubMed",
+    "source": "Europe PMC",
     "source_type": "journal_article",
     "published_date": "2026-12-17",
     "journal": "Public health challenges",
-    "authors": "Godfrey J",
+    "authors": "Godfrey J.",
     "affiliations": "Hester Biosciences Africa Limited Pwani Tanzania.",
     "extra": {
-      "pmid": "43208477"
+      "pmid": "43208477",
+      "cited_by": 0,
+      "open_access": false,
+      "preprint_server": ""
     },
     "id": "doi:10.1002/puh2.70489",
     "first_seen": "2026-12-18",
@@ -573,7 +823,7 @@
   },
   {
     "title": "Safety and immunogenicity evaluation of Vi-DT typhoid conjugate vaccine co-administered with measles-rubella vaccine in children aged 9 to 23 months",
-    "summary": "Typhoid fever is a serious systemic infection that disproportionately affects school-age children. Vaccination is becoming a public health priority, especially in developing countries, including Indonesia, as the most effective preventive strategy. However, it has not been included in the Indonesian routine immunization program, and the administration for children below 2 years old is still limited. Co-administration of typhoid conjugate vaccine (TCV) with measles-rubella (MR) vaccine could improve vaccine coverage. This study evaluated the safety and immunogenicity of concomitant administration of Vi-DT typhoid conjugate vaccine and measles-rubella vaccine in children aged 9-23 months. This was a multicenter, randomized, observer-blind study in healthy children aged 9-23 months. Participants were categorized according to whether MR vaccination was administered concomitantly with or separately from Vi-DT. Participants receiving Vi-DT were further randomized to one of three manufacturing lots. Blood samples were collected before vaccination and 28 days after vaccination. Among the 215 participants who received Vi-DT, 106 also received concomitant MR vaccination. Seroconversion rates were 99.1% in both the MR and non-MR groups (105/106 vs. 108/109), with a between-group difference of -0.03 percentage points (95% CI, -4.30 to 4.14). Although the post-vaccination anti-Vi geometric mean concentration (GMC) was significantly lower in participants receiving concomitant MR vaccination than in those receiving Vi-DT alone (240.6 vs. 390.9 μg/mL; p = 0.04), seroconversion rates remained comparable. Measles Rubella vaccination administered with Vi-DT vaccine elicited high seroprotection rates against both Measles dan Rubella. Adverse reactions were generally mild, infrequent, and comparable between groups. Concomitant administration of Vi-DT and MR vaccines was associated with high seroconversion rates, with no reduction in either endpoint supporting concomitant administration of Vi-DT with MR vaccine in children aged 9 to 23 months.",
+    "summary": "<h4>Background/objectives</h4>Typhoid fever is a serious systemic infection that disproportionately affects school-age children. Vaccination is becoming a public health priority, especially in developing countries, including Indonesia, as the most effective preventive strategy. However, it has not been included in the Indonesian routine immunization program, and the administration for children below 2 years old is still limited. Co-administration of typhoid conjugate vaccine (TCV) with measles-rubella (MR) vaccine could improve vaccine coverage. This study evaluated the safety and immunogenicity of concomitant administration of Vi-DT typhoid conjugate vaccine and measles-rubella vaccine in children aged 9-23 months.<h4>Methods</h4>This was a multicenter, randomized, observer-blind study in healthy children aged 9-23 months. Participants were categorized according to whether MR vaccination was administered concomitantly with or separately from Vi-DT. Participants receiving Vi-DT were further randomized to one of three manufacturing lots. Blood samples were collected before vaccination and 28 days after vaccination.<h4>Results</h4>Among the 215 participants who received Vi-DT, 106 also received concomitant MR vaccination. Seroconversion rates were 99.1% in both the MR and non-MR groups (105/106 vs. 108/109), with a between-group difference of -0.03 percentage points (95% CI, -4.30 to 4.14). Although the post-vaccination anti-Vi geometric mean concentration (GMC) was significantly lower in participants receiving concomitant MR vaccination than in those receiving Vi-DT alone (240.6 vs. 390.9 μg/mL; p = 0.04), seroconversion rates remained comparable. Measles Rubella vaccination administered with Vi-DT vaccine elicited high seroprotection rates against both Measles dan Rubella. Adverse reactions were generally mild, infrequent, and comparable between groups.<h4>Conclusions</h4>Concomitant administration of Vi-DT and MR vaccines was associated with high seroconversion rates, with no reduction in either endpoint supporting concomitant administration of Vi-DT with MR vaccine in children aged 9 to 23 months.",
     "url": "https://doi.org/10.1016/j.vaccine.2026.129465",
     "doi": "10.1016/j.vaccine.2026.129465",
     "source": "Europe PMC",
@@ -754,6 +1004,37 @@
     ],
     "pregnancy_related": false,
     "species": "human",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "Pennsylvania confirms 2 more measles deaths, nearly 2,000 cases in 2026",
+    "summary": "Pennsylvania confirms 2 more measles deaths, nearly 2,000 cases in 2026 USA Today",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORHpkbWpuQ19zbFJnSUhfSHcxSlhqazByNTRSLVBlQ3F2QkEyNjdnYVVPZEFyUVpXenRYMWl5c3lqZWdyS3dnUjVzQVVhbkZodFlFM29sa24xejVrSmg1S3cwcTdNYnptbjdLcDU0U3JoRjR4N01wVWJlM1Q4cmJVcl9LbDdQUHV1c0lvRk8xUnhMeDUxYkNPdXdObDhraDkyd3hTLWZIRWVuVTNpS25mVXMyUTJVMzdhdmxOTnZoLUxycUlGYjFUV3ZqUG1IaUlhWkE1U2E5eklxR1FobVM4VHF0aXNjNXlTWG1v?oc=5",
+    "doi": "",
+    "source": "News",
+    "source_type": "news",
+    "published_date": "2026-12-17",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "feed": "measles outbreak search"
+    },
+    "id": "url:aaf5285fc3231619",
+    "first_seen": "2026-12-19",
+    "date": "2026-12-17",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
     "canadian": false,
     "channel": "news",
     "source_type_label": "News article",
@@ -996,37 +1277,6 @@
     },
     "id": "url:e7f0e0f7a5649d9e",
     "first_seen": "2026-12-16",
-    "date": "2026-12-16",
-    "policy_area": [
-      "general_measles"
-    ],
-    "policy_area_labels": [
-      "General measles"
-    ],
-    "pregnancy_related": false,
-    "species": "na",
-    "canadian": false,
-    "channel": "news",
-    "source_type_label": "News article",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
-    "title": "Health officials report 74 new measles cases in Pennsylvania - ABC News",
-    "summary": "Health officials report 74 new measles cases in Pennsylvania ABC News - Breaking News, Latest News and Videos",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMndFcnFqeFdqTUE0Y0ZmNFdhQ1ViX2dXWWJtbjQyelNpYUZ3TjlLMnRjamxHSmFvRTZzc3VHTFltckRKVkdFQzJLenB5UDhFUVd6dmhnLTZlbE92UzkzcVMwMWRXbkF6WDJlcEFDa3ZSZFkwLXRPYVVrVjlQUk1XakpXSl9Wd0tsa3ZHOUJzQUJHUWFkUjJ1cXZKelVxNGxKMlFDUmlR0gGrAUFVX3lxTE53WjhWUE9JcEJQYjFsVDU5amhWbWs5cldIbllpbTVrd0NvamFpVy1WTUFhMVdfSkFxdzhKeWhHY0ZlWUdYQ0JPV2E3am5QR0ZORjRISUI4S2ZVVy1IMTNyRUk4OC1taTlwbGk4N0VfempYekNwWmNnSUpBcmNUNnlZaEFiSVBhTWZkY1ZwOG5tN1ZmRml5cWhOLUEwVURETzZuQVN2bGp4VS1rSQ?oc=5",
-    "doi": "",
-    "source": "News",
-    "source_type": "news",
-    "published_date": "2026-12-16",
-    "journal": "",
-    "authors": "",
-    "affiliations": "",
-    "extra": {
-      "feed": "measles outbreak search"
-    },
-    "id": "url:749f164d28b696f6",
-    "first_seen": "2026-11-25",
     "date": "2026-12-16",
     "policy_area": [
       "general_measles"
@@ -1291,6 +1541,37 @@
     "pharma": false
   },
   {
+    "title": "How to Protect Your Baby From Measles During Outbreaks: FAQs",
+    "summary": "How to Protect Your Baby From Measles During Outbreaks: FAQs HealthyChildren.org",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOazA0RUcyRm9GdWtubUF0V2ZSLUhkcjlCR01xOTFfaTFJWG9aUUF6anNodTN6VWlfSEZVdzFtRlVSV1RpNkY4eTZydUtRSXFOeXZ6ZHEyamVoUU45dDh0S1JYeEF2V3loZlVhdVl5N0tRd29WOThNZ1YwSkk2Tk9Sb0tySzBzNV9WajlvM0k2OF81bnJXQm53U2lZWk96VjVGZ0xWWVViZWIwWEJvV3cwZGc4YXQ2bl9XNDJsS3V0d2NydXNaT2RJejBhQ3M?oc=5",
+    "doi": "",
+    "source": "HealthyChildren.org",
+    "source_type": "news",
+    "published_date": "2026-12-16",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "MMR vaccine pregnancy safety"
+    },
+    "id": "url:524d755cec43cedf",
+    "first_seen": "2026-11-27",
+    "date": "2026-12-16",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "human",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "title": "Impaired mismatch repair-driven leukemogenesis and preemptive JAK/STAT3 inhibition in a RUNX1 familial platelet disorder model",
     "summary": "Germline heterozygous mutations in RUNX1 are foundational for the development of familial platelet disorder (RUNX1-FPD) with predisposition to hematologic malignancies. The development of malignant disease involves the acquisition of additional somatic mutations, followed by clonal expansion. To simulate this process, which often takes decades to unfold in humans, we developed a mouse model that combined Runx1 haploinsufficiency with defective DNA mismatch repair (MMR, Msh2 KO) to speed the accumulation of somatic mutations acquired with aging. The resultant double-mutant mice presented with expansion of myeloid-biased multipotent progenitors (MPPMy; Lin-cKit+Sca-1+Flt3-CD48+) and subsequent transformation to an aggressive and transplantable acute myeloid leukemia (AML). Transcriptomic analyses identified dysregulation of myeloid transcription factors and inflammatory signaling - a finding that was recapitulated in sorted hematopoietic stem and progenitor cells from patients with RUNX1-FPD. Of note, even cells from preleukemic Runx1+/-Msh2-/- mice gave rise to AML in congenic transplant recipients. Strikingly, preemptive treatment with JAK1/2 and STAT3 inhibitors at the preleukemic stage led to a significant delay in progression and prolonged overall survival. Overall, our studies identify a longitudinal model of RUNX1-FPD to AML transition and provide a means to investigate preventative intervention strategies in RUNX1-FPD.",
     "url": "https://doi.org/10.1172/jci203683",
@@ -1326,7 +1607,7 @@
   },
   {
     "title": "Molecular Architecture and Pleomorphism of Intact Measles Virus Particles",
-    "summary": "Measles virus is one of the most contagious viruses known, where a single infected individual can transmit the virus to up to 18 susceptible contacts. While measles is vaccine preventable, it remains a major public health concern in regions without vaccine access, and has become a reemerging pathogen in nations where it was previously eradicated. Here, we use cryo-electron tomography to study the molecular architecture of intact, fully-budded measles virus particles. We find that most virions package multiple nucleocapsids (NCs), the ribonucleoprotein complex that contains the viral genome, and that most NCs are too short to package full genomes. The NC can consists of loose coils or coated rigid helices; we determined subnanometer resolution structures of loose and coated NCs as well as the NC coat. We find notable differences in the helical symmetry of in virio NCs versus purified, trypsizined NCs, and show that the NC coat is composed of the matrix protein M in a lipid-free Apo state. This is a distinct assembly from the lipid-bound paracrystalline lattice configuration expected in the assembled matrix layer. We also find that our fully-budded particles do not contain an ordered matrix layer and that the glycoprotein layer takes on a highly-packed hexagonal arrangement. Together, our results provide new insights into the assembly and pleomorphism of measles virus.",
+    "summary": "Measles virus is one of the most contagious viruses known, where a single infected individual can transmit the virus to up to 18 susceptible contacts. While measles is vaccine preventable, it remains a major public health concern in regions without vaccine access, and has become a reemerging pathogen in nations where it was previously eradicated. Here, we use cryo-electron tomography to study the molecular architecture of intact, fully-budded measles virus particles. We find that most virions package multiple nucleocapsids (NCs), the ribonucleoprotein complex that contains the viral genome, and that most NCs are too short to package full genomes. The NC can consists of loose coils or coated rigid helices; we determined subnanometer resolution structures of loose and coated NCs as well as the NC coat. We find notable differences in the helical symmetry of  in virio NCs versus purified, trypsizined NCs, and show that the NC coat is composed of the matrix protein M in a lipid-free Apo state. This is a distinct assembly from the lipid-bound paracrystalline lattice configuration expected in the assembled matrix layer. We also find that our fully-budded particles do not contain an ordered matrix layer and that the glycoprotein layer takes on a highly-packed hexagonal arrangement. Together, our results provide new insights into the assembly and pleomorphism of measles virus.",
     "url": "https://doi.org/10.64898/2026.12.12.773584",
     "doi": "10.64898/2026.12.12.773584",
     "source": "Europe PMC",
@@ -1496,7 +1777,7 @@
   },
   {
     "title": "Infection control in residential elevators: an investigation of possible airborne measles transmission and aerosol persistence",
-    "summary": "Measles is a highly transmissible airborne infection, yet evidence on transmission in confined spaces occupied only briefly, such as residential elevators, is limited. We investigated possible airborne transmission in an apartment building and assessed whether sequential elevator use could plausibly have resulted in airborne exposure. After 2 laboratory-confirmed cases of measles were identified in an apartment building in the Republic of Korea, we reviewed exposure histories, movement records, and closed-circuit television footage to reconstruct potential exposures. An environmental assessment and an experiment in the elevator cabin examined particle persistence under simulated operating conditions. During the index patient's infectious period, the 2 patients with laboratory-confirmed measles used the same elevator approximately 11 minutes apart. They had no known direct contact. Under reconstructed operating conditions (elevator travel with repeated door opening and closing, ventilation fan off), the particle-decay-derived effective air exchange rate was approximately 4.4 air changes per hour. At the end of the reconstructed second patient's elevator ride, the surrogate aerosol concentration at the monitored breathing-zone location was approximately 69.7% of the maximum measured concentration used as the normalization reference., These findings suggest that airborne particles may persist long enough to expose subsequent occupants entering shortly afterward. With limited ventilation, people entering an elevator shortly after an infectious occupant leaves may encounter residual airborne particles. These findings support evaluation of elevator ventilation performance and further investigation of airborne transmission risk in confined shared spaces.",
+    "summary": "<h4>Objectives</h4>Measles is a highly transmissible airborne infection, yet evidence on transmission in confined spaces occupied only briefly, such as residential elevators, is limited. We investigated possible airborne transmission in an apartment building and assessed whether sequential elevator use could plausibly have resulted in airborne exposure.<h4>Methods</h4>After 2 laboratory-confirmed cases of measles were identified in an apartment building in the Republic of Korea, we reviewed exposure histories, movement records, and closed-circuit television footage to reconstruct potential exposures. An environmental assessment and an experiment in the elevator cabin examined particle persistence under simulated operating conditions.<h4>Results</h4>During the index patient's infectious period, the 2 patients with laboratory-confirmed measles used the same elevator approximately 11 minutes apart. They had no known direct contact. Under reconstructed operating conditions (elevator travel with repeated door opening and closing, ventilation fan off), the particle-decay-derived effective air exchange rate was approximately 4.4 air changes per hour. At the end of the reconstructed second patient's elevator ride, the surrogate aerosol concentration at the monitored breathing-zone location was approximately 69.7% of the maximum measured concentration used as the normalization reference., These findings suggest that airborne particles may persist long enough to expose subsequent occupants entering shortly afterward.<h4>Conclusion</h4>With limited ventilation, people entering an elevator shortly after an infectious occupant leaves may encounter residual airborne particles. These findings support evaluation of elevator ventilation performance and further investigation of airborne transmission risk in confined shared spaces.",
     "url": "https://doi.org/10.4178/epih.e2026075",
     "doi": "10.4178/epih.e2026075",
     "source": "Europe PMC",
@@ -1898,9 +2179,7 @@
     "channel": "news",
     "source_type_label": "News article",
     "reviewed": false,
-    "pharma": false,
-    "duplicate_count": 1,
-    "also_reported_by": []
+    "pharma": false
   },
   {
     "title": "Measles Outbreaks: Common Questions & How to Protect Your Child",
@@ -2277,37 +2556,6 @@
     ],
     "pregnancy_related": false,
     "species": "na",
-    "canadian": false,
-    "channel": "news",
-    "source_type_label": "News article",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
-    "title": "As measles outbreaks grow in the U.S., maps and charts show a record number of cases in 2026",
-    "summary": "As measles outbreaks grow in the U.S., maps and charts show a record number of cases in 2026 CBS News",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wUl9SNkNDNWZBT1Y5NVh0OGtLaTZuNHFyWkRxYXNFdks5SmtzOXp2Z1RFdnd2dW1EYWxhVmhYRWFyNzZVSmNMTlpPY0NFRzNBcTNYbC05YmdFQW5NUTBMZWVZSnNQNWZwNGc?oc=5",
-    "doi": "",
-    "source": "News",
-    "source_type": "news",
-    "published_date": "2026-12-14",
-    "journal": "",
-    "authors": "",
-    "affiliations": "",
-    "extra": {
-      "feed": "measles outbreak search"
-    },
-    "id": "url:8261d7cf790b7c61",
-    "first_seen": "2026-11-05",
-    "date": "2026-12-14",
-    "policy_area": [
-      "general_measles"
-    ],
-    "policy_area_labels": [
-      "General measles"
-    ],
-    "pregnancy_related": false,
-    "species": "human",
     "canadian": false,
     "channel": "news",
     "source_type_label": "News article",
@@ -3048,7 +3296,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles vaccine pregnancy"
+      "search_term": "measles outbreak pregnancy"
     },
     "id": "url:c51908f732d0c9ea",
     "first_seen": "2026-12-12",
@@ -3899,7 +4147,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles in pregnancy outcome"
+      "search_term": "congenital measles"
     },
     "id": "url:ea10ad420085a816",
     "first_seen": "2026-12-11",
@@ -4334,6 +4582,37 @@
     "pharma": false
   },
   {
+    "title": "Leading pediatric group recommends earlier measles vaccine for some babies",
+    "summary": "Leading pediatric group recommends earlier measles vaccine for some babies CBS News",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWVUyZjhlZlVGMHNaN1dOTDhyLUF6a1RfbEpPMG1LbVRVRFZPSXN6MXR6R2wyQmR4c1JESktzak1rM0gxX1hTMmd3Ukg5QnVwckJSb2xNY0lMVjIwNTZENktsV183Vks4aXpDMVdyak9iRER5TzV0S2JkdHh5RWNuR1RBYWlETFl1NHJlSWlJQ01WLWxneEVB?oc=5",
+    "doi": "",
+    "source": "CBS News",
+    "source_type": "news",
+    "published_date": "2026-12-10",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "MMR second dose age schedule"
+    },
+    "id": "url:7928200f904b1cd1",
+    "first_seen": "2026-12-13",
+    "date": "2026-12-10",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "title": "Long-term effect of successive rubella vaccination policies on population immunity: A nationwide birth cohort analysis in Japan",
     "summary": "<h4>Background</h4>Rubella infection during pregnancy can cause congenital rubella syndrome. Japan has repeatedly revised its national rubella vaccination programme since 1977, resulting in different vaccination opportunities across generations. We examined rubella population immunity according to birth cohorts defined by historical vaccination policies.<h4>Methods</h4>We analysed rubella haemagglutination inhibition (HI) antibody data from the National Epidemiological Surveillance of Vaccine-Preventable Diseases collected between 1979 and 2023. Eight vaccination-policy-based birth cohorts (A-H) were defined, with the estimated 1987 birth cohort excluded from the primary analysis. Rubella seroprevalence was assessed by birth cohort, sex, and age, and findings were considered alongside national surveillance data from the 2013 and 2019 rubella outbreaks.<h4>Results</h4>Data from 173,925 participants were analysed. Seroprevalence generally exceeded 90% among birth cohorts eligible for childhood vaccination, with relatively small differences between sexes. Among cohorts eligible for adolescent vaccination, marked sex differences were observed. In cohort B, in which routine vaccination was limited to adolescent girls, seroprevalence among men ranged from 61.3% to 83.1%. In cohort C, in which both sexes were eligible for adolescent vaccination, seroprevalence among men ranged from 84.0% to 89.9%, compared with 92.5% to 97.8% among women. During the 2013 and 2019 rubella outbreaks, relatively large numbers of cases were reported among middle-aged men belonging to birth cohorts with lower seroprevalence, whereas the correspondence between seroprevalence and reported case distributions was less apparent among women.<h4>Conclusions</h4>Long-term serosurveillance stratified by historical vaccination eligibility revealed persistent population-level differences in rubella immunity between birth cohorts and sexes. These findings support the use of vaccination-policy-based birth cohort analyses to identify immunity gaps and inform targeted catch-up vaccination strategies for rubella elimination.",
     "url": "https://doi.org/10.1016/j.vaccine.2026.129439",
@@ -4368,6 +4647,41 @@
     "source_type_label": "Journal article",
     "reviewed": false,
     "pharma": false
+  },
+  {
+    "title": "As measles cases rise in the US, pediatricians’ group recommends early MMR doses for more infants",
+    "summary": "As measles cases rise in the US, pediatricians’ group recommends early MMR doses for more infants Yahoo News Singapore",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONjhtWEZ3c3Q0VG54YThnaTFoZ1NCcXBodXF1QUNGc0hGaFV0Xy0zTXZLUm85aFVnQ1lRdjUyWkIzUG93WEh4N214Qm9ibjRnUWZUOTlMXzcwTG1LSFFpaXhuMUxfOWFsTFNXNHgzUnA4NW85U1d4UnhneF9ySVFYNFp3?oc=5",
+    "doi": "",
+    "source": "Yahoo News Singapore",
+    "source_type": "news",
+    "published_date": "2026-12-09",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "MMR second dose age schedule"
+    },
+    "id": "url:94dec0d1e70ddb3c",
+    "first_seen": "2026-12-13",
+    "date": "2026-12-09",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "human",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false,
+    "duplicate_count": 1,
+    "also_reported_by": [
+      "AccuWeather"
+    ]
   },
   {
     "title": "As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Babies",
@@ -4759,7 +5073,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles in pregnancy outcome"
+      "search_term": "MMR 18 months schedule recommendation"
     },
     "id": "url:0b248fc130834353",
     "first_seen": "2026-12-10",
@@ -4810,8 +5124,8 @@
     "pharma": false,
     "duplicate_count": 2,
     "also_reported_by": [
-      "AOL.co.uk",
-      "The Hill"
+      "The Hill",
+      "AOL.ca"
     ]
   },
   {
@@ -4943,41 +5257,6 @@
     "pharma": false
   },
   {
-    "title": "As measles cases rise in the US, pediatricians’ group recommends early MMR doses for more infants",
-    "summary": "As measles cases rise in the US, pediatricians’ group recommends early MMR doses for more infants Yahoo News Singapore",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONjhtWEZ3c3Q0VG54YThnaTFoZ1NCcXBodXF1QUNGc0hGaFV0Xy0zTXZLUm85aFVnQ1lRdjUyWkIzUG93WEh4N214Qm9ibjRnUWZUOTlMXzcwTG1LSFFpaXhuMUxfOWFsTFNXNHgzUnA4NW85U1d4UnhneF9ySVFYNFp3?oc=5",
-    "doi": "",
-    "source": "Yahoo News Singapore",
-    "source_type": "news",
-    "published_date": "2026-12-09",
-    "journal": "",
-    "authors": "",
-    "affiliations": "",
-    "extra": {
-      "search_term": "MMR second dose age schedule"
-    },
-    "id": "url:94dec0d1e70ddb3c",
-    "first_seen": "2026-12-13",
-    "date": "2026-12-09",
-    "policy_area": [
-      "general_measles"
-    ],
-    "policy_area_labels": [
-      "General measles"
-    ],
-    "pregnancy_related": false,
-    "species": "human",
-    "canadian": false,
-    "channel": "news",
-    "source_type_label": "News article",
-    "reviewed": false,
-    "pharma": false,
-    "duplicate_count": 1,
-    "also_reported_by": [
-      "CNN"
-    ]
-  },
-  {
     "title": "CIDRAP Op-Ed: The measles messaging crisis is a lack-of-data crisis—here’s what we need",
     "summary": "CIDRAP Op-Ed: The measles messaging crisis is a lack-of-data crisis—here’s what we need CIDRAP",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY3NqVUpjeHd4LU5LYlVvR19NRXNYSHlTa01BaXJxZzBUZ2JCVVJZc1NEQTk4UXpMNDlxd1lvMmxsdEtTYW9lMFE5VU55UXlNc0drVWpOaWNDQkpfQVBrdDVPRzBxZWhvMFdnNnUzaUhXeFpMWG1veV8yS2o3YjVEQUZkNDM2TzZMWHYyNzczT045M3dEQUtXZk9CY2RSNk92TmpmT3NYRGUxRV9tdHc?oc=5",
@@ -5082,7 +5361,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "congenital measles"
+      "search_term": "MMR vaccine pregnancy safety"
     },
     "id": "url:2a4a46b92cadb9d6",
     "first_seen": "2026-12-11",
@@ -5164,37 +5443,6 @@
     "pharma": false
   },
   {
-    "title": "How to Protect Your Baby From Measles During Outbreaks: FAQs",
-    "summary": "How to Protect Your Baby From Measles During Outbreaks: FAQs HealthyChildren.org",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOazA0RUcyRm9GdWtubUF0V2ZSLUhkcjlCR01xOTFfaTFJWG9aUUF6anNodTN6VWlfSEZVdzFtRlVSV1RpNkY4eTZydUtRSXFOeXZ6ZHEyamVoUU45dDh0S1JYeEF2V3loZlVhdVl5N0tRd29WOThNZ1YwSkk2Tk9Sb0tySzBzNV9WajlvM0k2OF81bnJXQm53U2lZWk96VjVGZ0xWWVViZWIwWEJvV3cwZGc4YXQ2bl9XNDJsS3V0d2NydXNaT2RJejBhQ3M?oc=5",
-    "doi": "",
-    "source": "HealthyChildren.org",
-    "source_type": "news",
-    "published_date": "2026-12-09",
-    "journal": "",
-    "authors": "",
-    "affiliations": "",
-    "extra": {
-      "search_term": "MMR vaccine pregnancy safety"
-    },
-    "id": "url:524d755cec43cedf",
-    "first_seen": "2026-11-27",
-    "date": "2026-12-09",
-    "policy_area": [
-      "general_measles"
-    ],
-    "policy_area_labels": [
-      "General measles"
-    ],
-    "pregnancy_related": false,
-    "species": "human",
-    "canadian": false,
-    "channel": "news",
-    "source_type_label": "News article",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
     "title": "Measles: What Parents Need to Know",
     "summary": "Measles: What Parents Need to Know HealthyChildren.org",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOE9qeUk0aTNFNFBNckNHc1QtNnowNlZXUTJuVGpEUDhyVUJDam9kTWRleTFYT1JZemUtdm50ekhKeWZ2X1RIdjVaYTVZNVl0U0RWYUhIVmwwZWtxX1FQQzhZdDc0MmQ0VmJzRGx6T2I2R3lCcHV5MDFvaDE2WEFsb29pX0x2MVk2ZGl0VnI3YUduR3dqV2RReWM5enBMcHBqV19B?oc=5",
@@ -5250,37 +5498,6 @@
     ],
     "pregnancy_related": false,
     "species": "human",
-    "canadian": false,
-    "channel": "news",
-    "source_type_label": "News article",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
-    "title": "Leading pediatric group recommends earlier measles vaccine for some babies",
-    "summary": "Leading pediatric group recommends earlier measles vaccine for some babies CBS News",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWVUyZjhlZlVGMHNaN1dOTDhyLUF6a1RfbEpPMG1LbVRVRFZPSXN6MXR6R2wyQmR4c1JESktzak1rM0gxX1hTMmd3Ukg5QnVwckJSb2xNY0lMVjIwNTZENktsV183Vks4aXpDMVdyak9iRER5TzV0S2JkdHh5RWNuR1RBYWlETFl1NHJlSWlJQ01WLWxneEVB?oc=5",
-    "doi": "",
-    "source": "CBS News",
-    "source_type": "news",
-    "published_date": "2026-12-09",
-    "journal": "",
-    "authors": "",
-    "affiliations": "",
-    "extra": {
-      "search_term": "MMR second dose age schedule"
-    },
-    "id": "url:7928200f904b1cd1",
-    "first_seen": "2026-12-13",
-    "date": "2026-12-09",
-    "policy_area": [
-      "general_measles"
-    ],
-    "policy_area_labels": [
-      "General measles"
-    ],
-    "pregnancy_related": false,
-    "species": "na",
     "canadian": false,
     "channel": "news",
     "source_type_label": "News article",
@@ -6071,7 +6288,7 @@
     "pharma": false
   },
   {
-    "title": "Rapid Integrated Laboratory Response to imported Dengue virus cases: Evidence from a One Health approach",
+    "title": "Rapid integrated laboratory response to imported dengue virus cases: Evidence from a one health approach",
     "summary": "This work report two laboratory-confirmed imported cases of dengue virus infection detected in Tunisia in October-2025. Both patients had recently arrived from Mauritania. Phylogenetic analysis based on whole genome sequences showed clustering with West-African strains within cosmopolitan genotype Clade C. These imported DENV-2 cases highlight the risk of dengue introduction into Tunisia via international travel. Strengthened surveillance of febrile returning travelers, rapid laboratory diagnosis and genomic characterization are crucial to prevent onward transmission in areas where competent vectors are established.",
     "url": "https://doi.org/10.1016/j.tmaid.2026.103039",
     "doi": "10.1016/j.tmaid.2026.103039",
@@ -6079,8 +6296,8 @@
     "source_type": "journal_article",
     "published_date": "2026-12-07",
     "journal": "Travel medicine and infectious disease",
-    "authors": "Fares W, Ayouni K, Smaoui O, Chaari Y, Ouni A, Souiai O, Lettaief H, Ammari L, Abdelmlak R, Bouafif Ben Alaya N, Triki H, Mghirbi Y, Hannachi H.",
-    "affiliations": "Laboratory of Clinical Virology, WHO Reference Laboratory for Poliomyelitis and Measles in the Eastern Mediterranean Region, Pasteur Institute of Tunis, Tunis 1002, Tunisia; Laboratory of Virus, Vector and Host : One Health (LR20IPT02), Pasteur Institute of Tunis, University Tunis El Manar, Tunis 1002, Tunisia. Electronic address: wasfi.fares@pasteur.tn. | Laboratory of Clinical Virology, WHO Reference Laboratory for Poliomyelitis and Measles in the Eastern Mediterranean Region, Pasteur Institute of Tunis, Tunis 1002, Tunisia; Laboratory of Virus, Vector and Host : One Health (LR20IPT02), Pasteur Institute of Tunis, University Tunis El Manar, Tunis 1002, Tunisia. | Department of Infectious Diseases, La Rabta Hospital, Tunis; Faculty of Medicine of Tunis, University of Tunis-Manar, Tunis, Tunisia. | Laboratory of Clinical Virology, WHO Reference Laboratory for Poliomyelitis and Measles in the Eastern Mediterranean Region, Pasteur Institute of Tunis, Tunis 1002, Tunisia; Laboratory of Virus, Vector and Host : One Health (LR20IPT02), Pasteur Institute of Tunis, University Tunis El Manar, Tunis 1002, Tunisia. | Laboratory of Virus, Vector and Host : One Health (LR20IPT02), Pasteur Institute of Tunis, University Tunis El Manar, Tunis 1002, Tunisia; Laboratory of Medical Entomology, Pasteur Institute of Tunis, Tunis 1002, Tunisia. | Laboratory of Bioinformatics, Biomathematics and Biostatistics, Institute Pasteur de Tunis, University of Tunis El-Manar, Tunis, Tunisia. | National Observatory for New and Emerging Diseases, Ministry of Health, Tunis 1002, Tunisia; Faculty of Medicine of Tunis, University of Tunis-Manar, Tunis, Tunisia. | Laboratory of Virus, Vector and Host : One Health (LR20IPT02), Pasteur Institute of Tunis, University Tunis El Manar, Tunis 1002, Tunisia; Department of Infectious Diseases, La Rabta Hospital, Tunis; Faculty of Medicine of Tunis, University of Tunis-Manar, Tunis, Tunisia.",
+    "authors": "Fares W, Ayouni K, Smaoui O, Chaari Y, Ouni A, Souiai O, Lettaief H, Ammari L, Abdelmalek R, Bouafif Ben Alaya N, Triki H, Mghirbi Y, Hannachi H.",
+    "affiliations": "Laboratory of Clinical Virology, WHO Reference Laboratory for Poliomyelitis and Measles in the Eastern Mediterranean Region, Pasteur Institute of Tunis, Tunis, 1002, Tunisia; Laboratory of Virus, Vector and Host: One Health (LR20IPT02), Pasteur Institute of Tunis, University Tunis El Manar, Tunis, 1002, Tunisia. Electronic address: wasfi.fares@pasteur.tn. | Laboratory of Clinical Virology, WHO Reference Laboratory for Poliomyelitis and Measles in the Eastern Mediterranean Region, Pasteur Institute of Tunis, Tunis, 1002, Tunisia; Laboratory of Virus, Vector and Host: One Health (LR20IPT02), Pasteur Institute of Tunis, University Tunis El Manar, Tunis, 1002, Tunisia. | Department of Infectious Diseases, La Rabta Hospital, Tunis, Tunisia; Faculty of Medicine of Tunis, University of Tunis-Manar, Tunis, Tunisia. | Laboratory of Clinical Virology, WHO Reference Laboratory for Poliomyelitis and Measles in the Eastern Mediterranean Region, Pasteur Institute of Tunis, Tunis, 1002, Tunisia; Laboratory of Virus, Vector and Host: One Health (LR20IPT02), Pasteur Institute of Tunis, University Tunis El Manar, Tunis, 1002, Tunisia. | Laboratory of Virus, Vector and Host: One Health (LR20IPT02), Pasteur Institute of Tunis, University Tunis El Manar, Tunis, 1002, Tunisia; Laboratory of Medical Entomology, Pasteur Institute of Tunis, Tunis, 1002, Tunisia. | Laboratory of Bioinformatics, Biomathematics and Biostatistics, Institute Pasteur de Tunis, University of Tunis El-Manar, Tunis, Tunisia. | National Observatory for New and Emerging Diseases, Ministry of Health, Tunis, 1002, Tunisia; Faculty of Medicine of Tunis, University of Tunis-Manar, Tunis, Tunisia. | Laboratory of Virus, Vector and Host: One Health (LR20IPT02), Pasteur Institute of Tunis, University Tunis El Manar, Tunis, 1002, Tunisia; Department of Infectious Diseases, La Rabta Hospital, Tunis, Tunisia; Faculty of Medicine of Tunis, University of Tunis-Manar, Tunis, Tunisia.",
     "extra": {
       "pmid": "43148834",
       "cited_by": 0,
@@ -6497,6 +6714,37 @@
     },
     "id": "url:cf2b7f0a2c0f4843",
     "first_seen": "2026-12-13",
+    "date": "2026-12-07",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "First measles death reported in Indiana; cases continue to rise in Kentucky",
+    "summary": "First measles death reported in Indiana; cases continue to rise in Kentucky WLKY",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzZLbmttYjlOUG5hNUp6T0hVVnp2SGlqRnpBd3dkUmF4R0hVTHdBVFJTVXBKeHBNUU9VWVhSa3hJemRLQ3FaWTUtVEZDalFhWjJNZzBfN004RldzX2NCT1lKVjZXNTFqMlZIQVpoWHBza3d4ZWVIQUktbF9fcFBITzFlTjJGRms?oc=5",
+    "doi": "",
+    "source": "WLKY",
+    "source_type": "news",
+    "published_date": "2026-12-07",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "congenital measles"
+    },
+    "id": "url:fc15e70330dd6cbf",
+    "first_seen": "2026-12-19",
     "date": "2026-12-07",
     "policy_area": [
       "general_measles"
@@ -6938,7 +7186,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles in pregnancy outcome"
+      "search_term": "measles outbreak pregnancy"
     },
     "id": "url:33c6df34e95d4432",
     "first_seen": "2026-12-05",
@@ -7031,7 +7279,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "MMR vaccine pregnancy safety"
+      "search_term": "congenital measles"
     },
     "id": "url:ad551aee5256841b",
     "first_seen": "2026-12-08",
@@ -7752,6 +8000,37 @@
     "pharma": false
   },
   {
+    "title": "Measles outbreak claims life in Indiana",
+    "summary": "Measles outbreak claims life in Indiana AOL.ca",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT1YxczBZX2o2TXkycTBBMTFyMmNjeV83U3F2cU4zVGNsUHBQb2VsZ3hJcFA0c20zRDdYcmVNRG83d1FlT255Rkd5MkRfM3RGcWlYR2ZLZXZDZjdUOFJrdU8zY2I3Yi1hNVJRTWU0ZmdGSmpLOHNEenVxZUJReTNScHB2LThtdw?oc=5",
+    "doi": "",
+    "source": "AOL.ca",
+    "source_type": "news",
+    "published_date": "2026-12-04",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "congenital measles"
+    },
+    "id": "url:20957b4afca68d25",
+    "first_seen": "2026-12-19",
+    "date": "2026-12-04",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "human",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "title": "Associations of Prenatal Exposure to Heavy Metals and Childhood Vaccine-Induced Immunity",
     "summary": "Heavy metals alter immune system functions and may impair vaccine-induced antibody response in childhood. We evaluated whether prenatal blood metals are associated with measles, mumps, and rubella (MMR) and diphtheria, tetanus, pertussis (DTaP) antibody titers in childhood. We harnessed data from the Project Viva pre-birth cohort, eastern Massachusetts, USA, recruited 1999-2002 and followed through childhood (n = 361-321). We measured heavy metals (arsenic, barium, cadmium, cesium, lead, mercury) in first trimester red blood cells and mid-childhood plasma MMR and DTaP antibody titers. We used quantile g-computation and linear regression to examine associations. Median [interquartile range (IQR)] age at antibody titer blood draw was 7.7 years (7.4, 8.2), and children received their most recent MMR or DTaP dose at median (IQR) 4.4 years (4.1, 5.0). The metal mixture was not associated with the MMR and DTaP antibody titers. A one unit (ng/g) increase in cesium and lead was associated with lower measles antibody titers (cesium β = -0.06 Ab index, 95% CI = -0.09, -0.02) and (lead β = -0.01 Ab index, 95% CI = -0.01, -0.001). A one unit (ng/g) increase in lead was associated with lower mumps antibody titers (β = -0.01 Ab index, 95% CI = -0.03, -0.002). A one ng/g higher mercury concentration was associated with 2.0% (95% CI: -3.3, -0.2) lower diphtheria antibody titers, and arsenic concentration was associated with 12.4% lower (95% CI: -22.2, -1.4) tetanus antibody titers. Overall, we found few associations between heavy metals and lower antibody titers to measles, mumps, diphtheria, and tetanus.",
     "url": "https://doi.org/10.1016/j.envpol.2026.129608",
@@ -8188,7 +8467,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles in pregnancy outcome"
+      "search_term": "congenital measles"
     },
     "id": "url:0cae2a5bb1597849",
     "first_seen": "2026-12-04",
@@ -8343,7 +8622,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles vaccine pregnancy"
+      "search_term": "measles outbreak pregnancy"
     },
     "id": "url:2e2da46fb7bb4623",
     "first_seen": "2026-12-05",
@@ -9408,7 +9687,9 @@
     "channel": "news",
     "source_type_label": "News article",
     "reviewed": false,
-    "pharma": false
+    "pharma": false,
+    "duplicate_count": 1,
+    "also_reported_by": []
   },
   {
     "title": "Opinion | Blaming HHS for Measles' Return Misses the Real Issue",
@@ -10744,18 +11025,21 @@
     "pharma": false
   },
   {
-    "title": "Vitamin D3 Versus MMR (Measles, Mumps, Rubella) Vaccine in Extra-Genital Warts: Updated Meta-Analysis",
-    "summary": "Extra-genital warts are common and often challenging to treat. Intralesional injection of vitamin D3 and Measles, Mumps, Rubella (MMR) vaccine is a promising option, with vitamin D3 appearing to elicit a more limited systemic immune response than the MMR vaccine. We conducted a systematic review and meta-analysis comparing their safety and efficacy in extra-genital warts. PubMed, Embase, and Cochrane were searched for randomized controlled trials (RCTs) and randomized prospective studies comparing intralesional MMR vaccine with vitamin D3 for extra-genital warts. An Inverse-variance with restricted maximum likelihood (REML) estimation was applied in a random-effects model using RStudio. 1094 patients from 17 randomized studies were included. Both interventions performed similarly in achieving complete clearance (RR 1.09; 95% CI 0.95-1.24; p = 0.208) and in non-response rates (RR 0.65; 95% CI 0.40-1.04; p = 0.07). Intralesional MMR vaccine was significantly more effective for distant warts (RR 1.16; 95% CI 1.06-1.27; p = 0.002) with lower non-response rates (RR 0.50; 95% CI 0.26-0.94; p = 0.033). There were no statistically significant differences in recurrence between the MMR vaccine and vitamin D3 (RR 0.66; 95% CI 0.35-1.27; p = 0.217). Adverse events, including pain (p = 0.091), erythema (p = 0.167), and pruritus (p = 0.297), showed no significant differences, while swelling was significantly lower with the MMR vaccine (RR 0.55; 95% CI 0.39-0.78; p < 0.001). Meta-regression showed no significant correlation, with funnel plots mainly non-significant, except for complete clearance of distant warts, where it showed some publication bias. Intralesional MMR vaccine and vitamin D3 showed similar overall clearance of extra-genital warts, but MMR was more effective for complete clearance of distant lesions, with fewer non-responders and less swelling, without increasing adverse events. The theoretical risk of vaccine-associated infection with live-attenuated MMR should also be considered, particularly in immunocompromised patients.",
+    "title": "Vitamin D&lt;sub&gt;3&lt;/sub&gt; Versus MMR (Measles, Mumps, Rubella) Vaccine in Extra-Genital Warts: Updated Meta-Analysis",
+    "summary": "<h4>Background</h4>Extra-genital warts are common and often challenging to treat. Intralesional injection of vitamin D<sub>3</sub> and Measles, Mumps, Rubella (MMR) vaccine is a promising option, with vitamin D<sub>3</sub> appearing to elicit a more limited systemic immune response than the MMR vaccine. We conducted a systematic review and meta-analysis comparing their safety and efficacy in extra-genital warts.<h4>Materials and methods</h4>PubMed, Embase, and Cochrane were searched for randomized controlled trials (RCTs) and randomized prospective studies comparing intralesional MMR vaccine with vitamin D<sub>3</sub> for extra-genital warts. An Inverse-variance with restricted maximum likelihood (REML) estimation was applied in a random-effects model using RStudio.<h4>Results</h4>1094 patients from 17 randomized studies were included. Both interventions performed similarly in achieving complete clearance (RR 1.09; 95% CI 0.95-1.24; p = 0.208) and in non-response rates (RR 0.65; 95% CI 0.40-1.04; p = 0.07). Intralesional MMR vaccine was significantly more effective for distant warts (RR 1.16; 95% CI 1.06-1.27; p = 0.002) with lower non-response rates (RR 0.50; 95% CI 0.26-0.94; p = 0.033). There were no statistically significant differences in recurrence between the MMR vaccine and vitamin D<sub>3</sub> (RR 0.66; 95% CI 0.35-1.27; p = 0.217). Adverse events, including pain (p = 0.091), erythema (p = 0.167), and pruritus (p = 0.297), showed no significant differences, while swelling was significantly lower with the MMR vaccine (RR 0.55; 95% CI 0.39-0.78; p < 0.001). Meta-regression showed no significant correlation, with funnel plots mainly non-significant, except for complete clearance of distant warts, where it showed some publication bias.<h4>Discussion</h4>Intralesional MMR vaccine and vitamin D<sub>3</sub> showed similar overall clearance of extra-genital warts, but MMR was more effective for complete clearance of distant lesions, with fewer non-responders and less swelling, without increasing adverse events. The theoretical risk of vaccine-associated infection with live-attenuated MMR should also be considered, particularly in immunocompromised patients.",
     "url": "https://doi.org/10.1002/iid3.70649",
     "doi": "10.1002/iid3.70649",
-    "source": "PubMed",
+    "source": "Europe PMC",
     "source_type": "journal_article",
     "published_date": "2026-12-01",
     "journal": "Immunity, inflammation and disease",
-    "authors": "Ghanem L, Cevallos-Cueva M, Tsvetanov S, Pungirum VB, Martani D, Mendoza-Millán DL et al.",
+    "authors": "Ghanem L, Cevallos-Cueva M, Tsvetanov S, Pungirum VB, Martani D, Mendoza-Millán DL, Kirmani N, Sardinha CA, Velasco-Tamariz V, Chien P.",
     "affiliations": "Faculty of Medical Sciences, Lebanese University, Beirut, Lebanon. | School of Medicine, Universidad Central del Ecuador, Quito, Ecuador. | Burgas State University, \"Prof. d-r Asen Zlatarov\", Burgas, Bulgaria. | Faculty of Medical Sciences, University of Buenos Aires, Buenos Aires, Argentina. | Faculty of Medicine, Universitas Tarumanagara, Jakarta, Indonesia. | Department of Dermatology, Harvard Medical School, Boston, Massachusetts, USA. | Department of Dermatology, Beth Israel Deaconess Medical Center, Boston, Massachusetts, USA. | Dow Medical College, Karachi, Pakistan.",
     "extra": {
-      "pmid": "43209736"
+      "pmid": "43209736",
+      "cited_by": 0,
+      "open_access": false,
+      "preprint_server": ""
     },
     "id": "doi:10.1002/iid3.70649",
     "first_seen": "2026-12-18",
@@ -10809,6 +11093,40 @@
     "pharma": false
   },
   {
+    "title": "The Measles Outbreak in Bangladesh and the Urgent Need for Strengthened Global Immunization Efforts",
+    "summary": "",
+    "url": "https://europepmc.org/article/PMC/PMC13879331",
+    "doi": "",
+    "source": "Europe PMC",
+    "source_type": "journal_article",
+    "published_date": "2026-12-01",
+    "journal": "Public health challenges",
+    "authors": "Godfrey J.",
+    "affiliations": "Hester Biosciences Africa Limited",
+    "extra": {
+      "pmid": "",
+      "cited_by": 0,
+      "open_access": true,
+      "preprint_server": ""
+    },
+    "id": "url:dc8200456ba98785",
+    "first_seen": "2026-12-19",
+    "date": "2026-12-01",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "human",
+    "canadian": false,
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "title": "Wisconsin infant dies of measles passed on during pregnancy",
     "summary": "Wisconsin infant dies of measles passed on during pregnancy Milwaukee Journal Sentinel",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmRQYjJrQ2V0bTZKeDdWekV1OFZCc2dLZjkxUll1N1N0bWRHZFJ2MzVLSmx0LWQyYkRFSERIVk82TVFuT0JONmxncVhCaVdTVFhtTHY1Qml5U0ZVOU1yRHpsUkVsaVJGTk1uQVo2NVZCdVkzaVZpYVc1STlnT1JqSXRQb3FUVElOLUxVNWxzUnAwZUdoZzRSTlFkbWZSbkVzeks5Q2xZMFE0T1N0cHU2eTRfYjB0MGZvRFlYeGY4X09QZXZs?oc=5",
@@ -10838,9 +11156,8 @@
     "source_type_label": "News article",
     "reviewed": false,
     "pharma": false,
-    "duplicate_count": 2,
+    "duplicate_count": 1,
     "also_reported_by": [
-      "Yahoo News Singapore",
       "USA Today"
     ]
   },
@@ -11661,6 +11978,37 @@
     "also_reported_by": [
       "KDHE.ks.gov"
     ]
+  },
+  {
+    "title": "Measles is making a comeback in some countries, so why are global deaths at a historic low?",
+    "summary": "Measles is making a comeback in some countries, so why are global deaths at a historic low? Gavi, the Vaccine Alliance",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYXZvZU03WFItVlJSZktRYy02OFhoeFdGUENJLU1XVjdKa1lDclBYNUs4UGFobktvOFNGMURNN2x1ZU5uaXF4UUozZzhyNHR3T19VQ2xmTFByU25QNXJkTFVsYVRCSS1reDlZMG1nUmM5M251eUZNcHA2NDZiM1lOakJKVUNROV85VUZEZXpHOVJ6S2xlWHU2akVwcnZVbFFsZV9aUk1TTDRxcUJ0VG93?oc=5",
+    "doi": "",
+    "source": "Gavi, the Vaccine Alliance",
+    "source_type": "news",
+    "published_date": "2026-11-30",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "measles outbreak 2026"
+    },
+    "id": "url:e36d15cadbb011d8",
+    "first_seen": "2026-12-19",
+    "date": "2026-11-30",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
   },
   {
     "title": "Japanese Society of Medical Oncology Clinical Guidelines: Molecular Testing for Colorectal Cancer Treatment, 6th Edition",
@@ -13884,6 +14232,37 @@
     "pharma": false
   },
   {
+    "title": "Third Wisconsinite dies of measles as cases ramp up",
+    "summary": "Third Wisconsinite dies of measles as cases ramp up WPR",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XOWFBaFZqTGYtQUZhUkd3T21tUFNqSnMtWlNnZW1idVVTb3FnQ3N3a0VaYVdjRTdQME9kR2psX0s0S2tncXRLQThQSXdrV2VSVjVZWE1uU19TanF0a05KT0N5SXlqcEgyTmNJ?oc=5",
+    "doi": "",
+    "source": "WPR",
+    "source_type": "news",
+    "published_date": "2026-11-25",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "measles outbreak pregnancy"
+    },
+    "id": "url:8f58926b9fba3d05",
+    "first_seen": "2026-12-19",
+    "date": "2026-11-25",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "title": "Prevalence of diarrhea and its determinants among children under five years of age in rural Kebeles of East Gurage Zone, central Ethiopia: A cross-sectional study",
     "summary": "Diarrheal disease remains a major cause of death among children under five, particularly in resource-limited settings. Despite the availability of effective water, sanitation, and hygiene (WASH) interventions, the burden of diarrhea remains high in Ethiopia. This study aims to assess the prevalence of diarrhea and its associated factors among under-five children in East Gurage Zone, central Ethiopia. This baseline survey was part of a four-arm cluster randomized trial (cRCT). Using the Hayes and Bennett formula, we set the sample size at 840 participants (210 per arm) with 95% confidence and 80% power. Data were cleaned in Epi Data 3.1 and analyzed in SPSS 25. Reliability testing showed weak internal consistency, with Cronbach's alpha of 0.36 for knowledge, 0.46 for practice, and 0.40 for wealth, reflecting few items and distinct domains. Childhood diarrhea associated factors were examined using bivariate and multivariate Generalized Estimating Equations (GEE) models, accounting for clustering, with significance set at p < 0.05 and 95% CI. Diarrhea prevalence was high in the study area (25.7%) (95% CI: 22.8-28.7). Maternal age 24-34 (AOR = 0.38, 95% CI: 0.27-0.53), hand washing at critical times (AOR = 0.20, 95% CI: 0.07-0.58), both soap and water use (AOR = 0.09, 95% CI: 0.03-0.33), using tightly covered (AOR = 0.17, 95% CI: 0.03-0.91) and clean water containers (AOR = 0.47, 95% CI: 0.26-0.84), measles vaccination (AOR = 0.07, 95% CI: 0.04-0.13), fetching water <30 minutes round-trip (AOR = 0.26, 95% CI: 0.12-0.57), and latrine availability (AOR = 0.28, 95% CI: 0.19-0.43) were significantly associated with lower odds of under-five diarrhea. Diarrhea affected one in four children (25.7%; 95% CI: 22.8-28.7), indicating a substantial burden in the study area, particularly in rural communities. Strengthening WASH interventions and fostering coordinated efforts among government, local authorities, and development partners is essential to reduce this burden. ClinicalTrials.gov NCT07158632.",
     "url": "https://doi.org/10.1371/journal.pone.0363559",
@@ -15060,8 +15439,8 @@
     "pharma": false,
     "duplicate_count": 2,
     "also_reported_by": [
-      "Fox 59",
-      "KFOR"
+      "NewsNation",
+      "WGN-TV"
     ]
   },
   {
@@ -17691,7 +18070,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "MMR 18 months schedule recommendation"
+      "search_term": "MMR second dose age schedule"
     },
     "id": "url:a3ae15437651df9b",
     "first_seen": "2026-11-23",
@@ -17967,14 +18346,14 @@
     "source_type_label": "News article",
     "reviewed": false,
     "pharma": false,
-    "duplicate_count": 20,
+    "duplicate_count": 19,
     "also_reported_by": [
       "BBC",
       "Johns Hopkins Bloomberg School of Public Health",
-      "Breaking News, Latest News and Videos",
       "The Guardian",
       "Common Dreams",
-      "MS NOW"
+      "MS NOW",
+      "American Medical Association | AMA"
     ]
   },
   {
@@ -18336,7 +18715,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles outbreak pregnancy"
+      "search_term": "measles vaccine pregnancy"
     },
     "id": "url:4be82c61160bd311",
     "first_seen": "2026-11-18",
@@ -18606,9 +18985,8 @@
     "source_type_label": "News article",
     "reviewed": false,
     "pharma": false,
-    "duplicate_count": 2,
+    "duplicate_count": 1,
     "also_reported_by": [
-      "Winnipeg Sun",
       "AFP.com"
     ]
   },
@@ -19206,37 +19584,6 @@
     "pharma": false
   },
   {
-    "title": "The U.S. just lost measles elimination status — here’s why that matters",
-    "summary": "The U.S. just lost measles elimination status — here’s why that matters Brown University",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lRTgzOER2Zm5QX3B4QjZKX2NYY2hyUGZuRTJveE9FZUxLTmVoYndqdDdMQnVNZnhURDJEVS15TUJrMHRyb0hoLS0xMnI5dV94Q0EwZHdnMkRrdTZONk00QktrSTc3UUl0ZHhsNWJpZ1JzdUU?oc=5",
-    "doi": "",
-    "source": "Brown University",
-    "source_type": "news",
-    "published_date": "2026-11-18",
-    "journal": "",
-    "authors": "",
-    "affiliations": "",
-    "extra": {
-      "search_term": "measles resurgence vaccination"
-    },
-    "id": "url:6a717f0c4d5dd94d",
-    "first_seen": "2026-12-18",
-    "date": "2026-11-18",
-    "policy_area": [
-      "general_measles"
-    ],
-    "policy_area_labels": [
-      "General measles"
-    ],
-    "pregnancy_related": false,
-    "species": "na",
-    "canadian": false,
-    "channel": "news",
-    "source_type_label": "News article",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
     "title": "The U.S. Just Lost Its Measles Elimination Status—So Do I Need a Measles Booster to Stay Safe?",
     "summary": "The U.S. Just Lost Its Measles Elimination Status—So Do I Need a Measles Booster to Stay Safe? Prevention",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWm42WFBiamtlLWczNWV5azcwaVFuYzFYMWttRzgyZTIwVVZhMFFZeXFNdWhFQ08tbU5CM1VZNkZjLVNWWUJXZFJEY2RlV1c4aUtjSWN4TTlnaXRkcUxhZDVEUGE3V1lpN2dGWTVVdzBaTU5IUmd4cG5RNVlSOHRNMg?oc=5",
@@ -19464,10 +19811,12 @@
     "source_type_label": "News article",
     "reviewed": false,
     "pharma": false,
-    "duplicate_count": 4,
+    "duplicate_count": 6,
     "also_reported_by": [
       "CTV News",
       "Deseret News",
+      "Brown University",
+      "Everyday Health",
       "NPR",
       "Harvard Health"
     ]
@@ -19506,37 +19855,6 @@
     "also_reported_by": [
       "multicare.org"
     ]
-  },
-  {
-    "title": "What pregnant women should know about measles as cases grow in the US - ABC News",
-    "summary": "What pregnant women should know about measles as cases grow in the US ABC News - Breaking News, Latest News and Videos",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS0NEQlZVejBJWGN2UUwyc09hYmNqX3NEemhXamFaRDNCUWsxMElOS19nMEd4RWJ2ZnVpaG14SVBINHVoUUFFcVpXeEYxZkx2NkI3eWd6X18tRFNENng5ZXBld3I4SmZZbzVDS0RiTUJEMU1pdHhidmU2ek8zVF9sdEJ4STQ5YmIza0hidkJNVmFiWktoMWJCV3d5ZmxLeDg?oc=5",
-    "doi": "",
-    "source": "Breaking News, Latest News and Videos",
-    "source_type": "news",
-    "published_date": "2026-11-17",
-    "journal": "",
-    "authors": "",
-    "affiliations": "",
-    "extra": {
-      "search_term": "MMR vaccine pregnancy safety"
-    },
-    "id": "url:2e8a8e2979128942",
-    "first_seen": "2026-11-10",
-    "date": "2026-11-17",
-    "policy_area": [
-      "general_measles"
-    ],
-    "policy_area_labels": [
-      "General measles"
-    ],
-    "pregnancy_related": false,
-    "species": "human",
-    "canadian": false,
-    "channel": "news",
-    "source_type_label": "News article",
-    "reviewed": false,
-    "pharma": false
   },
   {
     "title": "Four ways the U.S. measles status could affect you",
@@ -20990,7 +21308,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "MMR 18 months schedule recommendation"
+      "search_term": "measles outbreak 2026"
     },
     "id": "url:defea0ed1fd42210",
     "first_seen": "2026-11-19",
@@ -21131,7 +21449,11 @@
     "channel": "news",
     "source_type_label": "News article",
     "reviewed": false,
-    "pharma": false
+    "pharma": false,
+    "duplicate_count": 1,
+    "also_reported_by": [
+      "AOL.ca"
+    ]
   },
   {
     "title": "US loses measles-free status as vaccinations fall, cases and deaths mount",
@@ -21414,10 +21736,10 @@
   },
   {
     "title": "Measles in Europe: Which countries have the most cases this year?",
-    "summary": "Measles in Europe: Which countries have the most cases this year? Euronews.com",
+    "summary": "Measles in Europe: Which countries have the most cases this year? Euronews",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTXpaRHBaRkVzSlV6eXRPUFlVYllhQjR1WmdPSkZ6R2ZzLXhqM2FlcWNuTEtLUWdEcWpJM3o5ZzZ2Q2VSNDJORE42eER6ZkItVUljSndXckFqZHZIcHFVZ3BnM05MZWtsZzRQdW5sdlgwZWJkU3pNQ25wUXFMUWFSSjR2cU1VSm9PRlBTcklNUTJqWnBWMFZwRDR0MERUVXJv?oc=5",
     "doi": "",
-    "source": "Euronews.com",
+    "source": "Euronews",
     "source_type": "news",
     "published_date": "2026-11-17",
     "journal": "",
@@ -22299,7 +22621,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "MMR vaccine pregnancy safety"
+      "search_term": "measles vaccine pregnancy"
     },
     "id": "url:8163052d1f31ddc8",
     "first_seen": "2026-11-16",
@@ -24733,14 +25055,17 @@
     "summary": "Bangladesh is facing a major resurgence of measles, with more than 60,000 suspected cases and over 600 deaths reported between March and May 2026. Despite the growing outbreak, hospital-based evidence in Bangladesh remains limited regarding measles vaccination status and its association with clinical complications. To address this critical gap, our study aimed to assess the vaccination status and its relationship with the development of clinical complications. This cross-sectional study enrolled 260 children aged 2-72 months with clinically confirmed measles who were admitted to four dedicated measles treatment hospitals in Dhaka, Bangladesh, between 15 and 25 April 2026. Data on vaccination status, sociodemographic characteristics, feeding practices, nutritional status, clinical symptoms, and complications were collected through caregiver interviews and hospital records. Adjusted odds ratios (AOR) with 95% confidence intervals (CI) were estimated; p < 0.05 was considered statistically significant. Among enrolled children, 74.6% were unvaccinated, 18.8% were partially vaccinated, and only 6.5% were fully vaccinated. In the multivariable model, age below 9 months (aOR 0.09, 95% CI 0.03-0.268, p < 0.001) was independently associated with lower odds of vaccination, while household income at or above the median (aOR 3.983, 95% CI 1.8-8.813, p = 0.004) was associated with higher odds. Complications developed in 31.1% of cases, with respiratory involvement being most common. Absence of exclusive breastfeeding (aOR 2.336, 95% CI 1.027-5.313, p = 0.043) and presenting with exactly three symptoms at admission (aOR 3.106, 95% CI 1.274-7.572, p = 0.013) were independently associated with complications. Unvaccinated children had markedly higher odds of complications than vaccinated children (aOR 5.729, 95% CI: 2.363-13.889, p < 0.001). The heavy burden of measles among unvaccinated children, shaped by socioeconomic disadvantage and suboptimal feeding practices, underscores the urgent need to restore immunization coverage and strengthen equitable health services in Bangladesh.",
     "url": "https://doi.org/10.1371/journal.pone.0353336",
     "doi": "10.1371/journal.pone.0353336",
-    "source": "PubMed",
+    "source": "Europe PMC",
     "source_type": "journal_article",
     "published_date": "2026-11-11",
     "journal": "PloS one",
-    "authors": "Goutam A, Hasan A, Khan MAS, Mahid MAH, Masud SB, Babul H et al.",
-    "affiliations": "Public Health Promotion and Development Society, Dhaka, Bangladesh. | Eastern Medical College, Kabila, Cumilla, Bangladesh. | Department of Public Health, North South University, Dhaka, Bangladesh. | International Centre for Diarrhoeal Disease Research, Dhaka, Bangladesh. | Directorate General of Health Services (DGHS), Dhaka, Bangladesh. | Mahidol Oxford Tropical Medicine Research Unit, Faculty of Tropical Medicine, Mahidol University, Thailand. | Centre for Tropical Medicine and Global Health, University of Oxford, Oxford, United Kingdom. | Ibn Sina Medical College Hospital, Dhaka, Bangladesh.",
+    "authors": "Goutam A, Hasan A, Khan MAS, Mahid MAH, Masud SB, Babul H, Rahman L, Siddiqui A, Luthfa ST, Tuli SN, Paul I, Bari MR, Saleh ASM, Hawlader MDH.",
+    "affiliations": "Public Health Promotion and Development Society, Dhaka, Bangladesh. | Eastern Medical College, Kabila, Cumilla, Bangladesh. | Public Health Promotion and Development Society, Dhaka, Bangladesh. | Department of Public Health, North South University, Dhaka, Bangladesh. | International Centre for Diarrhoeal Disease Research, Dhaka, Bangladesh. | Public Health Promotion and Development Society, Dhaka, Bangladesh. | Directorate General of Health Services (DGHS), Dhaka, Bangladesh. | Mahidol Oxford Tropical Medicine Research Unit, Faculty of Tropical Medicine, Mahidol University, Thailand.",
     "extra": {
-      "pmid": "43013529"
+      "pmid": "43013529",
+      "cited_by": 0,
+      "open_access": true,
+      "preprint_server": ""
     },
     "id": "doi:10.1371/journal.pone.0353336",
     "first_seen": "2026-11-12",
@@ -32809,7 +33134,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles in pregnancy outcome"
+      "search_term": "measles outbreak Canada"
     },
     "id": "url:4fd94b0f061c3839",
     "first_seen": "2026-11-14",
@@ -35772,7 +36097,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "congenital measles"
+      "search_term": "measles vaccine pregnancy"
     },
     "id": "url:74ab6d3c22efdadb",
     "first_seen": "2026-11-05",
@@ -36337,37 +36662,6 @@
     ],
     "pregnancy_related": false,
     "species": "animal",
-    "canadian": false,
-    "channel": "journals",
-    "source_type_label": "Journal article",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
-    "title": "Epidemiologic shifts predict spatial patterns of measles re-emergence in the United States",
-    "summary": "Globally, measles is re-emerging in countries that have previously achieved elimination, including the United States. As immunization rates decline, characterizing the dynamics and evolving spatial pattern of measles re-emergence is critical to inform the public health response. We analyze annual county-level measles cases and vaccine coverage data in the United States (US) from 2011-2025 and find a shift in measles epidemiology in recent years indicative of re-emergence. While outbreak risk is spatially concentrated, we find that outbreaks are increasingly spreading throughout the broader population and across counties, but targeted interventions are predicted to prevent re-emergence nationwide. During the first decade of this period (2011-2020), outbreaks were only weakly associated with county-level vaccine coverage and predominantly isolated to single counties; however, recently (2021-2025), vaccine coverage has become strongly associated with outbreak size and spread across neighboring counties has increased. These findings suggest that measles transmission is increasingly sustained across the broader population rather than only in socially clustered communities. We developed a spatial statistical model to predict outbreak risk and size in all US counties with validation over 2021-2025; the model predicted counties with ≥10 cases with a sensitivity of 95% (range across 2021-2025: 75-100%) and specificity of 83% (64-98%). Mechanistic models based on county vaccine coverage alone had worse performance, particularly in predicting larger outbreaks. Using the spatial statistical model, we find that prioritizing interventions in the areas of greatest model-predicted risk (e.g., top decile of US counties) was more impactful than state-level interventions (e.g., top five states) or targeting based on low vaccine coverage alone. Achieving even modest (5 percentage point) increases in vaccine coverage in counties in the top decile of model-predicted risk reduced long-term measles risk nationwide by over 90%. Together, these findings demonstrate that predictive risk modeling to inform spatially targeted interventions can likely mitigate the re-emergence of vaccine-preventable diseases.",
-    "url": "https://doi.org/10.64898/2026.10.14.26365590",
-    "doi": "10.64898/2026.10.14.26365590",
-    "source": "PubMed",
-    "source_type": "journal_article",
-    "published_date": "2026-10-16",
-    "journal": "medRxiv : the preprint server for health sciences",
-    "authors": "Kumar CK, Stoffel LA, Warren JL, Blumberg S, Schechter R, Bubar KM et al.",
-    "affiliations": "Division of Infectious Diseases and Geographic Medicine, Department of Medicine, Stanford University, Stanford, CA, USA. | Emmett Interdisciplinary Program in Environment and Resources, Doerr School of Sustainability, Stanford University, Stanford, CA, USA. | Department of Biostatistics, Yale School of Public Health, New Haven, CT, USA. | Department of Medicine and F.I. Proctor Foundation, University of California, San Francisco, San Francisco, CA, USA. | California Department of Public Health, Richmond, CA, USA. | Vagelos College of Physicians and Surgeons, Columbia University, New York, NY, USA. | Department of Epidemiology and Population Health, Stanford University, Stanford, CA, USA. | Departments of Pediatrics and Epidemiology and Population Health, Stanford University, Stanford, CA, USA.",
-    "extra": {
-      "pmid": "42947685"
-    },
-    "id": "doi:10.64898/2026.10.14.26365590",
-    "first_seen": "2026-12-18",
-    "date": "2026-10-16",
-    "policy_area": [
-      "general_measles"
-    ],
-    "policy_area_labels": [
-      "General measles"
-    ],
-    "pregnancy_related": false,
-    "species": "human",
     "canadian": false,
     "channel": "journals",
     "source_type_label": "Journal article",
@@ -38984,16 +39278,19 @@
   {
     "title": "Sentinel surveillance of acute febrile illness in a Brazilian Amazon region: laboratory findings and epidemiological implications",
     "summary": "The Amapa State, Brazil, in the Amazon region and bordering French Guiana, is a strategic sentinel location for infectious disease surveillance. Ecological pressures such as deforestation, artisanal gold mining, and high human mobility contribute to complex transmission dynamics of arboviruses, bacterial infections, and other pathogens. This study aims to characterize the etiologies of acute febrile illness (AFI) reported in Amapa State in 2018-2020, focusing on arbovirus circulation, bacterial contributions, and emerging pathogens. A retrospective analysis was carried out with 727 AFI cases. Laboratory diagnoses were established using molecular and serological assays, with systematic testing for different pathogens. Definitive diagnoses were obtained in 185 individuals (25.4%), yielding 209 positive results and including 23 cases of co-infection. Dengue virus was the predominant etiological agent (n=109, 52%), followed by leptospirosis (n=20, 9.5%), chikungunya virus (n=16, 7.6%), parvovirus B19 (n=16, 7.6%), measles (n=15, 7.1%), zika virus (n=10, 4.8%), mayaro virus (n=1,0.5%), and other bacterial infections (n=5, 2.4%). Isolated cases of hepatitis A and B, malaria, SARS-CoV-2, enterovirus, and acute Chagas disease were also identified. No hepatitis E virus or oropouche cases were detected. Dengue virus was the leading cause of AFI. Leptospirosis, chikungunya virus, and parvovirus B19 were other prevalent and often underrecognized contributors. The detection of additional viruses highlights Amapa State as a potential zone of \"silent expansion\" for emerging arboviruses. Co-detection of multiple pathogens underscores diagnostic complexity in regions with overlapping transmission. Strengthening surveillance, expanding laboratory capacity, and prioritizing differential diagnostics are essential to capture epidemiological dynamics and guide public health interventions.",
-    "url": "https://doi.org/10.1590/S1678-9946202668067",
-    "doi": "10.1590/S1678-9946202668067",
-    "source": "PubMed",
+    "url": "https://doi.org/10.1590/s1678-9946202668067",
+    "doi": "10.1590/s1678-9946202668067",
+    "source": "Europe PMC",
     "source_type": "journal_article",
     "published_date": "2026-10-02",
     "journal": "Revista do Instituto de Medicina Tropical de Sao Paulo",
-    "authors": "Barbosa EMG, Costa ACD, Ferreira NE, Paião HGO, Freire WS, Paula AV et al.",
-    "affiliations": "Universidade de São Paulo, Faculdade de Medicina, Departamento de Infectologia e Medicina Tropical, São Paulo, São Paulo, Brazil. | Universidade de São Paulo, Faculdade de Medicina, Instituto de Medicina Tropical de São Paulo, Laboratório de Investigação Médica (LIM-52), São Paulo, São Paulo, Brazil. | Superintendência de Vigilância em Saúde do Amapá, Laboratório de Saúde Pública do Amapá, Macapá, Amapá, Brazil. | Ministério da Saúde, Secretaria de Vigilância em Saúde e Ambiente, Coordenação-Geral de Laboratórios de Saúde Pública, Brasília, DF, Brazil. | Weill Cornell Medicine, Department of Obstetrics and Gynecology, New York, New York, USA.",
+    "authors": "Barbosa EMG, Costa ACD, Ferreira NE, Paião HGO, Freire WS, Paula AV, Honorato L, Morais VDS, Rego MODS, Ribeiro ESD, Mendes DDS, Marques JP, Ribeiro GO, Witkin SS, Tozetto-Mendoza TR, Mendes-Correa MC.",
+    "affiliations": "Universidade de São Paulo, Faculdade de Medicina, Departamento de Infectologia e Medicina Tropical, São Paulo, São Paulo, Brazil. | Universidade de São Paulo, Faculdade de Medicina, Instituto de Medicina Tropical de São Paulo, Laboratório de Investigação Médica (LIM-52), São Paulo, São Paulo, Brazil. | Universidade de São Paulo, Faculdade de Medicina, Departamento de Infectologia e Medicina Tropical, São Paulo, São Paulo, Brazil. | Universidade de São Paulo, Faculdade de Medicina, Instituto de Medicina Tropical de São Paulo, Laboratório de Investigação Médica (LIM-52), São Paulo, São Paulo, Brazil. | Universidade de São Paulo, Faculdade de Medicina, Departamento de Infectologia e Medicina Tropical, São Paulo, São Paulo, Brazil. | Universidade de São Paulo, Faculdade de Medicina, Instituto de Medicina Tropical de São Paulo, Laboratório de Investigação Médica (LIM-52), São Paulo, São Paulo, Brazil. | Universidade de São Paulo, Faculdade de Medicina, Departamento de Infectologia e Medicina Tropical, São Paulo, São Paulo, Brazil. | Universidade de São Paulo, Faculdade de Medicina, Instituto de Medicina Tropical de São Paulo, Laboratório de Investigação Médica (LIM-52), São Paulo, São Paulo, Brazil.",
     "extra": {
-      "pmid": "42848618"
+      "pmid": "42848618",
+      "cited_by": 0,
+      "open_access": true,
+      "preprint_server": ""
     },
     "id": "doi:10.1590/s1678-9946202668067",
     "first_seen": "2026-11-05",
@@ -39120,7 +39417,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles in pregnancy outcome"
+      "search_term": "measles outbreak pregnancy"
     },
     "id": "url:4583b018b0f29325",
     "first_seen": "2026-11-09",
@@ -40909,6 +41206,40 @@
     "pharma": false
   },
   {
+    "title": "A sequential screening strategy for inherited susceptibility genes in endometrial cancer",
+    "summary": "<h4>Objective</h4>Current screening strategies for hereditary endometrial cancer (EC) have limitations. This single-center study aimed to evaluate a novel sequential screening strategy for identifying hereditary EC in an unselected cohort.<h4>Methods</h4>All patients newly diagnosed with EC between December 1, 2017 and October 1, 2019, at the study center were included. All participants underwent comprehensive evaluation, cincluding clinical criteria (Amsterdam II and revised Bethesda), microsatellite instability (MSI) testing, immunohistochemical (IHC) for mismatch repair (MMR) proteins, and germline sequencing of hereditary cancer genes. We assessed a new screening strategy, beginning with clinical criteria, followed by reflex IHC plus MSI testing for patients not meeting the clinical criteria. The diagnostic accuracy of this strategy was compared against existing methods, using germline sequencing results as the reference standard.<h4>Results</h4>Among 301 unselected newly diagnosed EC patients enrolled, 31 (10.30%) harbored a deleterious germline mutation, including 22 (7.31%) with Lynch syndrome (LS). The sequential screening strategy achieved sensitivity, specificity, positive and negative predictive values of 95.45%, 99.64%, 0.954 and 0.996 for LS-associated EC (LS-EC), respectively, and 57.89%, 100.00%, 1.000 and 0.930 for hereditary EC, respectively. In screening LS-EC or hereditary EC, the sequential screening strategy had sensitivity similar to those of IHC and/or MSI and higher than those of clinical criteria, but had significantly higher specificity than any of current methods (p values < 0.05).<h4>Conclusion</h4>A new sequential screening strategy, initiated with clinical criteria followed by IHC or MSI testing, achieved favorable accuracy for hereditary EC, especially LS-EC in this single-center cohort.",
+    "url": "https://doi.org/10.1186/s13053-026-00357-8",
+    "doi": "10.1186/s13053-026-00357-8",
+    "source": "Europe PMC",
+    "source_type": "journal_article",
+    "published_date": "2026-09-28",
+    "journal": "Hereditary cancer in clinical practice",
+    "authors": "Chao X, Wu H, You Y, Lang J, Li L.",
+    "affiliations": "Department of Obstetrics and Gynecology, Peking Union Medical College Hospital, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100730, China. | National Clinical Research Center for Women's Health and Obstetric and Gynecologic Diseases, Beijing, 100730, China. | State Key Laboratory for Complex, Severe and Rare Diseases, Peking Union Medical College Hospital, Chinese Academy of Medical Sciences & Peking Union Medical College, Shuaifuyuan No. 1, Dongcheng District, Beijing, 100730, China. | Department of Pathology, Peking Union Medical College Hospital, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100730, China. | Department of Pathology, Peking Union Medical College Hospital, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100730, China. | Department of Obstetrics and Gynecology, Peking Union Medical College Hospital, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100730, China. | National Clinical Research Center for Women's Health and Obstetric and Gynecologic Diseases, Beijing, 100730, China. | State Key Laboratory for Complex, Severe and Rare Diseases, Peking Union Medical College Hospital, Chinese Academy of Medical Sciences & Peking Union Medical College, Shuaifuyuan No. 1, Dongcheng District, Beijing, 100730, China.",
+    "extra": {
+      "pmid": "43200070",
+      "cited_by": 0,
+      "open_access": true,
+      "preprint_server": ""
+    },
+    "id": "doi:10.1186/s13053-026-00357-8",
+    "first_seen": "2026-12-19",
+    "date": "2026-09-28",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "human",
+    "canadian": false,
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "title": "How Uganda is turning measles demand into vaccination coverage",
     "summary": "How Uganda is turning measles demand into vaccination coverage WHO | Regional Office for Africa",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRTJWVndTcERfUTdXanNWT3VVZVRjcXV6NVlJclFCYWtnN3NtNDNaV0IxZ2xicjRtemVBZFZyb3JDVjNLTGRFMjNmbmFJV2FtaEZDS2N2NnhteHZQRHhNZkg3S254WDUyaFB6MHVwR0R4T053Q2c5R0NOY0swa2hTb2FXdXhyZU1YOVVVa05CMkF2QUJvaDV2SzA5WHVoVjFKZWEw?oc=5",
@@ -41139,7 +41470,7 @@
   },
   {
     "title": "Detecting measles virus in hospital air during a local outbreak",
-    "summary": "In 2024, Chicago experienced a measles virus outbreak. Air samples collected as part of routine respiratory virus surveillance from three hospitals that received measles patients were retrospectively analyzed. Measles virus was detected in air samples from one emergency department across five weeks when measles patients were present and another when no known cases were present. Two of three viral sequences derived from air samples were identical to measles patients. The source of one diverging sequence could not be identified and may represent a case not identified by traditional surveillance methods. Air sampling may supplement measles investigation, surveillance and response.",
+    "summary": "<h4>ABSTRACT</h4>  In 2024, Chicago experienced a measles virus outbreak. Air samples collected as part of routine respiratory virus surveillance from three hospitals that received measles patients were retrospectively analyzed. Measles virus was detected in air samples from one emergency department across five weeks when measles patients were present and another when no known cases were present. Two of three viral sequences derived from air samples were identical to measles outbreak patients. The source of one diverging sequence could not be identified and may represent a case not identified by traditional surveillance methods. Air sampling may supplement measles investigation, surveillance and response.",
     "url": "https://doi.org/10.64898/2026.09.25.26363929",
     "doi": "10.64898/2026.09.25.26363929",
     "source": "Europe PMC",
@@ -41399,7 +41730,7 @@
   },
   {
     "title": "Susceptible perinatal windows to arsenic exposure and serum antibody levels in children",
-    "summary": "Several cohorts have documented potential immunotoxic effects of arsenic in pediatric populations, however, the identification of susceptible windows to arsenic exposure remains poorly investigated in relation to vaccine-specific antibody responses. The present study examines perinatal windows of susceptibility to arsenic exposure associated with antibody levels against MMR (measles, mumps, rubella) and DTP (diphtheria, tetanus, pertussis) vaccine antigens. Weekly arsenic exposure from the 16 weeks before birth through age 14 weeks postnatally was retrospectively quantified in the deciduous teeth of 289 PROGRESS Mexican children. Serum antigen-specific immunoglobulin G (IgG) antibody levels to MMR and DTP were assessed via a multiplexed Luminex bead-based immunoassay at the 5-year follow-up visit. Time-varying associations between log2-transformed dentine arsenic concentrations and log2-transformed antibody levels were modeled using Distributed Lag Non-linear Models (DLNMs) adjusted for age, maternal education, parity, child sex. Additional analyses included effect modification by child sex and breastfeeding status at 1 month postpartum. DLNMs identified a statistically significant adverse window of susceptibility around birth: a doubling arsenic exposure in the period from one week before to six weeks after birth for anti-measles antibody levels (-5.62; 95% CI: -8.39; -0.83) and anti-rubella antibody concentrations (-3.85; 95% CI: -6.99; -0.63). Associations between perinatal arsenic exposure and antibody levels against mumps, diphtheria, tetanus, or pertussis were not observed. We did not find any heterogeneity by sex or breastfeeding status. Around birth, a critical window of arsenic exposure was significantly associated with decreased anti-measles and anti-rubella antibody levels at the 4-year visit.",
+    "summary": "<h4>Background</h4>Several cohorts have documented potential immunotoxic effects of arsenic in pediatric populations, however, the identification of susceptible windows to arsenic exposure remains poorly investigated in relation to vaccine-specific antibody responses.<h4>Aim</h4>The present study examines perinatal windows of susceptibility to arsenic exposure associated with antibody levels against MMR (measles, mumps, rubella) and DTP (diphtheria, tetanus, pertussis) vaccine antigens.<h4>Methods</h4>Weekly arsenic exposure from the 16 weeks before birth through age 14 weeks postnatally was retrospectively quantified in the deciduous teeth of 289 PROGRESS Mexican children. Serum antigen-specific immunoglobulin G (IgG) antibody levels to MMR and DTP were assessed via a multiplexed Luminex bead-based immunoassay at the 5-year follow-up visit. Time-varying associations between log2-transformed dentine arsenic concentrations and log2-transformed antibody levels were modeled using Distributed Lag Non-linear Models (DLNMs) adjusted for age, maternal education, parity, child sex. Additional analyses included effect modification by child sex and breastfeeding status at 1 month postpartum.<h4>Results</h4>DLNMs identified a statistically significant adverse window of susceptibility around birth: a doubling arsenic exposure in the period from one week before to six weeks after birth for anti-measles antibody levels (-5.62; 95% CI: -8.39; -0.83) and anti-rubella antibody concentrations (-3.85; 95% CI: -6.99; -0.63). Associations between perinatal arsenic exposure and antibody levels against mumps, diphtheria, tetanus, or pertussis were not observed. We did not find any heterogeneity by sex or breastfeeding status.<h4>Conclusions</h4>Around birth, a critical window of arsenic exposure was significantly associated with decreased anti-measles and anti-rubella antibody levels at the 4-year visit.",
     "url": "https://doi.org/10.1186/s12940-026-01331-6",
     "doi": "10.1186/s12940-026-01331-6",
     "source": "Europe PMC",
@@ -42416,17 +42747,20 @@
   },
   {
     "title": "A Temporal Interactome Atlas across RNA Viruses reveals Convergent Vulnerabilities for Antiviral Repurposing",
-    "summary": "Viruses remodel host protein interactions to facilitate their replication, yet these dynamic interactomes remain largely unmapped and difficult to compare across infections. Here, to facilitate comparative virology studies, we build the Interactome and Viral Infection Dynamics (InterVir) Atlas, performing thermal proximity coaggregation to profile temporal interactome remodeling across five major RNA viral pathogens. We develop PROTEA, an AI framework that quantifies interactome homology and identifies convergent regulatory hubs. Infection-specific signatures include neuronal SHC1 rewiring associated with altered measles virus replication and dengue-specific secretase interactomes linked to cell-junction remodeling. Comparative virology analyses uncover unexpected interactome convergence between measles and flaviviruses, unobserved in protein-abundance profiling. Mapping these shared regulatory programs to drug targets allowed prioritization of compound repurposing as antivirals. Experimental testing of ten compounds demonstrated antiviral efficacy across multiple infections. Together, InterVir and PROTEA establish an open-access resource for comparative virology, facilitating the identification of conserved host vulnerabilities and drug repurposing.",
+    "summary": "<h4>Summary</h4>  Viruses remodel host protein interactions to facilitate their replication, yet these dynamic interactomes remain largely unmapped and difficult to compare across infections. Here, to facilitate comparative virology studies, we build the Interactome and Viral Infection Dynamics (InterVir) Atlas, performing thermal proximity coaggregation to profile temporal interactome remodeling across five major RNA viral pathogens. We develop PROTEA, an AI framework that quantifies interactome homology and identifies convergent regulatory hubs. Infection-specific signatures include neuronal SHC1 rewiring associated with altered measles virus replication and dengue-specific secretase interactomes linked to cell-junction remodeling. Comparative virology analyses uncover unexpected interactome convergence between measles and flaviviruses, unobserved in protein-abundance profiling. Mapping these shared regulatory programs to drug targets allowed prioritization of compound repurposing as antivirals. Experimental testing of ten compounds demonstrated antiviral efficacy across multiple infections. Together, InterVir and PROTEA establish an open-access resource for comparative virology, facilitating the identification of conserved host vulnerabilities and drug repurposing.",
     "url": "https://doi.org/10.64898/2026.09.21.753288",
     "doi": "10.64898/2026.09.21.753288",
-    "source": "PubMed",
-    "source_type": "journal_article",
+    "source": "Europe PMC",
+    "source_type": "preprint",
     "published_date": "2026-09-22",
-    "journal": "bioRxiv : the preprint server for biology",
-    "authors": "Reed TJ, Tadych A, Troyanskaya OG, Cristea IM",
+    "journal": "Preprint",
+    "authors": "Reed TJ, Tadych A, Troyanskaya OG, Cristea IM.",
     "affiliations": "",
     "extra": {
-      "pmid": "42818064"
+      "pmid": "",
+      "cited_by": 0,
+      "open_access": false,
+      "preprint_server": "Preprint"
     },
     "id": "doi:10.64898/2026.09.21.753288",
     "first_seen": "2026-11-05",
@@ -42440,8 +42774,8 @@
     "pregnancy_related": false,
     "species": "na",
     "canadian": false,
-    "channel": "journals",
-    "source_type_label": "Journal article",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
     "reviewed": false,
     "pharma": false
   },
@@ -43493,7 +43827,7 @@
   },
   {
     "title": "Trends in childhood vaccination coverage in the European Union, 1980-2024: an ecological time-series study",
-    "summary": "Vaccination is among the most effective public health interventions, yet vaccine hesitancy in the European Union (EU) has driven declining coverage and resurgences of vaccine-preventable diseases. Trend assessments are essential for informing strategies to maintain high coverage levels. We analyzed WHO/UNICEF Estimates of National Immunization Coverage data (as of September 2025) for 27 EU countries from 1980 to 2024. Coverage for seven first-year antigens (DTP-3, HEPB-3, HIB-3, POL-3, PCV-3, MCV-1, RCV-1) was evaluated using Joinpoint regression for Average Annual Percent Change (AAPC) overall and recent Annual Percent Change (APC) shifts. Of 183 country-vaccine time series, 128 showed positive AAPCs and 55 negative AAPCs, indicating substantial long-term gains but heterogeneous trajectories. In the most recent segment, APCs revealed predominantly declining trends, with 119 decreasing and only 64 increasing trends; 16 countries had four or more decreasing trends across antigens. In 2024, 71 country-antigen combinations reached at least 95% coverage and 62 were between 90% and 94%; in that year, Luxembourg and Portugal achieved at least 95% for all seven antigens, while Romania reported less than 80% for all. The most marked recent declines were observed for HIB-3 and POL-3, with 20 countries each showing decreasing trends, followed by HEPB-3 (18) and DTP-3 (17) whereas measles- and rubella-containing vaccines showed relatively more favorable recent trajectories. Most of these declining segments started between 2019 and 2022, coinciding with the COVID-19 pandemic and its immediate aftermath, and may reflect pandemic-related disruptions to routine childhood vaccination services. Despite long-term gains, recent EU-wide coverage declines signal increasing risks to herd and individual immunity. International, national and community actions are needed to reverse trends. Università Cattolica del Sacro Cuore contributed to the funding of this research project and its publication, Linea D3.1 2025 and Linea D3.1 2026.",
+    "summary": "<h4>Background</h4>Vaccination is among the most effective public health interventions, yet vaccine hesitancy in the European Union (EU) has driven declining coverage and resurgences of vaccine-preventable diseases. Trend assessments are essential for informing strategies to maintain high coverage levels.<h4>Methods</h4>We analyzed WHO/UNICEF Estimates of National Immunization Coverage data (as of September 2025) for 27 EU countries from 1980 to 2024. Coverage for seven first-year antigens (DTP-3, HEPB-3, HIB-3, POL-3, PCV-3, MCV-1, RCV-1) was evaluated using Joinpoint regression for Average Annual Percent Change (AAPC) overall and recent Annual Percent Change (APC) shifts.<h4>Findings</h4>Of 183 country-vaccine time series, 128 showed positive AAPCs and 55 negative AAPCs, indicating substantial long-term gains but heterogeneous trajectories. In the most recent segment, APCs revealed predominantly declining trends, with 119 decreasing and only 64 increasing trends; 16 countries had four or more decreasing trends across antigens. In 2024, 71 country-antigen combinations reached at least 95% coverage and 62 were between 90% and 94%; in that year, Luxembourg and Portugal achieved at least 95% for all seven antigens, while Romania reported less than 80% for all. The most marked recent declines were observed for HIB-3 and POL-3, with 20 countries each showing decreasing trends, followed by HEPB-3 (18) and DTP-3 (17) whereas measles- and rubella-containing vaccines showed relatively more favorable recent trajectories. Most of these declining segments started between 2019 and 2022, coinciding with the COVID-19 pandemic and its immediate aftermath, and may reflect pandemic-related disruptions to routine childhood vaccination services.<h4>Interpretation</h4>Despite long-term gains, recent EU-wide coverage declines signal increasing risks to herd and individual immunity. International, national and community actions are needed to reverse trends.<h4>Funding</h4>Università Cattolica del Sacro Cuore contributed to the funding of this research project and its publication, Linea D3.1 2025 and Linea D3.1 2026.",
     "url": "https://doi.org/10.1016/j.lanepe.2026.101834",
     "doi": "10.1016/j.lanepe.2026.101834",
     "source": "Europe PMC",
@@ -43620,17 +43954,20 @@
   },
   {
     "title": "Progress towards measles and rubella elimination in Lesotho, 2011-2025",
-    "summary": "Lesotho, a lower middle-income country in southern Africa, has historically had relatively high routine immunization coverage over the last three decades. Since 1996, the country has been implementing measles elimination strategies. This manuscript evaluates Lesotho's performance, from 2011 to 2025, against the World Health Organization's criteria for measles and rubella elimination. We conducted a retrospective review of Lesotho's immunization and surveillance data during 2011-2025. This included Lesotho's annual WHO/UNICEF Estimates of National Immunization Coverage (WUENIC) for routine measles-containing vaccine (MCV) doses; performance in the periodic measles rubella vaccination campaigns and case-based surveillance; and the trends of measles and rubella incidences. During 2011-2025, MCV1 coverage generally remained ≥90% but failed to reach the 95% elimination target. MCV2 coverage reached 80% in 2011 and 2012 before declining in subsequent years. Lesotho has mostly attained the targets for surveillance performance according to the two principal performance indicators - non-measles febrile rash illness rate and the proportion of districts that report a minimum of one suspected case. From 2011 to 2015, measles incidence stayed below one per 1 million population in Lesotho. However rubella incidence ranged between 33.4 in 2012 to 142.3 in 2014, and declined significantly after MR introduction in 2017. Lesotho has made significant progress in measles and rubella elimination efforts. To sustain the gains made, the country should work to strengthen vaccination in the second year of life, reinforce demand generation during preventive campaigns, address population denominator inaccuracies that hinder accurate coverage tracking, and systematically document measles and rubella virus genotypes.",
+    "summary": "<h4>Background</h4>Lesotho, a lower middle-income country in southern Africa, has historically had relatively high routine immunization coverage over the last three decades. Since 1996, the country has been implementing measles elimination strategies. This manuscript evaluates Lesotho's performance, from 2011 to 2025, against the World Health Organization's criteria for measles and rubella elimination.<h4>Methods</h4>We conducted a retrospective review of Lesotho's immunization and surveillance data during 2011-2025. This included Lesotho's annual WHO/UNICEF Estimates of National Immunization Coverage (WUENIC) for routine measles-containing vaccine (MCV) doses; performance in the periodic measles rubella vaccination campaigns and case-based surveillance; and the trends of measles and rubella incidences.<h4>Results</h4>During 2011-2025, MCV1 coverage generally remained ≥90% but failed to reach the 95% elimination target. MCV2 coverage reached 80% in 2011 and 2012 before declining in subsequent years. Lesotho has mostly attained the targets for surveillance performance according to the two principal performance indicators - non-measles febrile rash illness rate and the proportion of districts that report a minimum of one suspected case. From 2011 to 2015, measles incidence stayed below one per 1 million population in Lesotho. However rubella incidence ranged between 33.4 in 2012 to 142.3 in 2014, and declined significantly after MR introduction in 2017.<h4>Conclusion</h4>Lesotho has made significant progress in measles and rubella elimination efforts. To sustain the gains made, the country should work to strengthen vaccination in the second year of life, reinforce demand generation during preventive campaigns, address population denominator inaccuracies that hinder accurate coverage tracking, and systematically document measles and rubella virus genotypes.",
     "url": "https://doi.org/10.1371/journal.pone.0358555",
     "doi": "10.1371/journal.pone.0358555",
-    "source": "PubMed",
+    "source": "Europe PMC",
     "source_type": "journal_article",
     "published_date": "2026-09-16",
     "journal": "PloS one",
-    "authors": "Singhateh Y, Matoko TM, Shaabe M, Maepe SA, Abobo FDN, Wanyoike SW",
-    "affiliations": "Vaccine Preventable Disease Program, East and Southern Africa Inter-Country Support Team, World Health Organization, Harare, Zimbabwe. | Epidemiology and Disease Control Unit, Directorate of Public Health Services, Ministry of Health, Banjul, The Gambia. | National Immunisation Program, Ministry of Health, Maseru, Lesotho. | World Health Organization Lesotho Country Office, Maseru, Lesotho. | Independent Consultant, Maseru, Lesotho.",
+    "authors": "Singhateh Y, Matoko TM, Shaabe M, Maepe SA, Abobo FDN, Wanyoike SW.",
+    "affiliations": "Vaccine Preventable Disease Program, East and Southern Africa Inter-Country Support Team, World Health Organization, Harare, Zimbabwe. | Epidemiology and Disease Control Unit, Directorate of Public Health Services, Ministry of Health, Banjul, The Gambia. | National Immunisation Program, Ministry of Health, Maseru, Lesotho. | World Health Organization Lesotho Country Office, Maseru, Lesotho. | Independent Consultant, Maseru, Lesotho. | World Health Organization Lesotho Country Office, Maseru, Lesotho. | Vaccine Preventable Disease Program, East and Southern Africa Inter-Country Support Team, World Health Organization, Harare, Zimbabwe.",
     "extra": {
-      "pmid": "42748122"
+      "pmid": "42748122",
+      "cited_by": 0,
+      "open_access": true,
+      "preprint_server": ""
     },
     "id": "doi:10.1371/journal.pone.0358555",
     "first_seen": "2026-11-05",
@@ -44569,37 +44906,6 @@
     "pharma": false
   },
   {
-    "title": "Measles Elimination in India: Bangladesh's Outbreak as a Timely Warning",
-    "summary": "",
-    "url": "https://doi.org/10.4103/ijph.ijph_653_26",
-    "doi": "10.4103/ijph.ijph_653_26",
-    "source": "PubMed",
-    "source_type": "journal_article",
-    "published_date": "2026-09-10",
-    "journal": "Indian journal of public health",
-    "authors": "Gopal KM, Garg S, Ghosh S",
-    "affiliations": "Senior Health Sector Expert and Former Senior Consultant (Health), NITI Aayog, New Delhi, India. | Emeritus Professor, National Academy of Medical Sciences, Ministry of Health and Family Welfare, Government of India, India. | Former Director Professor and Head, Department of Community Medicine, Maulana Azad Medical College and Associated Hospitals, New Delhi, India. | National President, Indian Public Health Association, Kolkata, West Bengal, India.",
-    "extra": {
-      "pmid": "42993591"
-    },
-    "id": "doi:10.4103/ijph.ijph_653_26",
-    "first_seen": "2026-11-07",
-    "date": "2026-09-10",
-    "policy_area": [
-      "general_measles"
-    ],
-    "policy_area_labels": [
-      "General measles"
-    ],
-    "pregnancy_related": false,
-    "species": "human",
-    "canadian": false,
-    "channel": "journals",
-    "source_type_label": "Journal article",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
     "title": "Artificial Intelligence-Based Prediction of Molecular Alterations in Colorectal Cancer Using Routine H&amp;E Whole-Slide Images",
     "summary": "From a molecular perspective, colorectal cancer is a heterogeneous disease in which microsatellite instability (MSI) phenotypes, mismatch repair (MMR) status, chromosomal instability, or mutations in <i>BRAF</i>, <i>KRAS</i>, <i>NRAS</i>, and <i>TP53</i> can influence prognosis, hereditary cancer risk assessment, and therapeutic approaches. Conventional biomarker testing via immunohistochemistry, polymerase chain reaction, and next-generation sequencing remains the diagnostic standard, but it can be limited by cost, turnaround time, tissue consumption, and uneven access. This narrative review synthesizes 30 peer-reviewed studies, identified across major scientific databases, that evaluate artificial intelligence (AI) platforms designed to detect molecular alterations from routine hematoxylin and eosin-stained colorectal cancer tissue slides. The strongest and most reproducible evidence exists for MSI phenotypes and MMR status, for which weakly supervised, attention-based, transformer-based, foundation-model, and clinically oriented multiple-instance learning systems achieve high discriminatory performance and particularly high negative predictive values at screening thresholds. <i>BRAF</i> mutation status is moderately predictable, although often through morphology associated with microsatellite instability or the CpG island methylator phenotype (CIMP). In contrast, despite promising single-center results, the predictability of <i>KRAS</i>, <i>NRAS</i>, <i>PIK3CA</i>, and other point mutations remains less consistently generalizable. Interpretability analyses indicate that these algorithms rely on features such as tumor-infiltrating lymphocytes, plasma cells, mucinous and medullary differentiation, necrosis, stromal architecture, tumor heterogeneity, nuclear morphometry, and tumor purity. Current evidence supports the use of AI as a triage and enrichment tool rather than a replacement for validated molecular diagnostics. Ultimately, prospective validation, pre-analytical standardization, calibrated thresholds, regulatory oversight, and pathologist-centered workflow integration are essential for successful clinical translation.",
     "url": "https://doi.org/10.3390/ijms27188025",
@@ -44911,7 +45217,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles in pregnancy outcome"
+      "search_term": "IVIg measles pregnancy"
     },
     "id": "url:d6b3f2c0867f1ec7",
     "first_seen": "2026-11-05",
@@ -46590,17 +46896,20 @@
   },
   {
     "title": "A mark and recapture perspective on vaccination touchpoints",
-    "summary": "This paper considers large-scale vaccination campaigns, a major platform for vaccine access in a lot of the world, as a recapture estimate of the target population marked by routine immunization. Framing the campaign as a measurement, we learn about its properties, including the campaign's coverage of the target population and some implied sampling properties of post-campaign coverage surveys (PCCSs), the current gold-standard in implementation quality measurement. We develop this idea in the context of the 2023 measles campaign in Kano State, Nigeria, where we have detailed implementation data collected by vaccination teams involved in that effort. Looking specifically at the teams' tally sheets, the daily records of who they vaccinated, we find significant discrepancies between the recapture estimates and those from the corresponding PCCS. Exploring a variety of bias models applied to both the tally sheets and the PCCS helps clarify how anecdotal issues from the field relate to this discrepancy. Overall, we find that the tally sheets, despite being an unorthodox population sample, provide a tractable perspective on implementation and measurement, one that's in principle available nearly instantly and at high resolution for any vaccination touchpoint.",
+    "summary": "This paper considers large-scale vaccination campaigns, a major platform for vaccine access in a lot of the world, as a recapture estimate of the target population marked by routine immunization. Framing the campaign as a measurement, we learn about its properties, including the campaign’s coverage of the target population and some implied sampling properties of post-campaign coverage surveys (PCCSs), the current gold-standard in implementation quality measurement. We develop this idea in the context of the 2023 measles campaign in Kano State, Nigeria, where we have detailed implementation data collected by vaccination teams involved in that effort. Looking specifically at the teams’ tally sheets, the daily records of who they vaccinated, we find significant discrepancies between the recapture estimates and those from the corresponding PCCS. Exploring a variety of bias models applied to both the tally sheets and the PCCS helps clarify how anecdotal issues from the field relate to this discrepancy. Overall, we find that the tally sheets, despite being an unorthodox population sample, provide a tractable perspective on implementation and measurement, one that’s in principle available nearly instantly and at high resolution for any vaccination touchpoint.",
     "url": "https://doi.org/10.12688/gatesopenres.16396.1",
     "doi": "10.12688/gatesopenres.16396.1",
-    "source": "PubMed",
-    "source_type": "journal_article",
+    "source": "Europe PMC",
+    "source_type": "preprint",
     "published_date": "2026-09-01",
-    "journal": "Gates open research",
-    "authors": "Thakkar N",
-    "affiliations": "Bill & Melinda Gates Foundation, Seattle, Washington, 98109, USA.",
+    "journal": "Preprint",
+    "authors": "Thakkar N.",
+    "affiliations": "",
     "extra": {
-      "pmid": "42732098"
+      "pmid": "",
+      "cited_by": 0,
+      "open_access": false,
+      "preprint_server": "Preprint"
     },
     "id": "doi:10.12688/gatesopenres.16396.1",
     "first_seen": "2026-11-05",
@@ -46614,24 +46923,27 @@
     "pregnancy_related": false,
     "species": "na",
     "canadian": false,
-    "channel": "journals",
-    "source_type_label": "Journal article",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
     "reviewed": false,
     "pharma": false
   },
   {
     "title": "Leave no one behind: Global Analysis on monitoring childhood vaccination timeliness and catch-up using data from the WHO/UNICEF joint reporting form on Immunization",
-    "summary": "In the years following the Covid-19 pandemic, immunization programmes have increasingly focused on the capacity to conduct and monitor catch-up vaccination-for doses administered later than the recommended schedule. However, it is unclear whether information systems are able to monitor delayed vaccination. We analyzed WHO/UNICEF Joint Reporting Form data from 194 countries (2016-2022) to understand if systems for tracking delayed childhood vaccination are available and quantify catch-up doses of the first dose of a measles-containing vaccine (MCV1). For Latin American and Caribbean countries, we also explored data for the third dose of diphtheria-tetanus-pertussis vaccine (DTP3). We assessed the completeness and consistency of reporting, the proportion of delayed doses, and vaccination coverage considering both timely and delayed administration. Analyses were disaggregated by WHO Region, World Bank income classification, and Gavi support eligibility. Results show substantial variability across regions and income groups in countries' ability to capture delayed doses. Between 2016 and 2022, the proportion of countries reporting a system to record delayed doses ranged from 55.5% to 64.4% annually, with the Region of the Americas (AMR) consistently reporting a higher proportion (77.1%-82.9%). Among countries with available data, the median proportion of delayed MCV1 doses was 4.4%, suggesting that including catch-up doses in cohort monitoring would increase reported coverage by approximately 4 percentage points. This increase was smaller in Gavi-eligible countries compared with non-eligible countries. The study summarizes global differences in information systems to monitor catch-up vaccination, presents examples of cohort coverage monitoring and illustrates the need to further improve immunization information systems and explore the potential for improving vaccination coverage and population immunity through catch-up activities.",
+    "summary": "In the years following the Covid-19 pandemic, immunization programmes have increasingly focused on the capacity to conduct and monitor catch-up vaccination—for doses administered later than the recommended schedule. However, it is unclear whether information systems are able to monitor delayed vaccination. We analyzed WHO/UNICEF Joint Reporting Form data from 194 countries (2016–2022) to understand if systems for tracking delayed childhood vaccination are available and quantify catch-up doses of the first dose of a measles-containing vaccine (MCV1). For Latin American and Caribbean countries, we also explored data for the third dose of diphtheria-tetanus-pertussis vaccine (DTP3). We assessed the completeness and consistency of reporting, the proportion of delayed doses, and vaccination coverage considering both timely and delayed administration. Analyses were disaggregated by WHO Region, World Bank income classification, and Gavi support eligibility. Results show substantial variability across regions and income groups in countries’ ability to capture delayed doses. Between 2016 and 2022, the proportion of countries reporting a system to record delayed doses ranged from 55.5% to 64.4% annually, with the Region of the Americas (AMR) consistently reporting a higher proportion (77.1%–82.9%). Among countries with available data, the median proportion of delayed MCV1 doses was 4.4%, suggesting that including catch-up doses in cohort monitoring would increase reported coverage by approximately 4 percentage points. This increase was smaller in Gavi-eligible countries compared with non-eligible countries. The study summarizes global differences in information systems to monitor catch-up vaccination, presents examples of cohort coverage monitoring and illustrates the need to further improve immunization information systems and explore the potential for improving vaccination coverage and population immunity through catch-up activities.",
     "url": "https://doi.org/10.12688/gatesopenres.16398.1",
     "doi": "10.12688/gatesopenres.16398.1",
-    "source": "PubMed",
-    "source_type": "journal_article",
+    "source": "Europe PMC",
+    "source_type": "preprint",
     "published_date": "2026-09-01",
-    "journal": "Gates open research",
-    "authors": "Danovaro-Holliday MC, Castro-Aguirre I, Koh M, Kim IC, Nedelec Y, Contreras M et al.",
-    "affiliations": "World Health Organization, Geneva, GE, 1211, Switzerland. | Pan American Health Organization, Washington, DC, 20037, USA.",
+    "journal": "Preprint",
+    "authors": "Danovaro-Holliday MC, Castro-Aguirre I, Koh M, Kim IC, Nedelec Y, Contreras M, Bar-Zeev N, Velandia-Gonzalez M, Gacic-Dobo M.",
+    "affiliations": "",
     "extra": {
-      "pmid": "42732096"
+      "pmid": "",
+      "cited_by": 0,
+      "open_access": false,
+      "preprint_server": "Preprint"
     },
     "id": "doi:10.12688/gatesopenres.16398.1",
     "first_seen": "2026-11-05",
@@ -46645,8 +46957,8 @@
     "pregnancy_related": false,
     "species": "human",
     "canadian": false,
-    "channel": "journals",
-    "source_type_label": "Journal article",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
     "reviewed": false,
     "pharma": false
   },
@@ -48291,17 +48603,20 @@
   },
   {
     "title": "VACCINATION STATUS OF PATIENTS WITH CHRONIC LIVER DISEASE FOLLOWED UP AT A REFERENCE CENTER IN BRAZIL",
-    "summary": "Patients with chronic liver disease (CLD) often experience varying degrees of immune dysfunction, making them vulnerable to multiple preventable infectious diseases through appropriate vaccination. To evaluate vaccination status and vaccine coverage among patients with chronic liver disease (CLD) receiving care at a tertiary referral center. This cross-sectional observational study was conducted at the Hepatology Outpatient Clinic of Hospital São Paulo, Escola Paulista de Medicina, Federal University of São Paulo (UNIFESP), São Paulo, Brazil. A convenience sample of adult patients with different etiologies of CLD was prospectively included. Participants underwent a standardized interview, review of vaccination records, and serological testing for hepatitis A and hepatitis B. Among 104 patients (61.5% women, median age 51 years), chronic hepatitis C (63.5%) and hepatitis B (10.6%) were the most common causes of CLD. Advanced liver fibrosis was identified in 46.1% of the patients. Vaccination records were available for 82.7% of participants, but only 45.1% showed serological evidence of hepatitis B immunization (anti-HBs positive). Positive anti-HAV IgG serology was detected in 75% of patients, whereas only 14.4% had documented hepatitis A vaccination. Vaccination coverage for other vaccines was as follows: meningococcal conjugate vaccine (8.7%), pneumococcal vaccine PPSV23 (25%), influenza vaccine (53.8%), tetanus-diphtheria vaccine (60.6%), measles-mumps-rubella vaccine (23%), yellow fever vaccine (28.8%), and COVID-19 vaccination coverage was 92.3%. Vaccination coverage among patients with chronic liver disease remained lower than expected for several recommended vaccines, even in a specialized referral center. These findings highlight the importance of systematic assessment of immunization status and reinforcement of vaccination strategies in patients with chronic liver disease.",
-    "url": "https://doi.org/10.1590/S0004-2803.24612026-023",
-    "doi": "10.1590/S0004-2803.24612026-023",
-    "source": "PubMed",
+    "summary": "<h4>Background</h4>Patients with chronic liver disease (CLD) often experience varying degrees of immune dysfunction, making them vulnerable to multiple preventable infectious diseases through appropriate vaccination.<h4>Objective</h4>To evaluate vaccination status and vaccine coverage among patients with chronic liver disease (CLD) receiving care at a tertiary referral center.<h4>Methods</h4>This cross-sectional observational study was conducted at the Hepatology Outpatient Clinic of Hospital São Paulo, Escola Paulista de Medicina, Federal University of São Paulo (UNIFESP), São Paulo, Brazil. A convenience sample of adult patients with different etiologies of CLD was prospectively included. Participants underwent a standardized interview, review of vaccination records, and serological testing for hepatitis A and hepatitis B.<h4>Results</h4>Among 104 patients (61.5% women, median age 51 years), chronic hepatitis C (63.5%) and hepatitis B (10.6%) were the most common causes of CLD. Advanced liver fibrosis was identified in 46.1% of the patients. Vaccination records were available for 82.7% of participants, but only 45.1% showed serological evidence of hepatitis B immunization (anti-HBs positive). Positive anti-HAV IgG serology was detected in 75% of patients, whereas only 14.4% had documented hepatitis A vaccination. Vaccination coverage for other vaccines was as follows: meningococcal conjugate vaccine (8.7%), pneumococcal vaccine PPSV23 (25%), influenza vaccine (53.8%), tetanus-diphtheria vaccine (60.6%), measles-mumps-rubella vaccine (23%), yellow fever vaccine (28.8%), and COVID-19 vaccination coverage was 92.3%.<h4>Conclusion</h4>Vaccination coverage among patients with chronic liver disease remained lower than expected for several recommended vaccines, even in a specialized referral center. These findings highlight the importance of systematic assessment of immunization status and reinforcement of vaccination strategies in patients with chronic liver disease.",
+    "url": "https://doi.org/10.1590/s0004-2803.24612026-023",
+    "doi": "10.1590/s0004-2803.24612026-023",
+    "source": "Europe PMC",
     "source_type": "journal_article",
     "published_date": "2026-08-24",
     "journal": "Arquivos de gastroenterologia",
-    "authors": "Neiva MEC, Ferraz MLG, Gama RA, Silva AEB",
-    "affiliations": "Universidade Federal de São Paulo (UNIFESP), Disciplina de Gastroenterologia, Mestrado em Gastroenterologia, São Paulo, Brasil. | Universidade Federal de São Paulo (UNIFESP), Disciplina de Gastroenterologia, São Paulo, Brasil.",
+    "authors": "Neiva MEC, Ferraz MLG, Gama RA, Silva AEB.",
+    "affiliations": "Universidade Federal de São Paulo (UNIFESP), Disciplina de Gastroenterologia, Mestrado em Gastroenterologia, São Paulo, Brasil. | Universidade Federal de São Paulo (UNIFESP), Disciplina de Gastroenterologia, São Paulo, Brasil. | Universidade Federal de São Paulo (UNIFESP), Disciplina de Gastroenterologia, São Paulo, Brasil. | Universidade Federal de São Paulo (UNIFESP), Disciplina de Gastroenterologia, São Paulo, Brasil.",
     "extra": {
-      "pmid": "42690322"
+      "pmid": "42690322",
+      "cited_by": 0,
+      "open_access": true,
+      "preprint_server": ""
     },
     "id": "doi:10.1590/s0004-2803.24612026-023",
     "first_seen": "2026-11-05",
@@ -49181,111 +49496,21 @@
     "pharma": false
   },
   {
-    "title": "Each measles case in 2025 US outbreak cost almost $60,000, study estimates, or $134 million total",
-    "summary": "Each measles case in 2025 US outbreak cost almost $60,000, study estimates, or $134 million total CIDRAP",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTXFCQUJ3aVdNT2duSkJxeUlDVG9JVVJFNW0wd2FaRnZDa1NER0MwQ0J3UDFiMXZHR0VsTmstc0pGdDdJeUVvdWFCblZCU2dsZm5PQmNNc0xzbGtNSUJnT29QTWpuTkFPejN0RHJ4Y1lwc3lwcVljLTA5aF92T0tSUUJxRTFrY213Y2NQeU1fNmluLUNsdXZzS0tuSWR6ZjAzX1VMcjlkNVA3b01HXzN4R3dKSGdna01xRU9QVTJITjNmZw?oc=5",
-    "doi": "",
-    "source": "CIDRAP",
-    "source_type": "news",
-    "published_date": "2026-08-20",
-    "journal": "",
-    "authors": "",
-    "affiliations": "",
-    "extra": {
-      "search_term": "measles outbreak 2026"
-    },
-    "id": "url:2ccb32a4539a9649",
-    "first_seen": "2026-11-05",
-    "date": "2026-08-20",
-    "policy_area": [
-      "general_measles"
-    ],
-    "policy_area_labels": [
-      "General measles"
-    ],
-    "pregnancy_related": false,
-    "species": "human",
-    "canadian": false,
-    "channel": "news",
-    "source_type_label": "News article",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
-    "title": "County surveillance failed to detect that measles transmission reached epidemic threshold in schools",
-    "summary": "County surveillance failed to detect that measles transmission reached epidemic threshold in schools Nature",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UNDhXVWNnU0tTdm1Fc09oalo4THJFYWdMd3QzOUtIY09ldU0xNHZuZkxKa2NpYjlaMGpBY0ZETGRZbUVvOEdZbzE0RlJyczU3eVBndTlwMmJMLWZfNmp3?oc=5",
-    "doi": "",
-    "source": "Nature",
-    "source_type": "news",
-    "published_date": "2026-08-20",
-    "journal": "",
-    "authors": "",
-    "affiliations": "",
-    "extra": {
-      "search_term": "measles elimination failure"
-    },
-    "id": "url:c2e2070214ca57d0",
-    "first_seen": "2026-11-08",
-    "date": "2026-08-20",
-    "policy_area": [
-      "general_measles"
-    ],
-    "policy_area_labels": [
-      "General measles"
-    ],
-    "pregnancy_related": false,
-    "species": "human",
-    "canadian": false,
-    "channel": "news",
-    "source_type_label": "News article",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
-    "title": "The Guardian view on Trump’s MMR executive order: endangering the children he claims to care about | Editorial",
-    "summary": "The Guardian view on Trump’s MMR executive order: endangering the children he claims to care about | Editorial The Guardian",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOek1wLUJtMjg5VDRYQmE0T25BeWFKMnQ1TmtPUjB5Y0t3RFhjLU9jTjIyVHNHemF3NHpXZl9PNXg5VWExa1AtWVpBQi0wVWgwaTZ1bWZvOWhlZzNiR2x2MC1SNmFNTC11Wk1yN25mZ2NaR1hYUHR1cnNtWUxvRm56U0x4dWdoLVNLbVRJQ0w3OUhYc1V1NHA5YTZNTy1weGQ1aVRUcFkxZWtOUURTa0oyOS01bHVqaF9RVE1BdGxKNWNZbW9xMk55TGF3R1NMMzlQNXVVT3NyYlZFU1Z4M0xiNHBUQkM?oc=5",
-    "doi": "",
-    "source": "The Guardian",
-    "source_type": "news",
-    "published_date": "2026-08-20",
-    "journal": "",
-    "authors": "",
-    "affiliations": "",
-    "extra": {
-      "search_term": "MMR 18 months schedule recommendation"
-    },
-    "id": "url:427d4775e9aa3161",
-    "first_seen": "2026-12-10",
-    "date": "2026-08-20",
-    "policy_area": [
-      "general_measles"
-    ],
-    "policy_area_labels": [
-      "General measles"
-    ],
-    "pregnancy_related": false,
-    "species": "human",
-    "canadian": false,
-    "channel": "news",
-    "source_type_label": "News article",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
-    "title": "Measles virus reprograms CD4+ T-cell sphingolipid and fatty acid metabolism to facilitate infection",
-    "summary": "CD150-positive (CD150+) lymphocytes are the primary targets of measles virus (MV) infection during the acute phase. The depletion of infected CD150+ memory cells leads to a profound suppression of immune memory, resulting in increased susceptibility to secondary infections and severe complications in infected individuals. While lipids are known to be critical for viral life cycles, the specific lipid metabolic conditions facilitating MV replication in immune cells remain poorly understood. In this study, a comprehensive lipidomic analysis of MV-infected primary CD4+ T cells revealed significant alterations in three major lipid classes: sphingolipids, triacylglycerols, and glycerophospholipids. Specifically, MV infection increased the abundance of ceramides, dihydroceramides and triacylglycerols, while significantly reducing the levels of glucosylceramides and glycerophospholipids. Pharmacological intervention in the pathways of de novo sphingolipid synthesis, triacylglycerol synthesis and lipolysis significantly impaired measles virus replication in activated CD4+ CD150+ T cells. Mechanistically, we demonstrate that MV glycoprotein-mediated membrane fusion, essential for viral entry and cell-to-cell spread, requires glucosylceramide synthase (GCS) activity and is further promoted by plasma membrane triacylglycerol content. Collectively, these findings highlight the essential role of MV-modulated triacylglycerol and sphingolipid metabolism in viral entry, dissemination, and intracellular replication within CD4+ T cells.",
+    "title": "Measles virus reprograms CD4&lt;sup&gt;+&lt;/sup&gt; T-cell sphingolipid and fatty acid metabolism to facilitate infection",
+    "summary": "<h4>Introduction</h4>CD150-positive (CD150<sup>+</sup>) lymphocytes are the primary targets of measles virus (MV) infection during the acute phase. The depletion of infected CD150<sup>+</sup> memory cells leads to a profound suppression of immune memory, resulting in increased susceptibility to secondary infections and severe complications in infected individuals. While lipids are known to be critical for viral life cycles, the specific lipid metabolic conditions facilitating MV replication in immune cells remain poorly understood.<h4>Methods and results</h4>In this study, a comprehensive lipidomic analysis of MV-infected primary CD4<sup>+</sup> T cells revealed significant alterations in three major lipid classes: sphingolipids, triacylglycerols, and glycerophospholipids. Specifically, MV infection increased the abundance of ceramides, dihydroceramides and triacylglycerols, while significantly reducing the levels of glucosylceramides and glycerophospholipids. Pharmacological intervention in the pathways of <i>de novo</i> sphingolipid synthesis, triacylglycerol synthesis and lipolysis significantly impaired measles virus replication in activated CD4<sup>+</sup> CD150<sup>+</sup> T cells.<h4>Discussion</h4>Mechanistically, we demonstrate that MV glycoprotein-mediated membrane fusion, essential for viral entry and cell-to-cell spread, requires glucosylceramide synthase (GCS) activity and is further promoted by plasma membrane triacylglycerol content. Collectively, these findings highlight the essential role of MV-modulated triacylglycerol and sphingolipid metabolism in viral entry, dissemination, and intracellular replication within CD4<sup>+</sup> T cells.",
     "url": "https://doi.org/10.3389/fcell.2026.1938931",
     "doi": "10.3389/fcell.2026.1938931",
-    "source": "PubMed",
+    "source": "Europe PMC",
     "source_type": "journal_article",
     "published_date": "2026-08-19",
     "journal": "Frontiers in cell and developmental biology",
-    "authors": "Grijalva Yépez MF, Cordes YL, Fekete A, Schumacher F, Kleuser B, Avota E",
-    "affiliations": "Institute for Virology and Immunobiology, University of Wuerzburg, Wuerzburg, Germany. | Pharmaceutical Biology, Julius-von-Sachs-Institute, Biocenter, University of Wuerzburg, Wuerzburg, Germany. | Institute of Pharmacy, Department of Pharmacology, Freie Universität Berlin, Berlin, Germany.",
+    "authors": "Grijalva Yépez MF, Cordes YL, Fekete A, Schumacher F, Kleuser B, Avota E.",
+    "affiliations": "Institute for Virology and Immunobiology, University of Wuerzburg, Wuerzburg, Germany. | Institute for Virology and Immunobiology, University of Wuerzburg, Wuerzburg, Germany. | Pharmaceutical Biology, Julius-von-Sachs-Institute, Biocenter, University of Wuerzburg, Wuerzburg, Germany. | Institute of Pharmacy, Department of Pharmacology, Freie Universität Berlin, Berlin, Germany. | Institute of Pharmacy, Department of Pharmacology, Freie Universität Berlin, Berlin, Germany. | Institute for Virology and Immunobiology, University of Wuerzburg, Wuerzburg, Germany.",
     "extra": {
-      "pmid": "42688487"
+      "pmid": "42688487",
+      "cited_by": 0,
+      "open_access": true,
+      "preprint_server": ""
     },
     "id": "doi:10.3389/fcell.2026.1938931",
     "first_seen": "2026-11-05",
@@ -49510,17 +49735,20 @@
   },
   {
     "title": "Waning of vaccine-induced measles antibodies and population immunity gaps in the post-elimination era: a multicenter seroepidemiological study in China",
-    "summary": "Despite sustained high measles-containing vaccine (MCV) coverage, maintaining population immunity after measles elimination remains challenging. This study aimed to characterize measles antibody persistence, identify immunity gaps, and evaluate factors associated with seronegativity in China. A multicenter cross-sectional serological survey was conducted among 2,083 participants from Jiangsu Province and Xinjiang Uygur Autonomous Region during 2024-2025. Measles-specific IgG antibodies were measured using ELISA, with seropositivity defined as IgG ≥200 mIU/mL. Restricted cubic spline models were used to assess antibody kinetics after excluding individuals without documented vaccination, those sampled within one month after vaccination, and potential primary vaccine failures. Multivariable logistic regression and propensity score matching were performed to evaluate factors associated with seronegativity. Overall measles IgG seropositivity was 84.59% (95% CI: 82.98-86.08%), with a GMT of 482.48 mIU/mL. Seropositivity varied significantly by region, ethnicity, age, and vaccination history. Antibody levels showed a non-linear decline with increasing time since vaccination, and each additional year since the last vaccination increased seronegativity risk (AOR = 1.11, 95% CI: 1.07-1.15). Children aged 8-17 months had the lowest seropositivity (28.13%), indicating a potential susceptibility window. Although migrants had higher seropositivity than permanent residents (93.04% vs. 83.90%), migration status was not independently associated with seronegativity after adjustment. High MCV coverage does not necessarily ensure sustained population immunity in the post-elimination era. Waning humoral immunity, delayed vaccination, and heterogeneous vaccination histories contribute to residual susceptibility, highlighting the need for immunity-based surveillance and targeted interventions.",
+    "summary": "<h4>Background</h4>Despite sustained high measles-containing vaccine (MCV) coverage, maintaining population immunity after measles elimination remains challenging. This study aimed to characterize measles antibody persistence, identify immunity gaps, and evaluate factors associated with seronegativity in China.<h4>Methods</h4>A multicenter cross-sectional serological survey was conducted among 2,083 participants from Jiangsu Province and Xinjiang Uygur Autonomous Region during 2024-2025. Measles-specific IgG antibodies were measured using ELISA, with seropositivity defined as IgG ≥200 mIU/mL. Restricted cubic spline models were used to assess antibody kinetics after excluding individuals without documented vaccination, those sampled within one month after vaccination, and potential primary vaccine failures. Multivariable logistic regression and propensity score matching were performed to evaluate factors associated with seronegativity.<h4>Results</h4>Overall measles IgG seropositivity was 84.59% (95% CI: 82.98-86.08%), with a GMT of 482.48 mIU/mL. Seropositivity varied significantly by region, ethnicity, age, and vaccination history. Antibody levels showed a non-linear decline with increasing time since vaccination, and each additional year since the last vaccination increased seronegativity risk (AOR = 1.11, 95% CI: 1.07-1.15). Children aged 8-17 months had the lowest seropositivity (28.13%), indicating a potential susceptibility window. Although migrants had higher seropositivity than permanent residents (93.04% vs. 83.90%), migration status was not independently associated with seronegativity after adjustment.<h4>Conclusions</h4>High MCV coverage does not necessarily ensure sustained population immunity in the post-elimination era. Waning humoral immunity, delayed vaccination, and heterogeneous vaccination histories contribute to residual susceptibility, highlighting the need for immunity-based surveillance and targeted interventions.",
     "url": "https://doi.org/10.3389/fimmu.2026.1919103",
     "doi": "10.3389/fimmu.2026.1919103",
-    "source": "PubMed",
+    "source": "Europe PMC",
     "source_type": "journal_article",
     "published_date": "2026-08-18",
     "journal": "Frontiers in immunology",
-    "authors": "Wang W, Chen Z, Zhang H, Xie J, Zhu Y, Nurpulat G et al.",
-    "affiliations": "Department of Rheumatology and Immunology, Jiangsu Province (Suqian) Hospital, Suqian, Jiangsu, China. | Ili Prefectural Center for Disease Control and Prevention, Xinjiang, China. | Department of Microbiology and Immunology, School of Biomedical Sciences, McGill University, Montreal, QC, Canada. | Xuzhou Center for Disease Control and Prevention, Xuzhou, Jiangsu, China. | Department of Expanded Program on Immunization, Jiangsu Provincial Center for Disease Control and Prevention, Nanjing, Jiangsu, China.",
+    "authors": "Wang W, Chen Z, Zhang H, Xie J, Zhu Y, Nurpulat G, Sun X.",
+    "affiliations": "Department of Rheumatology and Immunology, Jiangsu Province (Suqian) Hospital, Suqian, Jiangsu, China. | Ili Prefectural Center for Disease Control and Prevention, Xinjiang, China. | Department of Microbiology and Immunology, School of Biomedical Sciences, McGill University, Montreal, QC, Canada. | Xuzhou Center for Disease Control and Prevention, Xuzhou, Jiangsu, China. | Department of Expanded Program on Immunization, Jiangsu Provincial Center for Disease Control and Prevention, Nanjing, Jiangsu, China. | Ili Prefectural Center for Disease Control and Prevention, Xinjiang, China. | Department of Expanded Program on Immunization, Jiangsu Provincial Center for Disease Control and Prevention, Nanjing, Jiangsu, China.",
     "extra": {
-      "pmid": "42682682"
+      "pmid": "42682682",
+      "cited_by": 0,
+      "open_access": true,
+      "preprint_server": ""
     },
     "id": "doi:10.3389/fimmu.2026.1919103",
     "first_seen": "2026-11-05",
@@ -52515,7 +52743,7 @@
     "affiliations": "School of Computing, Engineering and Mathematical Sciences, La Trobe University, Melbourne, Australia. Electronic address: f.magisson@latrobe.edu.au. | School of Computing, Engineering and Mathematical Sciences, La Trobe University, Melbourne, Australia; Australian Centre for Artificial Intelligence in Medical Innovation (ACAMI), La Trobe University, Melbourne, Australia. | School of Computing, Engineering and Mathematical Sciences, La Trobe University, Melbourne, Australia; Australian Centre for Artificial Intelligence in Medical Innovation (ACAMI), La Trobe University, Melbourne, Australia. | School of Computing, Engineering and Mathematical Sciences, La Trobe University, Melbourne, Australia; Australian Centre for Artificial Intelligence in Medical Innovation (ACAMI), La Trobe University, Melbourne, Australia. | School of Computing, Engineering and Mathematical Sciences, La Trobe University, Melbourne, Australia; Australian Centre for Artificial Intelligence in Medical Innovation (ACAMI), La Trobe University, Melbourne, Australia. | Olivia Newton-John Cancer Research Institute, Melbourne, Australia; La Trobe University School of Cancer Medicine, Melbourne, Australia. | Olivia Newton-John Cancer Research Institute, Melbourne, Australia; La Trobe University School of Cancer Medicine, Melbourne, Australia. | Monash University, Melbourne, Australia.",
     "extra": {
       "pmid": "42521098",
-      "cited_by": 0,
+      "cited_by": 1,
       "open_access": false,
       "preprint_server": ""
     },
@@ -52742,17 +52970,20 @@
   },
   {
     "title": "Measles and Rubella Elimination Trends in the WHO Eastern Mediterranean Region, 2023-2024: Progress and Recent Epidemiological Shifts",
-    "summary": "Background: Measles and rubella remain key indicators of immunization system performance and are central to the Immunization Agenda 2030 (IA2030). Disruptions caused by the COVID-19 pandemic have widened immunity gaps and accelerated resurgence of vaccine-preventable diseases across multiple regions. This study assesses progress toward measles and rubella elimination in the WHO Eastern Mediterranean Region (EMR) during 2023-2024. Methods: We conducted a retrospective descriptive analysis of measles and rubella surveillance data, WHO/UNICEF Estimates of National Immunization Coverage (WUENIC), and Joint Reporting Form (eJRF) data for all 22 EMR countries and territories. Key indicators included disease incidence, MCV1 and MCV2 coverage, surveillance performance metrics, and verified elimination status. Results: Regional measles incidence increased from 110.8 to 116.3 per million population, while rubella incidence more than doubled from 1.9 to 4.3 per million. Large outbreaks in Yemen, Iraq, and Afghanistan disproportionally drove regional trends. MCV1 coverage remained stable at approximately 80%, while MCV2 coverage increased marginally from 73% to 75%. Only nine of 22 countries achieved ≥95% coverage for both doses in 2024. Persistent zero-dose populations, high dropout rates, and ongoing immunity gaps sustained transmission across multiple settings. Conclusions: The EMR remains off track to achieve measles and rubella elimination by 2030. Accelerated, equity-focused efforts are urgently needed to strengthen routine immunization systems, reduce zero-dose population, enhance surveillance capacity, and improve outbreak response-particularly in fragile and conflicted-affected settings.",
+    "summary": "<b>Background</b>: Measles and rubella remain key indicators of immunization system performance and are central to the Immunization Agenda 2030 (IA2030). Disruptions caused by the COVID-19 pandemic have widened immunity gaps and accelerated resurgence of vaccine-preventable diseases across multiple regions. This study assesses progress toward measles and rubella elimination in the WHO Eastern Mediterranean Region (EMR) during 2023-2024. <b>Methods</b>: We conducted a retrospective descriptive analysis of measles and rubella surveillance data, WHO/UNICEF Estimates of National Immunization Coverage (WUENIC), and Joint Reporting Form (eJRF) data for all 22 EMR countries and territories. Key indicators included disease incidence, MCV1 and MCV2 coverage, surveillance performance metrics, and verified elimination status. <b>Results</b>: Regional measles incidence increased from 110.8 to 116.3 per million population, while rubella incidence more than doubled from 1.9 to 4.3 per million. Large outbreaks in Yemen, Iraq, and Afghanistan disproportionally drove regional trends. MCV1 coverage remained stable at approximately 80%, while MCV2 coverage increased marginally from 73% to 75%. Only nine of 22 countries achieved ≥95% coverage for both doses in 2024. Persistent zero-dose populations, high dropout rates, and ongoing immunity gaps sustained transmission across multiple settings. <b>Conclusions</b>: The EMR remains off track to achieve measles and rubella elimination by 2030. Accelerated, equity-focused efforts are urgently needed to strengthen routine immunization systems, reduce zero-dose population, enhance surveillance capacity, and improve outbreak response-particularly in fragile and conflicted-affected settings.",
     "url": "https://doi.org/10.3390/vaccines14080659",
     "doi": "10.3390/vaccines14080659",
-    "source": "PubMed",
+    "source": "Europe PMC",
     "source_type": "journal_article",
     "published_date": "2026-07-27",
     "journal": "Vaccines",
-    "authors": "Farid M, Sahak MN, Baffoe-Nyarko I, Ghoniem A, Sharifuzamman, Elmahdy E et al.",
-    "affiliations": "Department of Polio Eradication and Vaccine Pervertible-Diseases, World Health Organization Regional Office for the Eastern Mediterranean, Cairo 11371, Egypt.",
+    "authors": "Farid M, Sahak MN, Baffoe-Nyarko I, Ghoniem A, Sharifuzamman, Elmahdy E, Hasan Q, Mere MO, Anwari P.",
+    "affiliations": "Department of Polio Eradication and Vaccine Pervertible-Diseases, World Health Organization Regional Office for the Eastern Mediterranean, Cairo 11371, Egypt. | Department of Polio Eradication and Vaccine Pervertible-Diseases, World Health Organization Regional Office for the Eastern Mediterranean, Cairo 11371, Egypt. | Department of Polio Eradication and Vaccine Pervertible-Diseases, World Health Organization Regional Office for the Eastern Mediterranean, Cairo 11371, Egypt. | Department of Polio Eradication and Vaccine Pervertible-Diseases, World Health Organization Regional Office for the Eastern Mediterranean, Cairo 11371, Egypt. | Department of Polio Eradication and Vaccine Pervertible-Diseases, World Health Organization Regional Office for the Eastern Mediterranean, Cairo 11371, Egypt. | Department of Polio Eradication and Vaccine Pervertible-Diseases, World Health Organization Regional Office for the Eastern Mediterranean, Cairo 11371, Egypt. | Department of Polio Eradication and Vaccine Pervertible-Diseases, World Health Organization Regional Office for the Eastern Mediterranean, Cairo 11371, Egypt. | Department of Polio Eradication and Vaccine Pervertible-Diseases, World Health Organization Regional Office for the Eastern Mediterranean, Cairo 11371, Egypt.",
     "extra": {
-      "pmid": "42646678"
+      "pmid": "42646678",
+      "cited_by": 1,
+      "open_access": true,
+      "preprint_server": ""
     },
     "id": "doi:10.3390/vaccines14080659",
     "first_seen": "2026-11-05",
@@ -52773,17 +53004,20 @@
   },
   {
     "title": "Seroprevalence of measles-specific IgM and IgG antibodies among children (0-12 years) with measles-like symptoms: a hospital-based cross-sectional study in Northeast Nigeria",
-    "summary": "Nigeria has one of the highest measles burdens and the lowest vaccination coverage worldwide. The WHO AFRO region, including Nigeria, is currently working towards a revised target of eliminating measles by 2030. Nigeria's strategy includes improving MCV1 coverage at 9 months, supplemental immunization for children aged 9-59 months, and intensified case-based surveillance. Recently, MCV2 was introduced and is being piloted. Achieving at least 95% coverage with MCV2 at 15 months is essential for herd immunity. Despite these efforts, measles outbreaks persist, worsened by armed conflicts and the COVID-19 pandemic in Northeast Nigeria which disrupts health infrastructures and ultimately affects immunization activities. This study evaluates serological patterns and confirms measles infection among symptomatic children attending healthcare facilities in Northeast Nigeria. By integrating serology with socio-demographic and clinical risk factors, we seek to evaluate the serological profile and identify proportion of susceptible individuals among symptomatic children in some selected clinical settings in Northeast Nigeria. Children with clinically suspected measles cases were recruited from selected primary healthcare centres (PHC) in Yobe, Borno and Adamawa between November 2022-July 2023. The study analysed serum samples for measles-specific IgM antibodies (n = 558) and measles-specific IgG antibodies (n = 372). IgM antibodies were determined using the EUROIMMUN measles virus IgM ELISA kit, and IgG antibodies were determined using the Calbiotech measles IgG kit. Odds Ratio (OR) and 95% Confidence Intervals (CI) were calculated from 2 × 2 tables using a Univariate Logistic Regression model. The association between measles and socio-demographic and risk factors was analysed using chi-square. Statistical significance was set at P ≤ 0.05. In this study, seroprevalence was defined by the presence of IgM to indicate recent infection and IgG to indicate past exposure or immunity. The results showed a seroprevalence of 29.2% for measles IgM and 32.8% for measles IgG. Measles IgM and IgG antibodies were detected more among males compared to females, with a seroprevalence of 30.6% and 33.3% respectively. No significant association was observed between sex and Measles virus seropositivity for either IgM or IgG (P > 0.05). Although the odds ratio for males was 1.23, the 95% confidence interval (0.82-1.82) indicated that this difference was not statistically significant. The highest IgM and IgG antibodies were observed amongst children aged 1-3 years with a prevalence of 40.8% and 46.5% respectively. Vaccination was associated with a significant reduction in the odds of measles infection (OR 0.30; 95% CI, 0.20-0.44; P ≤ 0.005). This study is limited by potential selection and recall biases. By focusing exclusively on children presenting with measles-like symptoms, the findings are not representative of the general paediatric population. Furthermore, reliance on parental recall for vaccination history introduces a high likelihood of information bias. Our study identifies a high frequency of measles seropositivity among symptomatic children in selected healthcare facilities in Adamawa, Borno and Yobe states. While this study highlights a high prevalence of non-vaccination among symptomatic children, further research should focus on the need for localised investigation into immunization history in symptomatic cases. Not applicable.",
+    "summary": "<h4>Background</h4>Nigeria has one of the highest measles burdens and the lowest vaccination coverage worldwide. The WHO AFRO region, including Nigeria, is currently working towards a revised target of eliminating measles by 2030. Nigeria's strategy includes improving MCV1 coverage at 9 months, supplemental immunization for children aged 9-59 months, and intensified case-based surveillance. Recently, MCV2 was introduced and is being piloted. Achieving at least 95% coverage with MCV2 at 15 months is essential for herd immunity. Despite these efforts, measles outbreaks persist, worsened by armed conflicts and the COVID-19 pandemic in Northeast Nigeria which disrupts health infrastructures and ultimately affects immunization activities. This study evaluates serological patterns and confirms measles infection among symptomatic children attending healthcare facilities in Northeast Nigeria. By integrating serology with socio-demographic and clinical risk factors, we seek to evaluate the serological profile and identify proportion of susceptible individuals among symptomatic children in some selected clinical settings in Northeast Nigeria.<h4>Methods</h4>Children with clinically suspected measles cases were recruited from selected primary healthcare centres (PHC) in Yobe, Borno and Adamawa between November 2022-July 2023. The study analysed serum samples for measles-specific IgM antibodies (n = 558) and measles-specific IgG antibodies (n = 372). IgM antibodies were determined using the EUROIMMUN measles virus IgM ELISA kit, and IgG antibodies were determined using the Calbiotech measles IgG kit. Odds Ratio (OR) and 95% Confidence Intervals (CI) were calculated from 2 × 2 tables using a Univariate Logistic Regression model. The association between measles and socio-demographic and risk factors was analysed using chi-square. Statistical significance was set at P ≤ 0.05.<h4>Results</h4>In this study, seroprevalence was defined by the presence of IgM to indicate recent infection and IgG to indicate past exposure or immunity. The results showed a seroprevalence of 29.2% for measles IgM and 32.8% for measles IgG. Measles IgM and IgG antibodies were detected more among males compared to females, with a seroprevalence of 30.6% and 33.3% respectively. No significant association was observed between sex and Measles virus seropositivity for either IgM or IgG (P > 0.05). Although the odds ratio for males was 1.23, the 95% confidence interval (0.82-1.82) indicated that this difference was not statistically significant. The highest IgM and IgG antibodies were observed amongst children aged 1-3 years with a prevalence of 40.8% and 46.5% respectively. Vaccination was associated with a significant reduction in the odds of measles infection (OR 0.30; 95% CI, 0.20-0.44; P ≤ 0.005).<h4>Limitations</h4>This study is limited by potential selection and recall biases. By focusing exclusively on children presenting with measles-like symptoms, the findings are not representative of the general paediatric population. Furthermore, reliance on parental recall for vaccination history introduces a high likelihood of information bias.<h4>Conclusion</h4>Our study identifies a high frequency of measles seropositivity among symptomatic children in selected healthcare facilities in Adamawa, Borno and Yobe states. While this study highlights a high prevalence of non-vaccination among symptomatic children, further research should focus on the need for localised investigation into immunization history in symptomatic cases.<h4>Clinical trial number</h4>Not applicable.",
     "url": "https://doi.org/10.1186/s12879-026-14113-9",
     "doi": "10.1186/s12879-026-14113-9",
-    "source": "PubMed",
+    "source": "Europe PMC",
     "source_type": "journal_article",
     "published_date": "2026-07-27",
     "journal": "BMC infectious diseases",
-    "authors": "Abdullahi U, Aminu M, Suleiman AB, Kia GSN, Ndodo ND, Akanbi OA et al.",
-    "affiliations": "Department of Science Laboratory Technology, Modibbo Adama University, Yola, Nigeria. | Department of Microbiology, Ahmadu Bello University, Zaria, Nigeria. maryamaminu@yahoo.com. | Department of Microbiology, Ahmadu Bello University, Zaria, Nigeria. | Department of Veterinary Public Health, Ahmadu Bello University, Zaria, Nigeria. | Genomics and Research Unit, Nigerian Centre for Disease Control (NCDC), Abuja, Nigeria.",
+    "authors": "Abdullahi U, Aminu M, Suleiman AB, Kia GSN, Ndodo ND, Akanbi OA, Chukwu C, Imam KI, Ojedele R.",
+    "affiliations": "Department of Science Laboratory Technology, Modibbo Adama University, Yola, Nigeria. | Department of Microbiology, Ahmadu Bello University, Zaria, Nigeria. maryamaminu@yahoo.com. | Department of Microbiology, Ahmadu Bello University, Zaria, Nigeria. | Department of Veterinary Public Health, Ahmadu Bello University, Zaria, Nigeria. | Genomics and Research Unit, Nigerian Centre for Disease Control (NCDC), Abuja, Nigeria. | Genomics and Research Unit, Nigerian Centre for Disease Control (NCDC), Abuja, Nigeria. | Genomics and Research Unit, Nigerian Centre for Disease Control (NCDC), Abuja, Nigeria. | Genomics and Research Unit, Nigerian Centre for Disease Control (NCDC), Abuja, Nigeria.",
     "extra": {
-      "pmid": "42919192"
+      "pmid": "42919192",
+      "cited_by": 0,
+      "open_access": true,
+      "preprint_server": ""
     },
     "id": "doi:10.1186/s12879-026-14113-9",
     "first_seen": "2026-11-05",
@@ -53076,14 +53310,17 @@
     "summary": "Despite the availability of a safe and effective measles vaccine for several decades, measles remains a significant cause of morbidity and mortality worldwide, causing 95,000 deaths in 2024 alone. Currently, there is no licensed therapeutic agent against measles, and treatment is only supportive. This is a review of articles published from 2015 to 3 June 2025, on therapeutic agents used or under investigation against measles. Ribavirin has been used in severe measles cases; nevertheless, there are no randomized clinical trials so far. New delivery systems, such as polymer-based formulations and nanoparticles, have markedly increased ribavirin's efficacy, while cytotoxicity remained low. Viral membrane fusion (F) protein inhibitors and viral RNA polymerase inhibitors are promising next-generation therapeutics against measles and have been tested in animal models with good results. Lastly, interferons (IFNs) are key mediators of the innate immune response against measles, particularly for controlling brain infection. There are few reports indicating that repeated remdesivir courses, as well as intraventricular or intrathecal ribavirin or IFN, may temporarily stabilize the neurologic status of patients with subacute sclerosing panencephalitis. Intracranial administration of protein F inhibitors also demonstrated promising results in mice. Although several antiviral agents and natural products exhibit in vitro efficacy against measles virus, further research is required to determine their safety, pharmacological properties, and clinical efficacy before they can be considered therapeutic options. Overall, the development of antiviral agents against measles has been extremely slow. Therapeutic agents against measles are urgently needed.",
     "url": "https://doi.org/10.3390/v18080816",
     "doi": "10.3390/v18080816",
-    "source": "PubMed",
+    "source": "Europe PMC",
     "source_type": "journal_article",
     "published_date": "2026-07-25",
     "journal": "Viruses",
-    "authors": "Papanikolopoulou A, Tseliou I, Maltezou HC",
+    "authors": "Papanikolopoulou A, Tseliou I, Maltezou HC.",
     "affiliations": "Naval and Veterans Hospital of Athens, 70 Democritus Street, 11521 Athens, Greece. | Department of Internal Medicine, General Hospital for Chest Diseases \"Sotiria\", 152 Mesogeion Ave, 11527 Athens, Greece. | Directorate for Research, Studies, and Documentation, National Public Health Organization, 3-5 Agrafon Street, 15123 Athens, Greece.",
     "extra": {
-      "pmid": "42655637"
+      "pmid": "42655637",
+      "cited_by": 0,
+      "open_access": true,
+      "preprint_server": ""
     },
     "id": "doi:10.3390/v18080816",
     "first_seen": "2026-11-05",
@@ -53208,17 +53445,20 @@
   },
   {
     "title": "High-dimensional profiling following third MMR vaccination or mumps virus infection reveals individuals with suboptimal immunity",
-    "summary": "Interindividual variation in vaccine responsiveness can help to identify tailored vaccine strategies for groups with suboptimal responses and potentially higher risk. Here we assessed and compared such interindividual variation in humoral and cellular immune responses following a third Mumps-Measles-Rubella (MMR3) immunization and mumps virus infection in young adults with a multiparameter analysis. We demonstrate that MMR3 boosts (neutralizing) antibody, IgG+ B cell and CD4+ T cell responses against mumps virus whereas a mumps virus infection induces similar but stronger immune responses, including robust mumps-specific CD8+ T cell immunity. Interindividual variation in pre-existing and vaccine-induced immunity unravels subpopulations with low and high mumps-specific responses that are distinct in magnitude, kinetics, longevity and correlation profiles. High-dimensional immunophenotyping subsequently reveals that circulating Th1/Th17 central memory T cells (CD127+CD25-CD38-) correlate with MMR3-induced mumps-specific activated (CD137+CD154+OX40+) CD4+ T cell responses, particularly in high-responder groups, while a minor IgG+ memory B cell subset (CD38+CD21+CD95+CD24-CXCR5+CCR6+CXCR3+) modestly correlates with virus-neutralizing antibody titers. Notably, infected individuals are characterized by elevated frequencies of innate lymphocyte subsets. Overall, our results indicate that a third MMR immunization boosts humoral and cellular responses in young adults albeit with clear distinct immune response profiles. This may enable the identification and more effective targeting of groups with suboptimal immunity.",
+    "summary": "<h4>Background</h4>Interindividual variation in vaccine responsiveness can help to identify tailored vaccine strategies for groups with suboptimal responses and potentially higher risk.<h4>Methods</h4>Here we assessed and compared such interindividual variation in humoral and cellular immune responses following a third Mumps-Measles-Rubella (MMR3) immunization and mumps virus infection in young adults with a multiparameter analysis.<h4>Results</h4>We demonstrate that MMR3 boosts (neutralizing) antibody, IgG<sup>+</sup> B cell and CD4<sup>+</sup> T cell responses against mumps virus whereas a mumps virus infection induces similar but stronger immune responses, including robust mumps-specific CD8<sup>+</sup> T cell immunity. Interindividual variation in pre-existing and vaccine-induced immunity unravels subpopulations with low and high mumps-specific responses that are distinct in magnitude, kinetics, longevity and correlation profiles. High-dimensional immunophenotyping subsequently reveals that circulating Th1/Th17 central memory T cells (CD127<sup>+</sup>CD25<sup>-</sup>CD38<sup>-</sup>) correlate with MMR3-induced mumps-specific activated (CD137<sup>+</sup>CD154<sup>+</sup>OX40<sup>+</sup>) CD4<sup>+</sup> T cell responses, particularly in high-responder groups, while a minor IgG<sup>+</sup> memory B cell subset (CD38<sup>+</sup>CD21<sup>+</sup>CD95<sup>+</sup>CD24<sup>-</sup>CXCR5<sup>+</sup>CCR6<sup>+</sup>CXCR3<sup>+</sup>) modestly correlates with virus-neutralizing antibody titers. Notably, infected individuals are characterized by elevated frequencies of innate lymphocyte subsets.<h4>Conclusions</h4>Overall, our results indicate that a third MMR immunization boosts humoral and cellular responses in young adults albeit with clear distinct immune response profiles. This may enable the identification and more effective targeting of groups with suboptimal immunity.",
     "url": "https://doi.org/10.1038/s43856-026-01801-5",
     "doi": "10.1038/s43856-026-01801-5",
-    "source": "PubMed",
+    "source": "Europe PMC",
     "source_type": "journal_article",
     "published_date": "2026-07-24",
     "journal": "Communications medicine",
-    "authors": "Raeven RHM, Vos M, Emmelot ME, Molenaar P, Tcherniaeva I, Ten Hulscher HI et al.",
-    "affiliations": "Centre for Infectious Disease Control, National Institute for Public Health and the Environment (RIVM), Bilthoven, The Netherlands. rene.raeven@rivm.nl. | Centre for Infectious Disease Control, National Institute for Public Health and the Environment (RIVM), Bilthoven, The Netherlands. | Centre for Infectious Disease Control, National Institute for Public Health and the Environment (RIVM), Bilthoven, The Netherlands. patricia.kaaijk@rivm.nl.",
+    "authors": "Raeven RHM, Vos M, Emmelot ME, Molenaar P, Tcherniaeva I, Ten Hulscher HI, Hernandez SS, Kaaijk P.",
+    "affiliations": "Centre for Infectious Disease Control, National Institute for Public Health and the Environment (RIVM), Bilthoven, The Netherlands. rene.raeven@rivm.nl. | Centre for Infectious Disease Control, National Institute for Public Health and the Environment (RIVM), Bilthoven, The Netherlands. | Centre for Infectious Disease Control, National Institute for Public Health and the Environment (RIVM), Bilthoven, The Netherlands. | Centre for Infectious Disease Control, National Institute for Public Health and the Environment (RIVM), Bilthoven, The Netherlands. | Centre for Infectious Disease Control, National Institute for Public Health and the Environment (RIVM), Bilthoven, The Netherlands. | Centre for Infectious Disease Control, National Institute for Public Health and the Environment (RIVM), Bilthoven, The Netherlands. | Centre for Infectious Disease Control, National Institute for Public Health and the Environment (RIVM), Bilthoven, The Netherlands. | Centre for Infectious Disease Control, National Institute for Public Health and the Environment (RIVM), Bilthoven, The Netherlands. patricia.kaaijk@rivm.nl.",
     "extra": {
-      "pmid": "42800817"
+      "pmid": "42800817",
+      "cited_by": 0,
+      "open_access": true,
+      "preprint_server": ""
     },
     "id": "doi:10.1038/s43856-026-01801-5",
     "first_seen": "2026-11-05",
@@ -53378,17 +53618,20 @@
   },
   {
     "title": "Political polarization, educational attainment, and childhood vaccination coverage in the United States, 2014-2024: a cross-sectional study",
-    "summary": "Childhood vaccination coverage in the United States has declined in recent years, raising concern about the reemergence of vaccine-preventable diseases. We examined whether state-level political partisanship was associated with routine childhood vaccination coverage after adjustment for socioeconomic factors from 2014 to 2024. We conducted a cross-sectional ecological study using publicly available state-level panel data from 50 states and the District of Columbia from 2014 to 2024. The analytic panel included 561 state-year observations. The primary outcome was measles-mumps-rubella coverage; secondary outcomes were diphtheria-tetanus-acellular pertussis, poliovirus, and hepatitis B coverage. Multivariable ordinary least squares regression with year fixed effects, Welch t tests, analysis of variance, and interaction models were used. Data were analyzed in March 2026. Sensitivity analyses included two-way (state and year) fixed-effects specifications, persistence-classification subset models (states with consistent presidential vote outcomes across multiple elections), and county-level analyses. Blue states had higher mean measles-mumps-rubella (MMR) vaccination coverage than red states (89.69% vs. 87.34%), a difference of 2.35% points (P<.001). In adjusted analyses with racial composition included as a covariate, higher Republican presidential vote share was associated with lower MMR vaccination coverage (b=-10.90; 95% CI=-16.69, -5.10; P<.001; n = 406 state-year observations). Every 10-percentage-point increase in Republican vote share corresponded to approximately 1.09%-point lower MMR vaccination coverage. Political-educational strata differed in coverage (analysis of variance P<.001), and the political association did not strengthen over time (interaction P=.38). Persistence-based sensitivity analyses among states with consistent presidential vote outcomes across four elections (2012-2024) and three elections (2016-2024) yielded strengthened associations (b=-14.30, P<.001, n = 326; and b=-13.17, P<.001, n = 350, respectively). Within-state county-level analyses (county fixed effects and state-stratified specifications) were directionally consistent with the state-level finding (n = 411 county-year observations from a 2023 cross-section across four states). State-level political context was associated with vaccination coverage after socioeconomic adjustment. Immunization surveillance, communication, and outreach strategies may benefit from accounting for undercoverage risk.",
+    "summary": "<h4>Introduction</h4>Childhood vaccination coverage in the United States has declined in recent years, raising concern about the reemergence of vaccine-preventable diseases. We examined whether state-level political partisanship was associated with routine childhood vaccination coverage after adjustment for socioeconomic factors from 2014 to 2024.<h4>Methods</h4>We conducted a cross-sectional ecological study using publicly available state-level panel data from 50 states and the District of Columbia from 2014 to 2024. The analytic panel included 561 state-year observations. The primary outcome was measles-mumps-rubella coverage; secondary outcomes were diphtheria-tetanus-acellular pertussis, poliovirus, and hepatitis B coverage. Multivariable ordinary least squares regression with year fixed effects, Welch t tests, analysis of variance, and interaction models were used. Data were analyzed in March 2026. Sensitivity analyses included two-way (state and year) fixed-effects specifications, persistence-classification subset models (states with consistent presidential vote outcomes across multiple elections), and county-level analyses.<h4>Results</h4>Blue states had higher mean measles-mumps-rubella (MMR) vaccination coverage than red states (89.69% vs. 87.34%), a difference of 2.35% points (P<.001). In adjusted analyses with racial composition included as a covariate, higher Republican presidential vote share was associated with lower MMR vaccination coverage (b=-10.90; 95% CI=-16.69, -5.10; P<.001; n = 406 state-year observations). Every 10-percentage-point increase in Republican vote share corresponded to approximately 1.09%-point lower MMR vaccination coverage. Political-educational strata differed in coverage (analysis of variance P<.001), and the political association did not strengthen over time (interaction P=.38). Persistence-based sensitivity analyses among states with consistent presidential vote outcomes across four elections (2012-2024) and three elections (2016-2024) yielded strengthened associations (b=-14.30, P<.001, n = 326; and b=-13.17, P<.001, n = 350, respectively). Within-state county-level analyses (county fixed effects and state-stratified specifications) were directionally consistent with the state-level finding (n = 411 county-year observations from a 2023 cross-section across four states).<h4>Conclusions</h4>State-level political context was associated with vaccination coverage after socioeconomic adjustment. Immunization surveillance, communication, and outreach strategies may benefit from accounting for undercoverage risk.",
     "url": "https://doi.org/10.1186/s12889-026-27675-9",
     "doi": "10.1186/s12889-026-27675-9",
-    "source": "PubMed",
+    "source": "Europe PMC",
     "source_type": "journal_article",
     "published_date": "2026-07-23",
     "journal": "BMC public health",
-    "authors": "Lin W, Mirsattari SM",
+    "authors": "Lin W, Mirsattari SM.",
     "affiliations": "Department of Neurologic Surgery, Mayo Clinic, Jacksonville, FL, 32224, USA. lin.wei@mayo.edu. | Department of Neurology, Mayo Clinic, Jacksonville, FL, 32224, USA.",
     "extra": {
-      "pmid": "42897547"
+      "pmid": "42897547",
+      "cited_by": 0,
+      "open_access": true,
+      "preprint_server": ""
     },
     "id": "doi:10.1186/s12889-026-27675-9",
     "first_seen": "2026-11-05",
@@ -53545,14 +53788,17 @@
     "summary": "Introduction Early detection through universal newborn hearing screening (UNHS) and timely intervention can improve speech, language, and cognitive outcomes. However, limited awareness among caregivers remains a major barrier to early identification and management. This study performed a situation analysis of parental knowledge, attitudes, and practices (KAP) to identify strategic barriers and inform a targeted health communication strategy. Methods A cross-sectional, questionnaire-based study was conducted at a tertiary care hospital in North India from November 2023 to October 2024. A total of 494 participants were recruited. Data were collected through a pre-validated, semi-structured questionnaire administered via face-to-face interviews in Hindi. The tool collected data on knowledge of risk factors and early diagnosis, attitudes toward screening and treatment, and practices related to prevention and care-seeking. Following data collection, a situation analysis and SWOT (strengths, weaknesses, opportunities, and threats) matrix were developed using the Johns Hopkins \"P-Process\" framework to synthesize raw findings into a strategic roadmap. Results The situation analysis revealed a \"service-utilization paradox\": while 420 (85.0%) of participants supported newborn hearing screening, a profound \"follow-up apathy\" existed, with 454 (91.9%) incorrectly perceiving subsequent testing as unnecessary. Knowledge of \"visible\" risks like ear discharge (459, 92.9%) and measles (405, 82.0%) was high, but awareness of \"invisible\" prenatal and perinatal risks, such as NICU stays and maternal infections, remained poor. The SWOT analysis identified high graduate-level literacy and vaccination compliance (396, 80.2%) as core strengths and opportunities. However, these were countered by a lack of awareness of government facilities (30, 6.1%) and an external threat of outcome pessimism, where fewer than half of the participants believed normal speech development was possible for affected children. Conclusions The study underscores a strategic opportunity to leverage high vaccination compliance by integrating hearing health education into immunization clinics. Targeted communication strategies must focus on addressing follow-up apathy and outcome misconceptions to bridge the gap between initial screening and long-term rehabilitation.",
     "url": "https://doi.org/10.7759/cureus.113150",
     "doi": "10.7759/cureus.113150",
-    "source": "PubMed",
+    "source": "Europe PMC",
     "source_type": "journal_article",
     "published_date": "2026-07-22",
     "journal": "Cureus",
-    "authors": "Patel M, Singh S, Sourav U, Singh H, Bagla R",
-    "affiliations": "Department of Otorhinolaryngology and Head and Neck Surgery, Government Institute of Medical Sciences, Greater Noida, IND. | Department of Community Medicine, Government Institute of Medical Sciences, Greater Noida, IND. | Department of Community Medicine, Amrita School of Medical Sciences, Faridabad, IND.",
+    "authors": "Patel M, Singh S, Sourav U, Singh H, Bagla R.",
+    "affiliations": "Department of Otorhinolaryngology and Head and Neck Surgery, Government Institute of Medical Sciences, Greater Noida, IND. | Department of Community Medicine, Government Institute of Medical Sciences, Greater Noida, IND. | Department of Community Medicine, Amrita School of Medical Sciences, Faridabad, IND. | Department of Otorhinolaryngology and Head and Neck Surgery, Government Institute of Medical Sciences, Greater Noida, IND. | Department of Otorhinolaryngology and Head and Neck Surgery, Government Institute of Medical Sciences, Greater Noida, IND.",
     "extra": {
-      "pmid": "42631173"
+      "pmid": "42631173",
+      "cited_by": 0,
+      "open_access": true,
+      "preprint_server": ""
     },
     "id": "doi:10.7759/cureus.113150",
     "first_seen": "2026-11-05",
@@ -56531,6 +56777,40 @@
     "id": "doi:10.1016/j.vaccine.2026.128839",
     "first_seen": "2026-11-05",
     "date": "2026-07-02",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "human",
+    "canadian": false,
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "Measles Elimination in India: Bangladesh's Outbreak as a Timely Warning",
+    "summary": "",
+    "url": "https://doi.org/10.4103/ijph.ijph_653_26",
+    "doi": "10.4103/ijph.ijph_653_26",
+    "source": "Europe PMC",
+    "source_type": "journal_article",
+    "published_date": "2026-07-01",
+    "journal": "Indian journal of public health",
+    "authors": "Gopal KM, Garg S, Ghosh S.",
+    "affiliations": "Senior Health Sector Expert and Former Senior Consultant (Health), NITI Aayog, New Delhi, India. | Emeritus Professor, National Academy of Medical Sciences, Ministry of Health and Family Welfare, Government of India, India. | Former Director Professor and Head, Department of Community Medicine, Maulana Azad Medical College and Associated Hospitals, New Delhi, India. | National President, Indian Public Health Association, Kolkata, West Bengal, India.",
+    "extra": {
+      "pmid": "42993591",
+      "cited_by": 0,
+      "open_access": false,
+      "preprint_server": ""
+    },
+    "id": "doi:10.4103/ijph.ijph_653_26",
+    "first_seen": "2026-11-07",
+    "date": "2026-07-01",
     "policy_area": [
       "general_measles"
     ],
@@ -65802,7 +66082,7 @@
     "affiliations": "Advanced Medical Science Research Center, Gunma Paz University, Takasaki-shi, Gunma, 370-0006, Japan; Department of Health Sciences, Gunma Prefectural Institute of Public Health, Maebashi-shi, Gunma, 371-0052, Japan. | Advanced Medical Science Research Center, Gunma Paz University, Takasaki-shi, Gunma, 370-0006, Japan. | Faculty of Healthcare, Tokyo Healthcare University, Tokyo, 141-8648, Japan. | Department of Respiratory Medicine, Faculty of Medicine, Kyorin University, Mitaka-shi, Tokyo, 181-8611, Japan. | Division of Biological Science, Department of Information and Basic Science, Graduate School of Sciences, Nagoya City University, Nagoya-shi, 467-8501, Japan. | Laboratory of Viral Infection Control, Ōmura Satoshi Memorial Institute, Graduate School of Infection Control Sciences, Kitasato University, 5-9-1, Shirogane, Minato-ku, 108-8641, Japan. | Department of Bioinformatics and Integrative Omics, National Institute of Infectious Diseases, Japan Institute for Health Security, Musashimurayama-shi, Tokyo, 208-0011, Japan. | Department of Bioinformatics and Integrative Omics, National Institute of Infectious Diseases, Japan Institute for Health Security, Musashimurayama-shi, Tokyo, 208-0011, Japan.",
     "extra": {
       "pmid": "42035616",
-      "cited_by": 0,
+      "cited_by": 2,
       "open_access": false,
       "preprint_server": ""
     },
@@ -69474,7 +69754,7 @@
     "affiliations": "Department of Medical Microbiology and Parasitology, Faculty of Basic Clinical Sciences, College of Health Sciences, Usmanu Danfodiyo University, Sokoto, Nigeria. Electronic address: yahyakt@yahoo.com. | Department of Pharmaceutical Microbiology and Biotechnology, Faculty of Pharmaceutical Sciences, University of Abuja, Abuja, Nigeria. | Department of Health Sciences, University of Groningen, University Medical Center Groningen (UMCG), Groningen, The Netherlands. | McKing Consulting Corporation, Chamblee, Georgia, USA. | Gates Foundation, Nigeria Country Office, Abuja, Nigeria. | Gates Foundation, Nigeria Country Office, Abuja, Nigeria. | Gates Foundation, Nigeria Country Office, Abuja, Nigeria. | International Vaccine Access Center (IVAC), Department of International Health, Johns Hopkins Bloomberg School of Public Health, Baltimore, Maryland, USA.",
     "extra": {
       "pmid": "41862080",
-      "cited_by": 0,
+      "cited_by": 2,
       "open_access": false,
       "preprint_server": ""
     },
@@ -75350,14 +75630,17 @@
     "summary": "",
     "url": "https://doi.org/10.3138/cpj-25-0104",
     "doi": "10.3138/cpj-25-0104",
-    "source": "PubMed",
+    "source": "Europe PMC",
     "source_type": "journal_article",
     "published_date": "2026-01-08",
     "journal": "Canadian pharmacists journal : CPJ = Revue des pharmaciens du Canada : RPC",
-    "authors": "Marra F, Carr R",
-    "affiliations": "Faculty of Pharmaceutical Sciences, University of British Columbia, Vancouver, BC. | BC Children's Hospital, Vancouver, BC.",
+    "authors": "Marra F, Carr R.",
+    "affiliations": "Faculty of Pharmaceutical Sciences, University of British Columbia, Vancouver, BC. | Faculty of Pharmaceutical Sciences, University of British Columbia, Vancouver, BC. | BC Children's Hospital, Vancouver, BC.",
     "extra": {
-      "pmid": "42950283"
+      "pmid": "42950283",
+      "cited_by": 0,
+      "open_access": false,
+      "preprint_server": ""
     },
     "id": "doi:10.3138/cpj-25-0104",
     "first_seen": "2026-11-05",
