@@ -93,6 +93,161 @@
     "pharma": false
   },
   {
+    "title": "Humoral Immunity Against Measles and Rubella Among Iranian Adults Aged 15-45 Years: A Seroepidemiological Study Using the National Fever-Rash Surveillance System",
+    "summary": "",
+    "url": "https://doi.org/10.1017/S0950268826102593",
+    "doi": "10.1017/S0950268826102593",
+    "source": "PubMed",
+    "source_type": "journal_article",
+    "published_date": "2026-12-21",
+    "journal": "Epidemiology and infection",
+    "authors": "Fotouhi A, Zahraei M, Jafari N, Mokhberalsafa L, Fallah MH, Sabouri A et al.",
+    "affiliations": "",
+    "extra": {
+      "pmid": "43220087"
+    },
+    "id": "doi:10.1017/s0950268826102593",
+    "first_seen": "2026-12-21",
+    "date": "2026-12-21",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "human",
+    "canadian": false,
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "Measles severity-related epidemiological parameter estimates: a systematic review and meta-analysis",
+    "summary": "Measles has re-emerged as a global public health concern, highlighting the need to collate key epidemiological parameters to inform mathematical models and guide measles outbreak response and control. This systematic review aimed to provide a comprehensive synthesis and dataset of epidemiological parameters for the severity of measles. A search was conducted up to 14 May 2024, and standard systematic review methodology was followed. Overall, 1049 studies reporting on 19 epidemiological parameters were included. Random-effect estimates had moderate to high heterogeneity, including fetal mortality of 15% (95%CI: 11-20; I2 = 52%), proportion of infections hospitalized at 22% (95%CI: 20-24; I2 = 100%), proportion of individuals requiring intensive care at 5% (95%CI: 4-7; I2 = 85%), length of hospital stay at 6 days (95% CI: 5-6; I2 = 100%), and length of stay in intensive care at 7 days (95% CI: 6-9; I2 = 76%). Detailed subgroup analyses by factors such as decade, population, World Health Organization region, reporting quality, and sample size were conducted to explore heterogeneity. Data not suitable for meta-analysis were reported descriptively. The full dataset is available, enabling end-users to conduct context-specific analyses. Findings contribute to a global initiative aimed at developing a centralized, Global Repository of Epidemiological Parameters to support measles modelling, preparedness, and response.",
+    "url": "https://doi.org/10.1017/S0950268826102532",
+    "doi": "10.1017/S0950268826102532",
+    "source": "PubMed",
+    "source_type": "journal_article",
+    "published_date": "2026-12-21",
+    "journal": "Epidemiology and infection",
+    "authors": "Corrin T, Thaivalappil A, Pussegoda K, Sterian M, Baumeister A, Qamar M et al.",
+    "affiliations": "Science and Policy Integration Branch, Public Health Agency of Canada, Canada.",
+    "extra": {
+      "pmid": "43219897"
+    },
+    "id": "doi:10.1017/s0950268826102532",
+    "first_seen": "2026-12-21",
+    "date": "2026-12-21",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "human",
+    "canadian": true,
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "‘Completely preventable tragedy’: In 2026, measles deaths spiked and US lost its elimination status",
+    "summary": "‘Completely preventable tragedy’: In 2026, measles deaths spiked and US lost its elimination status PolitiFact",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUjdTbjZnVm9JV0tzcVFyOE5YakJ5V1RlT09Md3ljUmVnRUVvUGF3eHF3SFgwWkVaNlhhX081LWpVcmkwR3J4Z0FjdzdxVkpVdFl2Mmx0WThGNk9JR3ZfcGY1VXN0bndGZFJYSFI0cWQ5YjJ5RkMtVmt0Q0duelBoeE8zYmRtS3hCUURxcw?oc=5",
+    "doi": "",
+    "source": "News",
+    "source_type": "news",
+    "published_date": "2026-12-21",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "feed": "measles outbreak search"
+    },
+    "id": "url:8e8da480b0e4a023",
+    "first_seen": "2026-12-21",
+    "date": "2026-12-21",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "With measles raging, doctors should prepare to diagnose long-term complications, experts say",
+    "summary": "With measles raging, doctors should prepare to diagnose long-term complications, experts say CIDRAP",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaXZNNGFBbzNRaHhFbTVDZUFUOEFsTkZVU1pHZzBXZ2s2NklidDhpOElHb0VwMGFSSTBWRnB6YU43SWtMTGp0a0FQQk40ajItcXFHcE5hc0gyeC02bUVHZF92VXJNU2M1emZRUmtod240a3RpSDFKQVI3RTBlRDVnNXFlcVZJR1VXaThGU0hCZVpFanRKOEd2Nm44Y293OGl3Q2pZTWZPQ1FjN0VBM1hRSDFqaXlrU2ct?oc=5",
+    "doi": "",
+    "source": "CIDRAP",
+    "source_type": "news",
+    "published_date": "2026-12-21",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "congenital measles"
+    },
+    "id": "url:4dd11bbfb3083014",
+    "first_seen": "2026-12-21",
+    "date": "2026-12-21",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "Failing the easy test: From measles to Ebola",
+    "summary": "Failing the easy test: From measles to Ebola American Council on Science and Health",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWSno5U04yd011d0h3Wko0aUN4Qzgxd2JpQkg4Y3BBU1B1VzhZQTRFM3cwUG9ocEtyb2l3ZnlmdVpEV0VGeGgwYmhsdk1uOHVnMmkxNnlEZXNieDFKRk9MaTJJaUlYa3VxZGI4ZzFPUjdUbTJDTzd2WkdwMk1lX2c?oc=5",
+    "doi": "",
+    "source": "American Council on Science and Health",
+    "source_type": "news",
+    "published_date": "2026-12-21",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "measles elimination failure"
+    },
+    "id": "url:d8b7f8ff4d4a9f8a",
+    "first_seen": "2026-12-21",
+    "date": "2026-12-21",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "title": "Measles Prevention in Hematological Malignancy and Cellular Therapy Patients: A FAQ Style Joint Clinical Guidance by ASH and ASTCT",
     "summary": "Measles, a highly contagious vaccine-preventable viral illness, has resurged in the United States amid declining vaccination rates, despite extensive evidence supporting the safety and efficacy of the measles, mumps, and rubella (MMR) vaccine. Recent outbreaks and projections of potential re-endemicity underscore renewed public health risk. Patients with hematologic malignancies and recipients of immunotherapy or hematopoietic cell transplantation are particularly vulnerable to severe outcomes from measles, including death, due to immunosuppression, impaired vaccine responses, and ineligibility for vaccination. Clinical diagnosis in this population may be challenging, as classic manifestations can be absent. In this context, herd immunity is critical to protect these high-risk groups. This joint guidance from the American Society of Hematology and the American Society for Transplantation and Cellular Therapies provides clinician-focused recommendations in a question-and-answer format, synthesizing available cohort data and expert consensus to support prevention, diagnosis, and management of measles in immunocompromised patients.",
     "url": "https://doi.org/10.1182/bloodadvances.2026021862",
@@ -128,17 +283,20 @@
   },
   {
     "title": "Age at type 1 diabetes mellitus diagnosis: A four-decade Brazilian cohort analysis",
-    "summary": "Type 1 diabetes mellitus (T1DM) is a chronic disease with increasing incidence, particularly in children. The age at diagnosis influences disease course, long-term complications, and psychosocial adaptation. However, determinants of age at T1DM onset remain unclear. To evaluate which factors are associated with the age at T1DM diagnosis. A retrospective observational cohort study was conducted at an endocrinology clinic in Southeast Brazil, including individuals diagnosed between 1981 and 2023. Sociodemographic (sex, ethnicity), perinatal (delivery type, gestational age, maternal-offspring blood type compatibility), and clinical data (history of previous diseases) were collected from medical records. Age at T1DM diagnosis was the main outcome. Associations were assessed using univariate and multivariable linear regressions, complemented by regression tree analysis. The study included 452 patients. Cesarean section occurred in 55% of cases, and 5.5% were preterm. Previous diseases were reported in 24.3% (chickenpox), 20.1% (measles), 11.5% (rubella), 43.8% (mumps), and 16.4% (scarlet fever). Children with a history of mumps and born by cesarean section were diagnosed earlier (mean 10.2 years, P < 0.001), while those without mumps/measles and born by vaginal delivery were diagnosed later (mean 22.8 years, P < 0.001). These findings suggest that previous diseases and delivery type may be associated with the timing of T1DM onset, possibly through immune modulation and perinatal exposures. These results reinforce the role of environmental and/or perinatal factors in T1DM pathophysiology.",
+    "summary": "<h4>Background</h4>Type 1 diabetes mellitus (T1DM) is a chronic disease with increasing incidence, particularly in children. The age at diagnosis influences disease course, long-term complications, and psychosocial adaptation. However, determinants of age at T1DM onset remain unclear.<h4>Aim</h4>To evaluate which factors are associated with the age at T1DM diagnosis.<h4>Methods</h4>A retrospective observational cohort study was conducted at an endocrinology clinic in Southeast Brazil, including individuals diagnosed between 1981 and 2023. Sociodemographic (sex, ethnicity), perinatal (delivery type, gestational age, maternal-offspring blood type compatibility), and clinical data (history of previous diseases) were collected from medical records. Age at T1DM diagnosis was the main outcome. Associations were assessed using univariate and multivariable linear regressions, complemented by regression tree analysis.<h4>Results</h4>The study included 452 patients. Cesarean section occurred in 55% of cases, and 5.5% were preterm. Previous diseases were reported in 24.3% (chickenpox), 20.1% (measles), 11.5% (rubella), 43.8% (mumps), and 16.4% (scarlet fever). Children with a history of mumps and born by cesarean section were diagnosed earlier (mean 10.2 years, <i>P</i> < 0.001), while those without mumps/measles and born by vaginal delivery were diagnosed later (mean 22.8 years, <i>P</i> < 0.001).<h4>Conclusion</h4>These findings suggest that previous diseases and delivery type may be associated with the timing of T1DM onset, possibly through immune modulation and perinatal exposures. These results reinforce the role of environmental and/or perinatal factors in T1DM pathophysiology.",
     "url": "https://doi.org/10.5662/wjm.117313",
     "doi": "10.5662/wjm.117313",
-    "source": "PubMed",
+    "source": "Europe PMC",
     "source_type": "journal_article",
     "published_date": "2026-12-20",
     "journal": "World journal of methodology",
-    "authors": "Lopes LCP, Negrato CA",
+    "authors": "Lopes LCP, Negrato CA.",
     "affiliations": "Faculdade de Medicina de Bauru, Faculdade de Medicina de Bauru, Universidade de São Paulo, Bauru 17012-901, Brazil. lucaspassoni@usp.br. | Faculdade de Medicina de Bauru, Faculdade de Medicina de Bauru, Universidade de São Paulo, Bauru 17012-901, Brazil.",
     "extra": {
-      "pmid": "43214258"
+      "pmid": "43214258",
+      "cited_by": 0,
+      "open_access": true,
+      "preprint_server": ""
     },
     "id": "doi:10.5662/wjm.117313",
     "first_seen": "2026-12-20",
@@ -286,14 +444,14 @@
     "summary": "CDC reports sharp increase in 2026 measles-related cases, deaths The Hill",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdUdjMFJaLS0zTHptM1BtMmJ5c3Y2NlVnSnFhQ0tGTlpSUU1yZWpqTEF2Q0NTZ2ZzU2lTeXVzSmVWbFRsNkN1WjdNZDJfUzdNWDdxbUkzc043V0FsUnhKZWU2UUdHQ1RVQVRMRFBFalBjbUhOZTV5UkU2Tzdrbk45WExUWldPSnNzRGfSAY8BQVVfeXFMTTVlZkNheFJrbWhOVGg5ZXlBanVGVkRTSjdMcVhYWkNsU1RJZV9CZVpJUHNHYWFqeFEtcnZObEF6bGNvTU9YRVlNa2JLRG16b3c1MUktSzRpNXpic3BqZXI0aWtxbnh0bkFzSi1Ib1o0QmN1a1JjSkdQVFQ4aDBLOHJiUWlPSHlaN2lVd2doaHM?oc=5",
     "doi": "",
-    "source": "News",
+    "source": "The Hill",
     "source_type": "news",
     "published_date": "2026-12-19",
     "journal": "",
     "authors": "",
     "affiliations": "",
     "extra": {
-      "feed": "measles outbreak search"
+      "search_term": "measles outbreak 2026"
     },
     "id": "url:03304fc0ec8341ee",
     "first_seen": "2026-12-20",
@@ -409,18 +567,21 @@
     "pharma": false
   },
   {
-    "title": "Measles Outbreak",
+    "title": "&lt;i&gt;Measles Outbreak&lt;/i&gt;",
     "summary": "",
     "url": "https://doi.org/10.5731/pdajpst.2026.02616",
     "doi": "10.5731/pdajpst.2026.02616",
-    "source": "PubMed",
+    "source": "Europe PMC",
     "source_type": "journal_article",
     "published_date": "2026-12-18",
     "journal": "PDA journal of pharmaceutical science and technology",
     "authors": "",
     "affiliations": "",
     "extra": {
-      "pmid": "43216814"
+      "pmid": "43216814",
+      "cited_by": 0,
+      "open_access": false,
+      "preprint_server": ""
     },
     "id": "doi:10.5731/pdajpst.2026.02616",
     "first_seen": "2026-12-20",
@@ -441,17 +602,20 @@
   },
   {
     "title": "Global mortality associated with 101 pathogens, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023",
-    "summary": "Identifying the infectious pathogens responsible for the greatest mortality burden and tracking how mortality due to these pathogens has changed over time is vital for protecting human life. A previous study identified the global mortality burden associated with bacterial pathogens in 2019. We aimed to incorporate a comprehensive scope of microorganisms across three decades, substantially expanding our understanding of pathogen temporal dynamics. Here, we provide comparable global, regional, and national estimates of the burden of pathogen-specific mortality over a 34-year timeframe. We estimated deaths and years of life lost (YLLs) associated with 101 pathogens between 1990 and 2023, globally, regionally, and for 204 countries and territories, by detailed age group. Pathogen estimates were derived from both the Global Research on Antimicrobial Resistance (GRAM) project, which used multinomial network models to characterise the pathogenic aetiologies responsible for eight fatal infectious syndromes (eg, bloodstream infection, and meningitis), and the Global Burden of Diseases, Injuries, and Risk Factors Study (GBD) 2023, which estimated pathogens as underlying causes of death or aetiologies of diarrhoea. Pathogens modelled within GBD 2023 as underlying causes of death were adjusted with scalars derived from multiple-cause-of-death data to account for intermediate and associated mortality. Mortality from certain chronic conditions with an established infectious aetiology (eg, infection-attributable cancers, cirrhosis, and rheumatic heart disease) was attributed to causative pathogens. Uncertainty was propagated through all analytical stages. The 101 pathogens evaluated in this study accounted for 18·3 million (95% uncertainty interval 17·7-19·4) deaths in 2023, representing a decrease of 2·25 million (1·29-3·01) from 1990, in which there were an estimated 20·5 million (19·8-21·5) deaths. Death rates associated with these pathogens have dropped even more substantially (from 384·5 [371·3-402·0] deaths per 100 000 in 1990 to 226·4 [219·1-240·6] deaths per 100 000 in 2023). Globally, the top six pathogens responsible for the most deaths in 2023 were Staphylococcus aureus (1·57 million [1·41-1·91]), Mycobacterium tuberculosis (1·16 million [0·926-1·43]), Escherichia coli (1·03 million [0·952-1·23]), SARS-CoV-2 (982 000 [874 000-1 050 000]), Streptococcus pneumoniae (941 000 [696 000-1 160 000]), and HIV (941 000 [820 000-1 080 000]). The pathogens with the largest absolute reductions in mortality burden were measles virus (1·13 million [0·507-1·92] fewer deaths in 2023 than 1990), M tuberculosis (1·00 million [0·447-1·57] fewer deaths), S pneumoniae (720 000 [308 000-816 000] fewer deaths), and rotavirus (456 000 [340 000-616 000] fewer deaths). By contrast, we identified substantial increases in the burden associated with S aureus (735 000 [602 000-972 000] more deaths in 2023 than 1990), HIV (558 000 [446 000-688 000] additional deaths), and Pseudomonas aeruginosa (192 000 [54 400-281 000] additional deaths). Several pathogens were affected by the COVID-19 pandemic: between 2019 and 2021, we observed large reductions in the burden caused by influenza virus (89·5% [88·2-90·5]), Bordetella pertussis (57·6% [29·8-74·2]), and measles virus (43·8% [34·2-54·8]), while deaths associated with syphilis (9·4% [3·5-14·2]) and malaria (8·8% [1·9-12·7]) increased. Mortality associated with vaccine-avertable pathogens has diminished substantially since 1990. By contrast, we identified a persistent or rising burden associated with several other pathogens, including those associated with advanced age, antimicrobial resistance, or transmission through environmental reservoirs and vectors. Addressing the global burden of mortality attributable to infectious diseases in the coming years will require substantial global investment-in vaccine and antibiotic development, in surveillance, and in research into the climatic drivers and chronic-disease consequences of infection-alongside local action on water and sanitation, diagnostic capacity, and vector control. Wellcome Trust and UK Department of Health and Social Care (using UK aid funding managed by the Fleming Fund).",
-    "url": "https://doi.org/10.1016/S1473-3099(26)00583-9",
-    "doi": "10.1016/S1473-3099(26)00583-9",
-    "source": "PubMed",
+    "summary": "<h4>Background</h4>Identifying the infectious pathogens responsible for the greatest mortality burden and tracking how mortality due to these pathogens has changed over time is vital for protecting human life. A previous study identified the global mortality burden associated with bacterial pathogens in 2019. We aimed to incorporate a comprehensive scope of microorganisms across three decades, substantially expanding our understanding of pathogen temporal dynamics. Here, we provide comparable global, regional, and national estimates of the burden of pathogen-specific mortality over a 34-year timeframe.<h4>Methods</h4>We estimated deaths and years of life lost (YLLs) associated with 101 pathogens between 1990 and 2023, globally, regionally, and for 204 countries and territories, by detailed age group. Pathogen estimates were derived from both the Global Research on Antimicrobial Resistance (GRAM) project, which used multinomial network models to characterise the pathogenic aetiologies responsible for eight fatal infectious syndromes (eg, bloodstream infection, and meningitis), and the Global Burden of Diseases, Injuries, and Risk Factors Study (GBD) 2023, which estimated pathogens as underlying causes of death or aetiologies of diarrhoea. Pathogens modelled within GBD 2023 as underlying causes of death were adjusted with scalars derived from multiple-cause-of-death data to account for intermediate and associated mortality. Mortality from certain chronic conditions with an established infectious aetiology (eg, infection-attributable cancers, cirrhosis, and rheumatic heart disease) was attributed to causative pathogens. Uncertainty was propagated through all analytical stages.<h4>Findings</h4>The 101 pathogens evaluated in this study accounted for 18·3 million (95% uncertainty interval 17·7-19·4) deaths in 2023, representing a decrease of 2·25 million (1·29-3·01) from 1990, in which there were an estimated 20·5 million (19·8-21·5) deaths. Death rates associated with these pathogens have dropped even more substantially (from 384·5 [371·3-402·0] deaths per 100 000 in 1990 to 226·4 [219·1-240·6] deaths per 100 000 in 2023). Globally, the top six pathogens responsible for the most deaths in 2023 were Staphylococcus aureus (1·57 million [1·41-1·91]), Mycobacterium tuberculosis (1·16 million [0·926-1·43]), Escherichia coli (1·03 million [0·952-1·23]), SARS-CoV-2 (982 000 [874 000-1 050 000]), Streptococcus pneumoniae (941 000 [696 000-1 160 000]), and HIV (941 000 [820 000-1 080 000]). The pathogens with the largest absolute reductions in mortality burden were measles virus (1·13 million [0·507-1·92] fewer deaths in 2023 than 1990), M tuberculosis (1·00 million [0·447-1·57] fewer deaths), S pneumoniae (720 000 [308 000-816 000] fewer deaths), and rotavirus (456 000 [340 000-616 000] fewer deaths). By contrast, we identified substantial increases in the burden associated with S aureus (735 000 [602 000-972 000] more deaths in 2023 than 1990), HIV (558 000 [446 000-688 000] additional deaths), and Pseudomonas aeruginosa (192 000 [54 400-281 000] additional deaths). Several pathogens were affected by the COVID-19 pandemic: between 2019 and 2021, we observed large reductions in the burden caused by influenza virus (89·5% [88·2-90·5]), Bordetella pertussis (57·6% [29·8-74·2]), and measles virus (43·8% [34·2-54·8]), while deaths associated with syphilis (9·4% [3·5-14·2]) and malaria (8·8% [1·9-12·7]) increased.<h4>Interpretation</h4>Mortality associated with vaccine-avertable pathogens has diminished substantially since 1990. By contrast, we identified a persistent or rising burden associated with several other pathogens, including those associated with advanced age, antimicrobial resistance, or transmission through environmental reservoirs and vectors. Addressing the global burden of mortality attributable to infectious diseases in the coming years will require substantial global investment-in vaccine and antibiotic development, in surveillance, and in research into the climatic drivers and chronic-disease consequences of infection-alongside local action on water and sanitation, diagnostic capacity, and vector control.<h4>Funding</h4>Wellcome Trust and UK Department of Health and Social Care (using UK aid funding managed by the Fleming Fund).",
+    "url": "https://doi.org/10.1016/s1473-3099(26)00583-9",
+    "doi": "10.1016/s1473-3099(26)00583-9",
+    "source": "Europe PMC",
     "source_type": "journal_article",
     "published_date": "2026-12-18",
     "journal": "The Lancet. Infectious diseases",
-    "authors": "",
+    "authors": "GBD 2023 Antimicrobial Resistance Collaborators.",
     "affiliations": "",
     "extra": {
-      "pmid": "43216595"
+      "pmid": "43216595",
+      "cited_by": 0,
+      "open_access": false,
+      "preprint_server": ""
     },
     "id": "doi:10.1016/s1473-3099(26)00583-9",
     "first_seen": "2026-12-20",
@@ -597,9 +761,7 @@
     "channel": "news",
     "source_type_label": "News article",
     "reviewed": false,
-    "pharma": false,
-    "duplicate_count": 1,
-    "also_reported_by": []
+    "pharma": false
   },
   {
     "title": "2 more Hoosiers die from measles, state health officials report",
@@ -894,7 +1056,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "MMR vaccine pregnancy safety"
+      "search_term": "measles in pregnancy outcome"
     },
     "id": "url:2e8a8e2979128942",
     "first_seen": "2026-11-10",
@@ -976,37 +1138,6 @@
     "pharma": false
   },
   {
-    "title": "After US officially loses measles elimination status, RFK Jr. says will 'work to regain' it - ABC News",
-    "summary": "After US officially loses measles elimination status, RFK Jr. says will 'work to regain' it ABC News - Breaking News, Latest News and Videos",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRWp3d1BDLW1tYkhyOVRxeDVkYXBKTkg4R0ZMaFdzR0VOTjRMNDZ1eTNwMnRCbHdRdGlsblNVSlp2SXRJTENlWUl1Y1dUOWFMV2ltVVFUWno2Qnc4ZlE5dVJUXzFQRGl6cWFVVTRyOWFYT2Jxb1hzYXZtcG5EU1F1QXh2TTEzMUxQZW1MRF9semh6U3YtbGhPZnRob0J4Z9IBowFBVV95cUxPaTZZX0FOWXJuOHp1V2NYQmxrWHRtNGJyYjlUTnlxT0xkbnhreW9EaUR2QTJmbnI4RkNaZTlVNUJEOGllenE3TUdFS0FSWXBPWHJoYjI3cFRTSlRRNHNnUTI5T3g0ZkYtal9aS2l1cFRlN2JKa01OUEdiZjB5NkpkLU9oTUswbGFuSUt3RnNMeGNPRWliZ0VFVV9JeHB5YWdmSzJJ?oc=5",
-    "doi": "",
-    "source": "Breaking News, Latest News and Videos",
-    "source_type": "news",
-    "published_date": "2026-12-18",
-    "journal": "",
-    "authors": "",
-    "affiliations": "",
-    "extra": {
-      "search_term": "MMR 18 months schedule recommendation"
-    },
-    "id": "url:28eaaa53d1be1fe9",
-    "first_seen": "2026-12-19",
-    "date": "2026-12-18",
-    "policy_area": [
-      "general_measles"
-    ],
-    "policy_area_labels": [
-      "General measles"
-    ],
-    "pregnancy_related": false,
-    "species": "na",
-    "canadian": false,
-    "channel": "news",
-    "source_type_label": "News article",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
     "title": "Measles Cases and Outbreaks",
     "summary": "Measles Cases and Outbreaks Centers for Disease Control and Prevention | CDC (.gov)",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kU2puTzAxZ3ktbE1vNzU0RU9xZTlMYzIyb3JRaENuSnJJdnllQUJDeWs3TElwZmJmYU84dkFsc1ZKaEw0N2dTUHFVSlktVE91ejM0TG10YkRVellCcXo2X3VR?oc=5",
@@ -1038,8 +1169,8 @@
     "pharma": false
   },
   {
-    "title": "Opinion | Lessons from the Heart of the Measles Outbreak",
-    "summary": "Opinion | Lessons from the Heart of the Measles Outbreak The New York Times",
+    "title": "Opinion | We Talked to Families at the Heart of the Biggest Measles Outbreak. Listen to Them.",
+    "summary": "Opinion | We Talked to Families at the Heart of the Biggest Measles Outbreak. Listen to Them. The New York Times",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTjExTldpNzVWS216b0c2TXhnNV8yN1kyNGxOS3FhNl9rV3k2NzdURlRqMDRDMnNXaVdQM19VNzFWUjZSRkw5ZVRNdEpFbTE0ZWJmZFdEWGF5Uld0amVlUklINDBvSjdTNVBfVmcxZWt2VVFiMERlZ3FYWlJ6TTk1a1dxLXgwZ2pwZVJv?oc=5",
     "doi": "",
     "source": "News",
@@ -1453,6 +1584,37 @@
     "pharma": false
   },
   {
+    "title": "The Measles Predicament More Parents Are Facing",
+    "summary": "The Measles Predicament More Parents Are Facing The Atlantic",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZXFLaEpObC1wTE5mR0hWNFFSWF9PU0JyNFE0YVptOW9YVjFMV1h3VE1MazRxaGk5b1ViM3lyQzllMDFKUllqSlJsblZSd0I0NzdSMzdmR3QxdU0zak1MVXc5QjVvSmdKQ0RvdEdFNU96SDBGeFNSM0h2Q19XV0JRWmhlWW42bmpJbjFWa1dOR3Q1dw?oc=5",
+    "doi": "",
+    "source": "The Atlantic",
+    "source_type": "news",
+    "published_date": "2026-12-17",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "measles resurgence vaccination"
+    },
+    "id": "url:398bff7b2b7d2cfc",
+    "first_seen": "2026-12-21",
+    "date": "2026-12-17",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "title": "Measles importation in the United States during the post elimination era: A scoping review",
     "summary": "Although endemic measles transmission was declared eliminated in the United States in 2000, international importation continues to threaten elimination through recurrent outbreaks following imported cases. Understanding how imported cases lead to secondary transmission is increasingly important for strengthening outbreak prevention and response as measles resurges in the United States. We conducted a scoping literature review following PRISMA 2020 guidelines. PubMed, MEDLINE, EMBASE, Web of Science, CINAHL, ProQuest, and CDC Stacks were searched for reports published between January 1, 2001, and December 31, 2025, to synthesize evidence on the epidemiology of imported measles outbreaks in the post-elimination era. Fifty-six articles describing 55 importation events and 86 imported index cases met the inclusion criteria. Importations occurred through multiple international mobility pathways, including foreign travelers (44.2%; N = 38), U.S. residents returning from international travel (33.7%; N = 29), internationally adopted children, refugees and humanitarian evacuees, and missionaries. Thirty-two of the 55 importation events documented delays in case identification and response. This included clinical misdiagnosis (40.6%; N = 13), retrospective case identification (21.9%; N = 7), and delayed implementation of isolation precautions (18.8%; N = 6). The review captured only published importation events with sufficient epidemiologic detail and therefore represents a small subset of measles importations reported in the United States. Under-vaccinated populations, delayed case recognition, and gaps in public health response amplified measles outbreaks following importation. Sustaining measles elimination will require maintaining high vaccination coverage while strengthening pre-travel vaccination, early case identification, timely contact tracing, and robust surveillance systems.",
     "url": "https://doi.org/10.1371/journal.pgph.0007317",
@@ -1766,9 +1928,9 @@
     "pharma": false
   },
   {
-    "title": "Pennsylvania's measles-related death toll rises to 11 as outbreak spreads",
-    "summary": "Pennsylvania's measles-related death toll rises to 11 as outbreak spreads Reuters",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSk9mYldVWHBteVZoQWlrQlJfcHo1eVBzejR2QXBwOU9ETnhnbWxURU9iUFFBMWM3VXh0NktnMG9CelcycHppcVZEcDAzN1J3eTRPb0FWSllPN3N4eU0ta2xQUzhOaG12WjZfYkNkMVZJRmZqRHNtb1pVMi00bTRaVFItVEZrMy1UODdsaWxxUVg5SDdFVkNVTTdic2pocm9CZVpGbnJ0TXRYSnJEVDY1cXVCekhMaG1Cdy1fWVcwdmNndzdNeXZUOE80azc0Mm84Zk9WRw?oc=5",
+    "title": "Pennsylvania's Measles-Related Death Toll Rises to 11 as Outbreak Spreads",
+    "summary": "Pennsylvania's Measles-Related Death Toll Rises to 11 as Outbreak Spreads U.S. News & World Report",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTUF2WVdjQTFPeXRJX1B4RlRHQkpVYkJhZUVjNEI4cVVONVdULWpuQmNRRUFmZWQ3WjdfdmFHX191RGg3cHpnSmtya2RhQnlYbWEwNHBYb2VONGtsQzVTWGl6YzJWMW1ZTS1pbDB4TlJBNFZMU085Ykc0ZGt4THFKc21tc2JTUE9qNTc1V3JfWjFNa1pHanlnZFBfWnMtRXNYdGcwVlVZMHBIbTZQeEdTaE5WUjNoNzgxRmEtMVpWcjloazhjUHMtUg?oc=5",
     "doi": "",
     "source": "News",
     "source_type": "news",
@@ -1779,8 +1941,8 @@
     "extra": {
       "feed": "measles outbreak search"
     },
-    "id": "url:35ef6852b904e713",
-    "first_seen": "2026-12-17",
+    "id": "url:b77062e9b94eb11a",
+    "first_seen": "2026-12-21",
     "date": "2026-12-16",
     "policy_area": [
       "general_measles"
@@ -1794,7 +1956,9 @@
     "channel": "news",
     "source_type_label": "News article",
     "reviewed": false,
-    "pharma": false
+    "pharma": false,
+    "duplicate_count": 1,
+    "also_reported_by": []
   },
   {
     "title": "Pennsylvania reports 2 more measles-related deaths, 11 dead this year",
@@ -2449,7 +2613,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles post-exposure prophylaxis pregnancy"
+      "search_term": "measles vaccine pregnancy"
     },
     "id": "url:833b5867184bd1f6",
     "first_seen": "2026-12-16",
@@ -3078,7 +3242,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "congenital measles"
+      "search_term": "measles post-exposure prophylaxis pregnancy"
     },
     "id": "url:f3f1db034bc46a49",
     "first_seen": "2026-12-14",
@@ -3757,7 +3921,9 @@
     "reviewed": false,
     "pharma": false,
     "duplicate_count": 1,
-    "also_reported_by": []
+    "also_reported_by": [
+      "ABC7 Los Angeles"
+    ]
   },
   {
     "title": "Some babies as young as 6 months may now qualify for an early measles shot before domestic travel",
@@ -4849,7 +5015,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles in pregnancy outcome"
+      "search_term": "measles vaccine schedule change"
     },
     "id": "url:c3322995c78604e6",
     "first_seen": "2026-12-15",
@@ -4999,17 +5165,20 @@
   },
   {
     "title": "Effectiveness of Iran's national measles immunization program: analysis of four years of national surveillance data, 2022-2025",
-    "summary": "Iran's measles elimination status, certified in 2019, has been challenged by rising outbreaks from 2022 to 2025. The study will assess the national immunization program's vaccine effectiveness (VE) and describe outbreak patterns using surveillance data. Data on laboratory-confirmed measles cases from 2022 to 2025 were analyzed and interpreted after refinement and preparation. VE was calculated based on the proportion of cases with immunization history and coverage rates, stratified by study year, doses administered, province, and age group. Maps showing the distribution of measles outbreaks were created by province and by year. The measles vaccine's effectiveness for the entire country in 2025 is estimated to be 96.77% (95% CI: 96.25-97.22%). In provinces with 15 or more annual Measles cases, vaccine effectiveness is at least 95%. At least 30% of cases occur in infants under 12 months. In provinces where the measles vaccine was given at 6 months of age, there was a relative decrease in cases under one year. Iran's measles vaccination program demonstrated high estimated effectiveness. However, cases in infants under 12 months remain a concern, possibly due to waning maternal antibodies and reduced natural immune boosting after measles elimination. The age distribution shifted over time: children under one year predominated in 2023, whereas individuals aged one year and older accounted for more cases in 2024 and 2025 (625 vs. 429 in 2025). These findings highlight the need to address immunity gaps across age groups while maintaining measles elimination.",
+    "summary": "<h4>Background</h4>Iran's measles elimination status, certified in 2019, has been challenged by rising outbreaks from 2022 to 2025. The study will assess the national immunization program's vaccine effectiveness (VE) and describe outbreak patterns using surveillance data.<h4>Methods</h4>Data on laboratory-confirmed measles cases from 2022 to 2025 were analyzed and interpreted after refinement and preparation. VE was calculated based on the proportion of cases with immunization history and coverage rates, stratified by study year, doses administered, province, and age group. Maps showing the distribution of measles outbreaks were created by province and by year.<h4>Results</h4>The measles vaccine's effectiveness for the entire country in 2025 is estimated to be 96.77% (95% CI: 96.25-97.22%). In provinces with 15 or more annual Measles cases, vaccine effectiveness is at least 95%. At least 30% of cases occur in infants under 12 months. In provinces where the measles vaccine was given at 6 months of age, there was a relative decrease in cases under one year.<h4>Conclusion</h4>Iran's measles vaccination program demonstrated high estimated effectiveness. However, cases in infants under 12 months remain a concern, possibly due to waning maternal antibodies and reduced natural immune boosting after measles elimination. The age distribution shifted over time: children under one year predominated in 2023, whereas individuals aged one year and older accounted for more cases in 2024 and 2025 (625 vs. 429 in 2025). These findings highlight the need to address immunity gaps across age groups while maintaining measles elimination.",
     "url": "https://doi.org/10.1016/j.jve.2026.100641",
     "doi": "10.1016/j.jve.2026.100641",
-    "source": "PubMed",
+    "source": "Europe PMC",
     "source_type": "journal_article",
     "published_date": "2026-12-09",
     "journal": "Journal of virus eradication",
-    "authors": "Izadi S, Feizi A, Zahraei SM, Akbari M",
-    "affiliations": "Department of Epidemiology and Biostatistics, School of Health, Isfahan University of Medical Sciences, Isfahan, Iran. | Center for Communicable Disease Control, Ministry of Health and Medical Education, Tehran, Iran.",
+    "authors": "Izadi S, Feizi A, Zahraei SM, Akbari M.",
+    "affiliations": "Department of Epidemiology and Biostatistics, School of Health, Isfahan University of Medical Sciences, Isfahan, Iran. | Department of Epidemiology and Biostatistics, School of Health, Isfahan University of Medical Sciences, Isfahan, Iran. | Center for Communicable Disease Control, Ministry of Health and Medical Education, Tehran, Iran. | Department of Epidemiology and Biostatistics, School of Health, Isfahan University of Medical Sciences, Isfahan, Iran.",
     "extra": {
-      "pmid": "43214870"
+      "pmid": "43214870",
+      "cited_by": 0,
+      "open_access": true,
+      "preprint_server": ""
     },
     "id": "doi:10.1016/j.jve.2026.100641",
     "first_seen": "2026-12-20",
@@ -5198,14 +5367,14 @@
     "summary": "Measles Outbreak and Early Measles Vaccination Recommendations Virginia Department of Health (.gov)",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaWdmdHVfa2NwWlB4akVPUGR6RGRmZUd4cVVsSVZHVnZDdUduNkF6UGJtNmtwOEowRjZmRzZ3MG0zS2lnODl5V21VUHk3bU52clpxODJDUjBHcThKMHFXUTk5TGZIMF9BRXA0cVk5bEdjc3lVSDN0cDhiQmk5cGtEV0RUYjJyenptS3hmMWllMmNnNVItUVdHbUs1cGYydVREeDBhbnREb2RtNjlNNnZQOVdDVkN1TWxuem1DZmRn?oc=5",
     "doi": "",
-    "source": "Virginia Department of Health (.gov)",
+    "source": "News",
     "source_type": "news",
     "published_date": "2026-12-09",
     "journal": "",
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "congenital measles"
+      "feed": "measles outbreak search"
     },
     "id": "url:1f32b6eae2457ead",
     "first_seen": "2026-12-10",
@@ -5740,7 +5909,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "congenital measles"
+      "search_term": "MMR vaccine pregnancy safety"
     },
     "id": "url:2a4a46b92cadb9d6",
     "first_seen": "2026-12-11",
@@ -5938,6 +6107,37 @@
       "General measles"
     ],
     "pregnancy_related": false,
+    "species": "na",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "title": "Indiana & Wisconsin Report Congenital Measles Deaths",
+    "summary": "Indiana & Wisconsin Report Congenital Measles Deaths Cleaning & Maintenance Management",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSkhCTVRRMUFZY1lWZGhJenBYMGp4QU8yaEM1WWp1RDBCQjJTTXUtdG40bjFUMV9WMzBNanFyNFB6Rk5yaFBPbEQyT0FvOUROQmRBY0JWUTUyRktvekp0ckFLM2I2WlNjUnhtRExGZzNQTC1DTlRDcGt0SGF1aW9sZndNYw?oc=5",
+    "doi": "",
+    "source": "Cleaning & Maintenance Management",
+    "source_type": "news",
+    "published_date": "2026-12-09",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "congenital measles"
+    },
+    "id": "url:1cc673975cc48927",
+    "first_seen": "2026-12-21",
+    "date": "2026-12-09",
+    "policy_area": [
+      "pregnancy_infection"
+    ],
+    "policy_area_labels": [
+      "Measles/rubella infection in pregnancy"
+    ],
+    "pregnancy_related": true,
     "species": "na",
     "canadian": false,
     "channel": "news",
@@ -6739,14 +6939,17 @@
     "summary": "",
     "url": "https://doi.org/10.1016/j.nmni.2026.101903",
     "doi": "10.1016/j.nmni.2026.101903",
-    "source": "PubMed",
+    "source": "Europe PMC",
     "source_type": "journal_article",
     "published_date": "2026-12-07",
     "journal": "New microbes and new infections",
-    "authors": "Kaneda Y",
+    "authors": "Kaneda Y.",
     "affiliations": "Clinical Training Center, Jyoban Hospital of Tokiwa Foundation, Fukushima, Japan.",
     "extra": {
-      "pmid": "43214793"
+      "pmid": "43214793",
+      "cited_by": 0,
+      "open_access": true,
+      "preprint_server": ""
     },
     "id": "doi:10.1016/j.nmni.2026.101903",
     "first_seen": "2026-12-20",
@@ -11448,7 +11651,7 @@
     "extra": {
       "pmid": "43209736",
       "cited_by": 0,
-      "open_access": false,
+      "open_access": true,
       "preprint_server": ""
     },
     "id": "doi:10.1002/iid3.70649",
@@ -11482,7 +11685,7 @@
     "extra": {
       "pmid": "43207613",
       "cited_by": 0,
-      "open_access": false,
+      "open_access": true,
       "preprint_server": ""
     },
     "id": "doi:10.2807/1560-7917.es.2026.31.50.2601075",
@@ -14673,6 +14876,37 @@
     "pharma": false
   },
   {
+    "title": "Strengthening preparedness before an outbreak: FSM tests its measles outbreak response readiness",
+    "summary": "Strengthening preparedness before an outbreak: FSM tests its measles outbreak response readiness World Health Organization (WHO)",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPS01PNWZhdkFiM19GVzg2dG1MalJldm1lYWMyRFlHT3V1WW5ETVI1ZUNLN3pTRkhhdl9PbXBZVl9HazM4bHhDVkRTWlNBcEQ4YnVtbHIxTDJxdjYtOTBhclZwOTZxbHJoamgwY3JEVVVpMnl5eTNFNTNLcVZyaEs1Y01DNWpHY016RHh3djlnTFRobG9nOWFjOWVjN1lxV2tTbmZhdmVxSm8tYnRnUFJhZmRCUUxUWlo2d1NfWmw5ejhEMWdMRzlEMC16dzVmOGRJcEhhWDl5NjYzZTF0czlxN1lOblFOOGhVWkpCanVYRko0VUE?oc=5",
+    "doi": "",
+    "source": "World Health Organization (WHO)",
+    "source_type": "news",
+    "published_date": "2026-11-25",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "measles outbreak 2026"
+    },
+    "id": "url:9b93f79b1d81010b",
+    "first_seen": "2026-12-21",
+    "date": "2026-11-25",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "human",
+    "canadian": false,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "title": "Prevalence of diarrhea and its determinants among children under five years of age in rural Kebeles of East Gurage Zone, central Ethiopia: A cross-sectional study",
     "summary": "Diarrheal disease remains a major cause of death among children under five, particularly in resource-limited settings. Despite the availability of effective water, sanitation, and hygiene (WASH) interventions, the burden of diarrhea remains high in Ethiopia. This study aims to assess the prevalence of diarrhea and its associated factors among under-five children in East Gurage Zone, central Ethiopia. This baseline survey was part of a four-arm cluster randomized trial (cRCT). Using the Hayes and Bennett formula, we set the sample size at 840 participants (210 per arm) with 95% confidence and 80% power. Data were cleaned in Epi Data 3.1 and analyzed in SPSS 25. Reliability testing showed weak internal consistency, with Cronbach's alpha of 0.36 for knowledge, 0.46 for practice, and 0.40 for wealth, reflecting few items and distinct domains. Childhood diarrhea associated factors were examined using bivariate and multivariate Generalized Estimating Equations (GEE) models, accounting for clustering, with significance set at p < 0.05 and 95% CI. Diarrhea prevalence was high in the study area (25.7%) (95% CI: 22.8-28.7). Maternal age 24-34 (AOR = 0.38, 95% CI: 0.27-0.53), hand washing at critical times (AOR = 0.20, 95% CI: 0.07-0.58), both soap and water use (AOR = 0.09, 95% CI: 0.03-0.33), using tightly covered (AOR = 0.17, 95% CI: 0.03-0.91) and clean water containers (AOR = 0.47, 95% CI: 0.26-0.84), measles vaccination (AOR = 0.07, 95% CI: 0.04-0.13), fetching water <30 minutes round-trip (AOR = 0.26, 95% CI: 0.12-0.57), and latrine availability (AOR = 0.28, 95% CI: 0.19-0.43) were significantly associated with lower odds of under-five diarrhea. Diarrhea affected one in four children (25.7%; 95% CI: 22.8-28.7), indicating a substantial burden in the study area, particularly in rural communities. Strengthening WASH interventions and fostering coordinated efforts among government, local authorities, and development partners is essential to reduce this burden. ClinicalTrials.gov NCT07158632.",
     "url": "https://doi.org/10.1371/journal.pone.0363559",
@@ -15849,8 +16083,8 @@
     "pharma": false,
     "duplicate_count": 2,
     "also_reported_by": [
-      "Fox 59",
-      "WGN-TV"
+      "NewsNation",
+      "FOX8 WGHP"
     ]
   },
   {
@@ -17500,7 +17734,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles vaccine pregnancy"
+      "search_term": "measles in pregnancy outcome"
     },
     "id": "url:e731a2343e6f3812",
     "first_seen": "2026-11-05",
@@ -18597,37 +18831,6 @@
     "pharma": false
   },
   {
-    "title": "What it will take for Canada to regain its measles elimination status",
-    "summary": "What it will take for Canada to regain its measles elimination status Radio-Canada",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQamRGM0QtS2xHTUgtY3l5LW50QlQwbnRnWHE1T2Fzc0ttOHBFZnNjMkI3S1FPS0JpcTd3UER2eDhBVGlCNGtUSm9DOVV4SVJDR0VyQ1U2T29Yb3Nyb0I5ckN5TG41ZjNqNVhiYlpCQk1wbWN2czJsaEQ1QlpfSTlMTkNOLTJmRVR5RVpvbU5xNUlaUENvVUZlRVFhRDZ1Ym44WlF0MmtRMjhCcDEyaEtGTVBjVV9ham5N?oc=5",
-    "doi": "",
-    "source": "Radio-Canada",
-    "source_type": "news",
-    "published_date": "2026-11-19",
-    "journal": "",
-    "authors": "",
-    "affiliations": "",
-    "extra": {
-      "search_term": "measles outbreak Canada"
-    },
-    "id": "url:4b59bda77753a8f4",
-    "first_seen": "2026-12-16",
-    "date": "2026-11-19",
-    "policy_area": [
-      "general_measles"
-    ],
-    "policy_area_labels": [
-      "General measles"
-    ],
-    "pregnancy_related": false,
-    "species": "na",
-    "canadian": true,
-    "channel": "news",
-    "source_type_label": "News article",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
     "title": "We Lost Measles-Elimination Status; Evidence Points to HHS Leadership",
     "summary": "We Lost Measles-Elimination Status; Evidence Points to HHS Leadership Physicians Weekly",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSnZsOXQ2VHNZZ051NVh2Rk9pS25yZGNDaVI5TG5STFcxbWsweHc3U2k5TjhrLTBRWDhCamp3RVE1OTZlMWtpYWN4VmI2TFVsdXBJd2gzOVJmV3FuVjRTUmdkOWhodG5MZGZfbXlfdkF6b2Z0YndHczdKSmZ3WXpybTd5TEFITGFCLVRTTGZWTEVQMTBRZ1FFbGhJdjdySWN2ZWkxdlJ3Y05wUQ?oc=5",
@@ -18731,14 +18934,17 @@
     "summary": "Introduction Childhood immunization coverage is measured in a comparatively standardized way, whereas adult vaccination is documented through four distinct dimensions: recommendation, program availability, uptake, and dose distribution. This study compared childhood coverage rankings with the documented dimensions of adult vaccination policy in three deliberately contrasting countries to examine whether they aligned. The comparison was descriptive and was not intended to test predictive relationships or establish statistical association. Methods We analyzed a fixed extraction of the 2024 revision of the WHO/UNICEF Estimates of National Immunization Coverage (WUENIC) for diphtheria-tetanus-pertussis third-dose (DTP3) and measles-containing vaccine first-dose (MCV1) in Egypt, Canada, and the United States from 2015 to 2024. We calculated descriptive statistics and exploratory ordinary least-squares trends with Newey-West standard errors (lag 1). Sensitivity analyses used t-based intervals, conventional standard errors, and Holm adjustment for six tests. Adult evidence from official schedules, guidance, national surveys, and published Egyptian studies was organized qualitatively into four constructs: recommendation, availability, uptake, and distribution. Adult policy breadth was described, not scored. A post hoc analysis compared DTP3 trends for 2015-2024 with those for 2000-2024 in Egypt and Canada. Results Egypt had the highest mean WUENIC coverage for both DTP3 (95.2%) and MCV1 (94.9%), followed by the United States (94.1% and 91.6%) and Canada (91.5% and 90.4%). The official sources reviewed documented broader adult recommendation frameworks for Canada and the United States than for Egypt, where adult uptake had been measured only for COVID-19 and in healthcare workers. Adult uptake estimates were not comparable across the three countries. Egypt's DTP3 trend was +0.364 percentage points per year for 2015-2024 (95% CI 0.277 to 0.450) but -0.132 for 2000-2024 (95% CI -0.213 to -0.050), showing sensitivity to the time window. Conclusion Childhood coverage rankings did not align with the documented breadth of adult immunization policy. Because adult-policy documentation and uptake measurement differed substantially, these results cannot demonstrate an inverse relationship or rank the overall performance of national immunization systems. Childhood coverage and the four adult dimensions should be reported separately.",
     "url": "https://doi.org/10.7759/cureus.119920",
     "doi": "10.7759/cureus.119920",
-    "source": "PubMed",
+    "source": "Europe PMC",
     "source_type": "journal_article",
     "published_date": "2026-11-18",
     "journal": "Cureus",
-    "authors": "Sayed NR, Sayed NR, Ali HM, El Said TW",
-    "affiliations": "College of Medicine, American International School in Egypt, Cairo, EGY. | Internal Medicine, Cairo University, Cairo, EGY. | Internal Medicine, Ain Shams University, Cairo, EGY.",
+    "authors": "Sayed NR, Sayed NR, Ali HM, El Said TW.",
+    "affiliations": "College of Medicine, American International School in Egypt, Cairo, EGY. | College of Medicine, American International School in Egypt, Cairo, EGY. | Internal Medicine, Cairo University, Cairo, EGY. | Internal Medicine, Ain Shams University, Cairo, EGY.",
     "extra": {
-      "pmid": "43217348"
+      "pmid": "43217348",
+      "cited_by": 0,
+      "open_access": true,
+      "preprint_server": ""
     },
     "id": "doi:10.7759/cureus.119920",
     "first_seen": "2026-12-20",
@@ -18787,14 +18993,49 @@
     "source_type_label": "News article",
     "reviewed": false,
     "pharma": false,
-    "duplicate_count": 20,
+    "duplicate_count": 21,
     "also_reported_by": [
       "BBC",
       "Johns Hopkins Bloomberg School of Public Health",
+      "Breaking News, Latest News and Videos",
       "The Guardian",
       "Common Dreams",
-      "MS NOW",
-      "American Medical Association | AMA"
+      "MS NOW"
+    ]
+  },
+  {
+    "title": "What it will take for Canada to regain its measles elimination status",
+    "summary": "What it will take for Canada to regain its measles elimination status CBC",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdG81ZmlROWNzaVdrTjNWOUI4Q2ZqcVhZcllQTHNmX1pmLU9YOXVVT2FfZ2ViaS1RSGJES20yUHpGSndCUTl0RHFyNjVjcUFKZ3dyTnNhV0JIeU40RGwtX21jaHdraExCa2lXWTFoTmdicFRlLUVRMFJlSkpnSTJ5UFZxNUtGSzlmU0FmTQ?oc=5",
+    "doi": "",
+    "source": "CBC",
+    "source_type": "news",
+    "published_date": "2026-11-18",
+    "journal": "",
+    "authors": "",
+    "affiliations": "",
+    "extra": {
+      "search_term": "measles outbreak Canada"
+    },
+    "id": "url:b04c4ed8d65afc13",
+    "first_seen": "2026-11-19",
+    "date": "2026-11-18",
+    "policy_area": [
+      "general_measles"
+    ],
+    "policy_area_labels": [
+      "General measles"
+    ],
+    "pregnancy_related": false,
+    "species": "na",
+    "canadian": true,
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false,
+    "duplicate_count": 1,
+    "also_reported_by": [
+      "Radio-Canada"
     ]
   },
   {
@@ -18823,37 +19064,6 @@
     "pregnancy_related": false,
     "species": "na",
     "canadian": false,
-    "channel": "news",
-    "source_type_label": "News article",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
-    "title": "Canada lost its measles-free status. Here is how we can get it back",
-    "summary": "Canada lost its measles-free status. Here is how we can get it back CBC",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdG81ZmlROWNzaVdrTjNWOUI4Q2ZqcVhZcllQTHNmX1pmLU9YOXVVT2FfZ2ViaS1RSGJES20yUHpGSndCUTl0RHFyNjVjcUFKZ3dyTnNhV0JIeU40RGwtX21jaHdraExCa2lXWTFoTmdicFRlLUVRMFJlSkpnSTJ5UFZxNUtGSzlmU0FmTQ?oc=5",
-    "doi": "",
-    "source": "CBC",
-    "source_type": "news",
-    "published_date": "2026-11-18",
-    "journal": "",
-    "authors": "",
-    "affiliations": "",
-    "extra": {
-      "search_term": "measles outbreak Canada"
-    },
-    "id": "url:b04c4ed8d65afc13",
-    "first_seen": "2026-11-19",
-    "date": "2026-11-18",
-    "policy_area": [
-      "general_measles"
-    ],
-    "policy_area_labels": [
-      "General measles"
-    ],
-    "pregnancy_related": false,
-    "species": "na",
-    "canadian": true,
     "channel": "news",
     "source_type_label": "News article",
     "reviewed": false,
@@ -20283,11 +20493,12 @@
     "source_type_label": "News article",
     "reviewed": false,
     "pharma": false,
-    "duplicate_count": 4,
+    "duplicate_count": 6,
     "also_reported_by": [
       "CTV News",
       "Deseret News",
       "NPR",
+      "Everyday Health",
       "Harvard Health"
     ]
   },
@@ -20875,7 +21086,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles resurgence vaccination"
+      "search_term": "measles vaccine schedule change"
     },
     "id": "url:2fdf9639734d66db",
     "first_seen": "2026-11-17",
@@ -21371,7 +21582,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "MMR second dose age schedule"
+      "search_term": "measles vaccine pregnancy"
     },
     "id": "url:1e94491d57e2d45e",
     "first_seen": "2026-11-18",
@@ -21915,11 +22126,7 @@
     "channel": "news",
     "source_type_label": "News article",
     "reviewed": false,
-    "pharma": false,
-    "duplicate_count": 1,
-    "also_reported_by": [
-      "AOL.ca"
-    ]
+    "pharma": false
   },
   {
     "title": "US loses measles-free status as vaccinations fall, cases and deaths mount",
@@ -22202,10 +22409,10 @@
   },
   {
     "title": "Measles in Europe: Which countries have the most cases this year?",
-    "summary": "Measles in Europe: Which countries have the most cases this year? Euronews.com",
+    "summary": "Measles in Europe: Which countries have the most cases this year? Euronews",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTXpaRHBaRkVzSlV6eXRPUFlVYllhQjR1WmdPSkZ6R2ZzLXhqM2FlcWNuTEtLUWdEcWpJM3o5ZzZ2Q2VSNDJORE42eER6ZkItVUljSndXckFqZHZIcHFVZ3BnM05MZWtsZzRQdW5sdlgwZWJkU3pNQ25wUXFMUWFSSjR2cU1VSm9PRlBTcklNUTJqWnBWMFZwRDR0MERUVXJv?oc=5",
     "doi": "",
-    "source": "Euronews.com",
+    "source": "Euronews",
     "source_type": "news",
     "published_date": "2026-11-17",
     "journal": "",
@@ -36594,7 +36801,7 @@
     "authors": "",
     "affiliations": "",
     "extra": {
-      "search_term": "measles vaccine pregnancy"
+      "search_term": "congenital measles"
     },
     "id": "url:74ab6d3c22efdadb",
     "first_seen": "2026-11-05",
@@ -36673,11 +36880,7 @@
     "channel": "news",
     "source_type_label": "News article",
     "reviewed": false,
-    "pharma": false,
-    "duplicate_count": 1,
-    "also_reported_by": [
-      "CP24"
-    ]
+    "pharma": false
   },
   {
     "title": "Opinion: Canada’s fight to regain measles elimination status shouldn’t stop at the border",
@@ -42270,7 +42473,7 @@
     "extra": {
       "pmid": "43207007",
       "cited_by": 0,
-      "open_access": false,
+      "open_access": true,
       "preprint_server": ""
     },
     "id": "doi:10.1186/s12940-026-01331-6",
@@ -43478,7 +43681,7 @@
     "affiliations": "Institute of Parasitology, Department of Biological Sciences and Pathobiology, University of Veterinary Medicine Vienna, Veterinärplatz 1, Vienna, 1210, Austria. jutta.pikalo@vetmeduni.ac.at. | Institute of Virology, Centre for Infectious Diseases, Faculty of Veterinary Medicine, Leipzig University, An den Tierkliniken 29, Leipzig, 04103, Germany. | Chair of Health Economics and Econometrics, University of Greifswald, Friedrich- Loeffler-Straße 70, Greifswald, 17489, Germany. | Faculty of Chemistry, University of Göttingen, Tammannstraße 4, Göttingen, 37077, Germany. | Musée National d'Histoire Naturelle, 25, rue Münster, Luxembourg, 2160, Luxembourg. | Senckenberg Museum of Natural History Görlitz, Am Museum 1, Görlitz, 02826, Germany. | Nationalpark Harz, Lindenallee 35, Werningerode, 38855, Germany. | Senckenberg Museum of Natural History Görlitz, Am Museum 1, Görlitz, 02826, Germany.",
     "extra": {
       "pmid": "42768131",
-      "cited_by": 0,
+      "cited_by": 1,
       "open_access": true,
       "preprint_server": ""
     },
@@ -54030,7 +54233,7 @@
     "affiliations": "Paediatric Infectious Diseases and Vaccinology, University Children's Hospital Basel, Basel, Switzerland. nina.vaezipour@ukbb.ch. | Mycobacterial and Migrant Health Research Group, Department of Clinical Research, University of Basel, Basel, Switzerland. nina.vaezipour@ukbb.ch. | Health and Prevention Services, Municipality of Lausanne, Lausanne, Switzerland. | Paediatric Infectious Diseases Unit, Department of Woman, Child and Adolescent, Children's Hospital of Geneva & Faculty of Medicine, Geneva, Switzerland. | Migrant Health Reference Group, Paediatrie Schweiz, Fribourg, Switzerland. | Clinical Trial Unit, Cantonal Hospital of Lucerne, Lucerne, Switzerland. | SwissTPH, Allschwil, Switzerland. | University of Basel, Basel, Switzerland.",
     "extra": {
       "pmid": "42489737",
-      "cited_by": 0,
+      "cited_by": 1,
       "open_access": true,
       "preprint_server": ""
     },
