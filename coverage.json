@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T16:55:42.760514+00:00",
-  "total": 2614,
+  "updated_at": "2026-12-27T17:28:49.755961+00:00",
+  "total": 2610,
   "latest_signal": null,
   "latest_official_date": "2026-11-03",
   "latest_signal_max_age_days": 45,
@@ -45,7 +45,7 @@
       "id": "news",
       "label": "News",
       "icon": "📰",
-      "count": 1032
+      "count": 1028
     },
     {
       "id": "press",
@@ -73,7 +73,7 @@
     {
       "id": "general_measles",
       "label": "General measles",
-      "count": 2461
+      "count": 2457
     }
   ],
   "fetcher_log": [
@@ -82,56 +82,56 @@
       "fetched": 3,
       "kept": 3,
       "error": null,
-      "fetched_at": "2026-12-26T16:54:13.342245+00:00"
+      "fetched_at": "2026-12-27T17:26:52.782886+00:00"
     },
     {
       "source": "PubMed (new measles papers)",
-      "fetched": 363,
-      "kept": 358,
+      "fetched": 360,
+      "kept": 355,
       "error": null,
-      "fetched_at": "2026-12-26T16:54:17.553164+00:00"
+      "fetched_at": "2026-12-27T17:26:57.552509+00:00"
     },
     {
       "source": "Europe PMC (journals + preprints)",
       "fetched": 3193,
       "kept": 1114,
       "error": null,
-      "fetched_at": "2026-12-26T16:55:11.515185+00:00"
+      "fetched_at": "2026-12-27T17:28:18.532267+00:00"
     },
     {
       "source": "ClinicalTrials.gov",
       "fetched": 175,
       "kept": 175,
       "error": null,
-      "fetched_at": "2026-12-26T16:55:12.710731+00:00"
+      "fetched_at": "2026-12-27T17:28:20.492154+00:00"
     },
     {
       "source": "WHO IRIS (guidance / SAGE reports)",
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetched_at": "2026-12-26T16:55:19.338946+00:00"
+      "fetched_at": "2026-12-27T17:28:27.050466+00:00"
     },
     {
       "source": "Measles outbreak news (WHO DON / targeted)",
-      "fetched": 43,
-      "kept": 39,
+      "fetched": 44,
+      "kept": 40,
       "error": null,
-      "fetched_at": "2026-12-26T16:55:21.237880+00:00"
+      "fetched_at": "2026-12-27T17:28:28.470645+00:00"
     },
     {
       "source": "Direct feeds (CIDRAP/ProMED/MMWR/ECDC/…)",
       "fetched": 121,
       "kept": 1,
       "error": null,
-      "fetched_at": "2026-12-26T16:55:24.289217+00:00"
+      "fetched_at": "2026-12-27T17:28:31.178212+00:00"
     },
     {
       "source": "Google News (CBC/STAT/Reuters/PHAC/…)",
-      "fetched": 396,
-      "kept": 330,
+      "fetched": 394,
+      "kept": 329,
       "error": null,
-      "fetched_at": "2026-12-26T16:55:31.731263+00:00"
+      "fetched_at": "2026-12-27T17:28:37.128452+00:00"
     }
   ]
 }
